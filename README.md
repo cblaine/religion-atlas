@@ -21,13 +21,18 @@ There is no build step, and there is nothing to install.
 |---|---|
 | `index.html`, `css/`, `js/` | The application |
 | `js/river.js` | The timeline drawing |
+| `js/theme.js` | Light and dark mode. The colors of both modes are variables at the start of `css/atlas.css`. |
 | `js/pages/` | One file for each type of page |
 | `data/index.json` | Traditions, families, dates, and short entries |
 | `data/links.json` | Connections, with cause, confidence, and sources |
 | `data/themes/` | The first seven themes, in the long format |
-| `data/theme-sets/` | The other 54 themes, in the short format. Each file has several themes and their links. |
+| `data/theme-sets/` | The other 67 themes, in the short format. Each file has several themes and their links. |
+| `data/additions.json` | More versions and notes for the themes, in the order of the traditions. `js/additions.js` joins them with the themes. |
+| `data/learn/` | The section "Learn": claims, words, figures, teachers, feasts, and theories |
+| `data/daily.json` | Nine questions about daily life, with an answer for each full tradition |
+| `data/pairs.json` | Written comparisons of two religions |
 | `data/bible.json` | Bible passages in the order of the books, with their themes |
-| `data/source-sets.json` | Short lists of sources. `js/sources.js` makes the full records. |
+| `data/source-sets.json`, `source-sets-2.json` | Short lists of sources. Put new sources in the second file. `js/sources.js` makes the full records. |
 | `js/expand.js` | Changes the short format into the long format when the site loads |
 | `data/traditions/` | The 17 full traditions. The optional field `figures` lists the gods and main figures. |
 | `data/questions.json`, `beliefs.json`, `paths.json` | Large questions, belief map, and guided paths |
@@ -43,6 +48,8 @@ Run these commands after each change to the data:
 
 - `node tools/validate.mjs` finds missing sources, incorrect references, and incomplete entries.
 - `node tools/check-quotes.mjs` compares each quotation with the downloaded source text.
+- `node tools/check-facts.mjs <file>` compares names, numbers, and events with the sources. Each line of the file is `entry | source | fact ; fact`.
+- `node tools/search-gaps.mjs [tradition]` searches the sources of a tradition for each theme with the state "not researched".
 
 If `research/cache` is empty, run `node tools/fetch-sources.mjs` first.
 
@@ -56,6 +63,14 @@ These checks cannot confirm that a claim is true.
 - `passages` contains `["quotation", "place in the text", "source id"]`.
 - A version or a link has the status of its theme, if it has no `status` of its own.
 - `checkedDates` lists the versions with a date that a source confirms. The others show "Date not checked".
+
+## The additions file
+
+`data/additions.json` has one record for each tradition, with three parts:
+
+- `versions` is a list of versions in the short format. The field `theme` names the theme.
+- `notes` contains `"theme": ["state", "note", ["source id"]]`.
+- `searched` lists the themes that a search of the sources did not find. The site shows "Not found" and a standard note.
 
 ## Add a theme
 

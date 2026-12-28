@@ -1,0 +1,407 @@
+{
+  "greek": {
+    "versions": [
+      { "theme": "lost-son", "id": "lost-telemachus", "title": "Telemachus looks for his father", "date": [-750, -650, "the Odyssey, c. 8th-7th century BCE"],
+        "retelling": "Here the father is lost, not the son. Ulysses does not come home after the war at Troy. His son Telemachus is now a young man, and other men eat the food of his house and want his mother. The goddess Minerva tells him to take a ship and ask for news. In the end the father comes home in the clothes of a beggar, and the two fight together.",
+        "elements": ["~ The father is away, because of war and the sea", "- At first, the son does not know him", "~ He tells his son who he is", "+ A family can come together again after many years"], "sourceIds": ["odyssey-butler"] }
+    ],
+    "notes": {
+      "waters-part": ["partial", "In the Iliad (book 13), Poseidon drives his chariot over the waves, and the sea opens a path before him in joy. No people walk through the sea, and nobody is saved.", ["iliad-butler"]],
+      "wise-judge": ["partial", "Minos and Rhadamanthus were wise kings of Crete. After their death, they became judges of the dead. We did not find a story with a test for a false mother.", ["wiki-minos", "wiki-rhadamanthus"]],
+      "tree-of-the-world": ["partial", "The garden of the Hesperides has a tree with golden apples at the edge of the world. It is a treasure, and it does not hold up the sky.", ["wiki-hesperides"]]
+    },
+    "searched": ["the-one-who-will-come"]
+  },
+  "norse": {
+    "versions": [
+      { "theme": "long-lived-ancestors", "id": "long-aun", "title": "King Aun and his ten sons", "date": [1220, 1240, "Heimskringla, 13th century CE"], "sensitivity": { "type": "violence", "reason": "A father kills his sons." },
+        "retelling": "King Aun of Uppsala is old, and he wants more years. He gives a son to Odin, and Odin gives him more life. He does this again and again. After the ninth son, he is so old that he must drink from a horn like a small child. He wants to give the tenth son too, but the Swedes do not permit it. Then he dies.",
+        "elements": ["+ King Aun", "~ More years for each son", "+ His people save the last son"], "sourceIds": ["wiki-aun"] },
+      { "theme": "seven-years-of-hunger", "id": "hunger-domalde", "title": "King Domalde and the bad crops", "date": [1220, 1240, "Heimskringla, 13th century CE"], "sensitivity": { "type": "violence", "reason": "The story contains human sacrifice." },
+        "retelling": "In the time of King Domalde, the crops are bad and the Swedes are hungry. In the first autumn they sacrifice oxen, but the next harvest is not better. In the second autumn they sacrifice men, and the harvest is worse. In the third year the chiefs decide that the king is the cause. They kill him and put his blood on the statues of the gods.",
+        "elements": ["~ Three bad years", "- ", "- The chiefs decide together", "~ The king himself is the sacrifice"], "sourceIds": ["wiki-domalde"] },
+      { "theme": "prayer-and-direction", "id": "pray-sigrdrifa", "title": "The prayer of the valkyrie", "date": [1000, 1270, "Sigrdrífumál, in a manuscript of c. 1270 CE"],
+        "retelling": "Sigurd wakes a valkyrie from a long sleep. Her first words are a prayer. She greets the day and the sons of the day, the night, the gods and the goddesses, and the generous earth. She asks for victory, wise words, and hands that heal. It is one of the few prayers to the gods that the Norse poems keep.",
+        "elements": ["+ A spoken greeting and a request", "? The text does not say it", "- ", "+ Day, night, earth, gods, and goddesses"], "sourceIds": ["wiki-sigrdrifumal"] }
+    ],
+    "notes": {
+      "confusion-of-languages": ["partial", "In the poem Alvíssmál, a dwarf tells Thor the names of each thing. People, gods, giants, dwarfs, and elves use different words for the sky. It is not a punishment.", ["wiki-alvissmal"]],
+      "false-accusation": ["partial", "Brynhild has a quarrel with the wife of the hero Sigurd, and then she makes others kill him. But the story is about a broken promise, not about a man who says no to a woman.", ["wiki-brynhildr"]],
+      "plagues": ["partial", "A Christian writer, Adam of Bremen, says that people at Uppsala gave a sacrifice to Thor when plague or hunger came. No god sends plagues against an evil king.", ["wiki-uppsala"]],
+      "sun-stands-still": ["partial", "Thor asks a dwarf questions all night, until the sun comes up and changes the dwarf into stone. The sun does not stop: Thor uses time.", ["wiki-alvissmal"]],
+      "swallowed-by-a-fish": ["partial", "At Ragnarök, the wolf Fenrir swallows Odin. Odin does not come out alive.", ["wiki-ragnarok"]],
+      "gods-divide-the-world": ["partial", "The poem Grímnismál gives each god a home: Thor lives in Thruthheim, and Freyr has Alfheim. The poem does not say that they divided the world by lot.", ["grimnismal"]],
+      "the-one-who-will-come": ["partial", "After Ragnarök, the dead god Baldr comes back to a new green earth, where fields give fruit without work. He does not come to save people from the last battle.", ["voluspa-bellows"]],
+      "lost-son": ["partial", "The old German poem of Hildebrand has a father and a son who meet as enemies in war. The son does not believe that the man is his father. The poem stops before the end of the fight.", ["wiki-hildebrandslied"]],
+      "ritual-washing": ["partial", "The Hávamál (61) tells a man to wash and eat before he goes to the council. It is advice about good behavior, not a rite.", ["havamal-bellows"]],
+      "pyramids": ["partial", "At Old Uppsala in Sweden there are three large burial mounds. They are hills of earth for the dead, not pyramids of stone.", ["wiki-uppsala"]]
+    },
+    "searched": ["do-not-look-back", "child-in-danger", "waters-part", "god-who-helps", "one-with-the-divine", "righteous-sufferer", "temptation-of-the-holy-one", "good-shepherd", "fasting"]
+  },
+  "egyptian": {
+    "versions": [
+      { "theme": "sun-stands-still", "id": "sun-horus-child", "title": "The boat of the sun stops for Horus", "date": [-380, -340, "a text on the Metternich Stela, 4th century BCE"],
+        "retelling": "A scorpion stings the child Horus, and he lies as if he is dead. His mother Isis cries out to heaven. Her voice reaches the boat of the sun, the Boat of Millions of Years. The disk of the sun stops and does not move from its place. The god Thoth comes down from the boat with words of power, and the child lives again.",
+        "elements": ["+ Isis, a mother", "+ The boat of the sun stops", "+ To save a child from poison"], "sourceIds": ["budge-gods", "wiki-metternich-stela"] }
+    ],
+    "notes": {
+      "first-garden": ["partial", "The Egyptians spoke about the “first time”, when the world came out of the dark water. A text in the Book of the Dead speaks about an age before anger and fighting. It is not a garden, and people do not lose it by a sin.", ["wiki-zep-tepi", "budge-book-dead"]],
+      "confusion-of-languages": ["partial", "The Great Hymn to the Aten says that the tongues of the peoples are separate in speech, because the god made them different. It is a good order, not a punishment.", ["wiki-great-hymn-aten"]],
+      "strong-hero": ["partial", "In the Tale of Two Brothers, the wife of the older brother admires the great strength of Bata. His strength is not a gift that he loses.", ["petrie-2"]],
+      "fallen-star": ["partial", "Egyptian texts tell about rebels against the sun god Ra, and Horus fights them. No bright star or angel falls from heaven.", ["budge-gods"]],
+      "holy-fire": ["partial", "Egyptian prayers for the dead promise that a lamp will burn for them in the night. We did not find a holy fire that must never stop.", ["wiki-ren-ra"]],
+      "leave-the-world": ["absent", "Egyptian priests washed often, shaved, and wore only clean linen. But they did not have to live without a wife, and they did not leave the world.", ["wiki-egyptian-temple"]],
+      "ages-of-metal": ["partial", "The king list of Turin starts with gods, then gives demigods and spirits, and then human kings. It shows a change from gods to people, but it has no metals and no moral decline.", ["wiki-turin-list"]],
+      "wonders-of-water-and-food": ["partial", "In a tale about King Sneferu, a woman loses a jewel in a lake. A priest speaks magic words, puts one half of the water on the other half, and finds the jewel. Nobody walks on the water.", ["petrie-1"]],
+      "lost-son": ["partial", "Sinuhe leaves Egypt in fear when a king dies. He lives for many years with foreign people, and an Egyptian king lets him come home before his death. The one who forgives is a king, not a father.", ["wiki-sinuhe"]],
+      "fasting": ["partial", "In late times, people who served Isis did not eat some kinds of food and did not have sexual relations for some days.", ["budge-gods", "wiki-isis"]],
+      "scapegoat": ["partial", "Egyptians wrote the names of enemies on pots and on figures of tied people. Then they broke them and put them in the ground. The object carries the danger, but it does not carry the sins of the people.", ["wiki-execration"]]
+    },
+    "searched": ["sons-of-god-and-giants", "do-not-look-back", "sacrifice-of-a-child", "the-one-who-will-come", "temptation-of-the-holy-one"]
+  },
+  "mesopotamian": {
+    "versions": [
+      { "theme": "false-accusation", "id": "accuse-ishtar", "title": "Gilgamesh says no to Ishtar", "date": [-1200, -650, "Epic of Gilgamesh, tablet 6"],
+        "retelling": "Gilgamesh washes after a fight and puts on clean clothes. The goddess Ishtar sees his beauty and asks him to be her husband. He says no, and he names her earlier lovers and their bad ends. She is angry and goes to her father Anu. She gets the Bull of Heaven and sends it against the city. Gilgamesh and Enkidu kill it, but the gods decide that Enkidu must die.",
+        "elements": ["~ Gilgamesh, a king and not a servant", "~ Ishtar, a goddess", "+ He knows what happened to her lovers", "~ The Bull of Heaven comes against the city", "~ The bull dies, but his friend must die too"], "sourceIds": ["gilgamesh-6", "wiki-bull-heaven"] },
+      { "theme": "fallen-star", "id": "fall-anzu", "title": "Anzu steals the Tablet of Destinies", "date": [-1800, -600, "Akkadian texts, 2nd-1st millennium BCE"],
+        "retelling": "Anzu is a giant bird with the head of a lion. He is near the high god Enlil, and he sees the Tablet of Destinies, which gives power over all things. He steals it from the holy place of Enlil. The god Ninurta follows him with thunder and wins.",
+        "elements": ["~ A lion-headed bird, not a star", "+ The power of the high god", "+ The god Ninurta", "? The versions are different"], "sourceIds": ["wiki-anzu"] },
+      { "theme": "temptation-of-the-holy-one", "id": "tempt-adapa", "title": "Adapa and the food of life", "date": [-1400, -650, "Akkadian texts, 2nd-1st millennium BCE"],
+        "retelling": "The wise man Adapa breaks the wings of the south wind, and the god Anu calls him to heaven. The god Ea tells him not to eat or drink there, because the food could kill him. In heaven, they offer him the food of life and the water of life. Adapa says no, as Ea told him. Anu laughs. This time, the man who obeys loses something: he stays mortal.",
+        "elements": ["+ Adapa, a wise man", "~ The gods offer, and Ea gave a warning", "+ The food and the water of life", "+ He does not eat or drink"], "sourceIds": ["wiki-adapa"] }
+    ],
+    "notes": {
+      "strangers-at-the-door": ["partial", "In the story of Adapa, the gods in heaven offer their visitor food, water, clothes, and oil. He takes only the clothes and the oil. No poor person receives a god as a guest.", ["wiki-adapa"]],
+      "waters-part": ["partial", "Gilgamesh goes over the Waters of Death with a boatman. He pushes the boat with long poles, because the water must not touch his hand. The water does not open.", ["gilgamesh-10"]],
+      "wise-judge": ["partial", "The sun god Shamash is the god of justice, because he sees everything on earth. We did not find a story with a clever test for two women.", ["wiki-shamash"]],
+      "swallowed-by-a-fish": ["partial", "Oannes is half man and half fish. He comes out of the sea and teaches people all knowledge. The fish is the teacher, and nobody is swallowed.", ["wiki-apkallu", "wiki-berossus"]],
+      "one-with-the-divine": ["partial", "In the rite of the sacred marriage, a Sumerian king was the husband of the goddess Inanna for a night. It gave power to the king. It was not a way for each soul.", ["wiki-sacred-marriage"]],
+      "leave-the-world": ["partial", "At Sippar, the women called nadītu lived in a quarter near the temple of the sun god. They could not marry or give birth. But they kept property and did business.", ["wiki-naditu"]],
+      "ages-of-metal": ["partial", "The Sumerian King List divides time into the kings before the flood and the kings after it. The first kings rule for thousands of years. There are no metals and no moral decline.", ["wiki-king-list"]],
+      "end-of-the-world": ["absent", "A reference work says that there are no known Mesopotamian tales about the end of the world. In the poem of Erra, a god of war destroys much of Babylonia, but the world continues.", ["wiki-mesopotamian-religion", "wiki-erra"]],
+      "fasting": ["partial", "An Assyrian calendar has “evil days” in each month. On these days the king did not eat meat and did not ride in his chariot.", ["wiki-sabbath"]],
+      "pilgrimage": ["partial", "Nippur, the city of the god Enlil, was a holy city for all of Sumer. Kings of other cities left gifts there. We did not find a duty for all people.", ["wiki-nippur"]],
+      "peace-not-revenge": ["partial", "After the flood, the god Enlil is angry that one family lives. In the end he makes peace with Enki. The gods learn a limit, but the text gives no rule for people.", ["wiki-atrahasis"]],
+      "control-of-desire": ["partial", "In the Dialogue of Pessimism, a master wants love, money, and power, and then he does not want them. His slave has a reason for each answer. It is a joke or a sad thought, not a method.", ["wiki-dialogue-pessimism"]]
+    },
+    "searched": ["do-not-look-back", "sacrifice-of-a-child", "sun-stands-still", "the-one-who-will-come", "holy-fire", "wonders-of-water-and-food", "lost-son"]
+  },
+  "canaanite": {
+    "versions": [
+      { "theme": "strangers-at-the-door", "id": "guest-danel", "title": "Danel gives a meal to the god of crafts", "date": [-1350, -1200, "tablets from Ugarit, 14th-13th century BCE"],
+        "retelling": "Danel is a good man who receives guests well. The god Kothar-wa-Khasis, the craftsman of the gods, comes to him. Danel gives him hospitality. The god is grateful and gives him a wonderful bow. Danel gives the bow to his son Aqhat. But the gift brings danger, because the goddess Anat wants it.",
+        "elements": ["+ Kothar-wa-Khasis, a god", "+ Danel", "- ", "- ", "~ A bow, which later brings death"], "sourceIds": ["wiki-aqhat"] },
+      { "theme": "messengers-and-guardians", "id": "angel-gupan", "title": "Gupan and Ugar, the messengers of Baal", "date": [-1400, -1200, "the Baal Cycle, tablets from Ugarit"],
+        "retelling": "In the Baal Cycle, great gods do not go to each other first: they send messengers. Baal has two, Gupan and Ugar. He sends them to his sister Anat and to Mot, the god of death. He warns them not to go too near to Mot, who could take them like a lamb in his mouth. The goddess Athirat and the sea god have their own messengers.",
+        "elements": ["+ Lesser gods who work in pairs", "+ Words from one god to another god", "- They do not protect people", "? The text does not say it"], "sourceIds": ["wiki-baal-cycle", "wiki-mot"] },
+      { "theme": "call-of-the-prophet", "id": "call-balaam", "title": "Balaam, the seer of the gods", "date": [-880, -770, "an inscription from Deir Alla in Jordan"],
+        "retelling": "The words are on a wall that archaeologists found in 1967. The gods come to Balaam, son of Beor, at night. They tell him what the council of the gods will do. In the morning he gets up, and he fasts and weeps. His people ask him why. He tells them to sit down, and he shows them what will come. The Bible also has a prophet Balaam, son of Beor.",
+        "elements": ["+ Balaam, east of the Jordan", "+ The gods come at night", "~ He weeps and does not eat", "+ He tells his people about the disaster"], "sourceIds": ["wiki-deir-alla"] },
+      { "theme": "temptation-of-the-holy-one", "id": "tempt-aqhat", "title": "Anat offers life without death", "date": [-1350, -1200, "tablets from Ugarit, 14th-13th century BCE"],
+        "retelling": "The young man Aqhat has a bow that a god made. The goddess Anat wants it. She offers him silver and gold, and he says no. Then she offers him life without death. Aqhat does not believe her: all people must die. He also says that a bow is not for a woman. She is angry, and one of her men kills him.",
+        "elements": ["~ Aqhat, a young hunter", "~ The goddess Anat", "+ Silver, gold, and life without death", "~ He says no, but with proud words"], "sourceIds": ["wiki-aqhat"] },
+      { "theme": "prayer-and-direction", "id": "pray-danel", "title": "Danel asks for a son", "date": [-1350, -1200, "tablets from Ugarit, 14th-13th century BCE"],
+        "retelling": "Danel has no son. For six days he brings offerings to the gods in a temple. On the seventh day, the god Baal speaks for him before the high god El. El agrees, and Aqhat is born. In another text, a daughter of King Kirta weeps and prays for her sick father.",
+        "elements": ["+ Offerings and requests at a temple", "~ Six days for one request", "- The text does not say it", "+ The gods. Baal speaks for him to El"], "sourceIds": ["wiki-aqhat", "wiki-kirta"] }
+    ],
+    "notes": {
+      "ritual-washing": ["uncertain", "In the texts of Ugarit, King Kirta possibly washes his hands and arms before a sacrifice. Our source gives only a summary, and we did not check the passage.", []],
+      "people-from-clay": ["partial", "The high god El is called the father of mankind and the creator of humanity. We did not find a text that says how he made people.", ["wiki-el"]],
+      "plagues": ["partial", "Resheph is a god of plague and war. In the story of King Kirta, he takes the fifth wife of the king. The plague is not a sign for a whole people.", ["wiki-resheph"]],
+      "the-holy-name": ["partial", "The name of the god El lives in personal names, such as Michael, Elizabeth, and Israel. We did not find a rule that forbids people to say it.", ["wiki-el"]],
+      "tree-of-the-world": ["partial", "Sacred trees are a sign of the goddess Asherah. We did not find a tree that holds up the world.", ["wiki-asherah"]],
+      "holy-fire": ["partial", "The sun goddess Shapash is called the “lamp of the gods”. We did not find a holy fire that must always burn.", ["wiki-shapash"]],
+      "enjoy-your-days": ["partial", "Aqhat tells the goddess Anat that all people must die. He does not say that we must thus enjoy each day.", ["wiki-aqhat"]],
+      "rival-brothers": ["partial", "Baal fights the sea god Yam and the god of death Mot for power. They are rivals in one family of gods, but the story is not about two human brothers.", ["wiki-baal-cycle"]],
+      "fasting": ["partial", "In the inscription from Deir Alla, the seer Balaam fasts and weeps after a bad message from the gods. It is a sign of sorrow, not a rule for all.", ["wiki-deir-alla"]],
+      "scapegoat": ["partial", "Older texts from Ebla in Syria, from the 24th century BCE, speak about a goat with a silver bracelet on its neck. The people sent it away before the wedding of the king, to make a place clean. Ebla is older than the texts of Ugarit.", ["wiki-scapegoat"]],
+      "truth-and-honesty": ["partial", "King Kirta promises gold and silver to the goddess Athirat, and he does not pay. He becomes very sick. But the high god El says that the promise was not reasonable, and he heals the king.", ["wiki-kirta"]]
+    },
+    "searched": ["heaven-and-earth-apart", "first-garden", "long-lived-ancestors", "confusion-of-languages", "do-not-look-back", "child-in-danger", "waters-part", "animal-that-speaks", "sun-stands-still", "giant-slain", "ascent-to-heaven", "the-one-who-will-come", "trickster", "one-with-the-divine", "leave-the-world", "levels-of-heaven", "wisdom-sayings", "love-songs", "ages-of-metal", "wonders-of-water-and-food", "lost-son", "good-shepherd", "judgment-of-the-soul", "end-of-the-world", "pyramids", "golden-rule", "law-from-a-god", "peace-not-revenge", "control-of-desire"]
+  },
+  "christianity": {
+    "versions": [
+      { "theme": "god-who-helps", "id": "help-harrowing", "title": "Christ opens the world of the dead", "date": [100, 400, "early Christian texts and creeds"],
+        "retelling": "Between his death and his resurrection, Jesus goes down to the world of the dead. Christians call this the harrowing of hell. He brings salvation to the souls who wait there. Pictures show how he takes the hand of Adam and leads him out. The helper does not steal from heaven: he goes down himself.",
+        "elements": ["+ Death and the devil", "+ Jesus Christ", "+ He goes down to the dead", "+ The souls go free"], "sourceIds": ["wiki-harrowing"] }
+    ],
+    "notes": {
+      "long-lived-ancestors": ["partial", "Christians read the long lives of Genesis as part of their own Bible. The New Testament says that God took Enoch away, so that he did not see death (Hebrews 11:5). It gives no new list of long lives.", ["web-hebrews-11-4-19"]],
+      "giant-slain": ["partial", "David and Goliath are also in the Christian Bible. In a later legend, Saint George kills a dragon and saves a princess. The enemy is an animal, not a giant.", ["wiki-george"]],
+      "gods-divide-the-world": ["partial", "There is only one God, thus gods do not share the world. But Paul says in Athens that God made all nations from one blood and fixed their times and their borders (Acts 17:26).", ["web-acts-17-22-31"]],
+      "trickster": ["partial", "The Book of Revelation calls the devil the deceiver of the whole world (12:9). He is an enemy. He is not a funny helper who also does good.", ["web-revelation-12-1-9"]],
+      "pyramids": ["partial", "Many travelers in the Middle Ages called the pyramids of Egypt “the granaries of Joseph”, after the story in Genesis 41. Later visitors saw that this was not possible.", ["wiki-joseph-granaries"]]
+    }
+  },
+  "gnosticism": {
+    "versions": [
+      { "theme": "great-mother", "id": "mother-barbelo", "title": "Barbelo, the first thought", "date": [100, 200, "Apocryphon of John, 2nd century CE"],
+        "retelling": "Before all things there is the invisible Spirit. His first thought comes out as a shining power, Barbelo. The text calls her the womb of everything, the Mother-Father. Lower in the story there is another mother, Sophia, whose wish makes the blind ruler of this world. A power of light in Eve is called the mother of the living.",
+        "elements": ["+ Barbelo, and below her Sophia", "+ The womb of everything", "~ She sends help to people", "~ The mistake of Sophia makes the bad creator"], "sourceIds": ["gnosis-apocryphon-john"] },
+      { "theme": "trickster", "id": "trick-yaldabaoth", "title": "The trick against the blind god", "date": [100, 200, "Apocryphon of John, 2nd century CE"],
+        "retelling": "The rulers of this world make a body for Adam, but it does not move. The powers above have a plan. They tell the chief ruler, Yaldabaoth, to blow his spirit into the face of Adam. He does it, and he does not know that he gives away the light of his mother. The body stands up and is now wiser than its makers.",
+        "elements": ["~ The powers of light", "+ They give the ruler advice that harms him", "+ He loses his power", "+ People receive the light"], "sourceIds": ["gnosis-apocryphon-john", "wiki-apocryphon-john"] }
+    ],
+    "notes": {
+      "heaven-and-earth-apart": ["partial", "In the school of Valentinus, a power called Horos, the limit, separates the world of light from what is below. The separation protects the light. It does not make room for people.", ["wiki-valentinianism"]],
+      "images-of-the-divine": ["partial", "In the Apocryphon of John, Adam himself is an image of God, which the rulers copy from a light on the water. We did not find rules about statues.", ["gnosis-apocryphon-john"]],
+      "holy-fire": ["partial", "In the Gospel of Thomas (10), Jesus says that he put fire on the world, and that he guards it until it burns. The fire is an image for his message.", ["gnosis-thomas"]],
+      "righteous-sufferer": ["partial", "The teacher Basilides said that the martyrs suffer for sins of an earlier life. Thus, for him, no pain is without a reason.", ["wiki-basilides"]],
+      "temptation-of-the-holy-one": ["partial", "In the Apocryphon of John, the rulers put Adam in paradise and tell him to eat and be at ease. The text says that this pleasure is a trap.", ["gnosis-apocryphon-john"]],
+      "raising-the-dead": ["partial", "The Treatise on the Resurrection tells a student that resurrection is not an illusion. It is more a change of the spirit than the return of a dead body.", ["wiki-treatise-resurrection"]],
+      "holy-mountain": ["partial", "In the Apocryphon of John, John goes away from the temple to a desert place, and there he sees the light. A Gnostic text also tells how Noah must put his ark on Mount Sir.", ["gnosis-apocryphon-john", "gnosis-archons"]],
+      "temple-inner-room": ["partial", "The Gospel of Philip speaks about a “bridal chamber” as the highest of five mysteries. Specialists do not agree if it was a real room or an image.", ["wiki-gospel-philip"]],
+      "pilgrimage": ["partial", "In the Hymn of the Pearl, a prince goes to Egypt for a pearl, forgets who he is, and then goes home. The journey is an image of the soul. It is not a visit to a holy place.", ["wiki-hymn-pearl"]],
+      "scapegoat": ["partial", "Irenaeus wrote that, for Basilides, Simon of Cyrene died on the cross in the place of Jesus. Other reports about Basilides say that Jesus did suffer.", ["wiki-basilides"]],
+      "peace-not-revenge": ["partial", "In the Gospel of Thomas (48), Jesus says that two who make peace in one house can move a mountain. We did not find a rule about enemies.", ["gnosis-thomas"]]
+    },
+    "searched": ["long-lived-ancestors", "confusion-of-languages", "strangers-at-the-door", "do-not-look-back", "sacrifice-of-a-child", "false-accusation", "seven-years-of-hunger", "child-in-danger", "waters-part", "sun-stands-still", "strong-hero", "giant-slain", "wise-judge", "swallowed-by-a-fish", "hymn-to-the-sun", "tree-of-the-world", "enjoy-your-days", "ages-of-metal", "wonders-of-water-and-food", "pyramids"]
+  },
+  "islam": {
+    "versions": [
+      { "theme": "lost-son", "id": "lost-yusuf", "title": "Yaqub and his lost son Yusuf", "date": [610, 632, "Qur'an 12, 7th century CE"],
+        "retelling": "The brothers of Yusuf put him in a well, and travelers take him to Egypt. His father Yaqub weeps until his eyes become white and blind, but he does not stop hoping. Years later Yusuf is a great man in Egypt. He knows his brothers, and he forgives them. He sends his shirt to his father, and Yaqub can see again.",
+        "elements": ["~ His brothers send him away", "+ Yusuf knows his family first", "+ He weeps, waits, and hopes", "+ Patience, and forgiveness between brothers"], "sourceIds": ["quran-12"] }
+    ],
+    "notes": {
+      "sun-stands-still": ["partial", "Islam knows Joshua as Yusha, the helper of Musa. Our source for him tells the story of the sun from the Bible. We did not check the reports of the hadith about it.", ["wiki-yusha"]],
+      "god-who-helps": ["partial", "In the Qur'an (28:5-6), God wants to help the people who are weak in the land of Pharaoh. God himself is the helper. No smaller god must steal help from heaven.", ["quran-28"]],
+      "gods-divide-the-world": ["absent", "The Qur'an says that heaven and earth would fall into disorder if there were gods beside Allah (21:22). One God has all of the world.", ["quran-21-pickthall"]],
+      "divine-council": ["partial", "The Qur'an speaks about the “Highest Chiefs” in heaven, and the devils cannot listen to them (37:8). God also tells the angels before he makes a human (2:30). They serve God, and they do not vote.", ["quran-37", "quran-2"]],
+      "good-shepherd": ["partial", "In the Qur'an (28:23-24), Musa helps two women give water to their animals. A shepherd is an image of a prophet's work, but the Qur'an does not call God a shepherd in the texts that we read.", ["quran-28"]],
+      "pyramids": ["partial", "In the Qur'an (28:38), Pharaoh tells Haman to burn bricks and build a high tower, so that he can look at the God of Musa. The text does not name the pyramids.", ["quran-28"]]
+    }
+  },
+  "zoroastrianism": {
+    "versions": [
+      { "theme": "child-in-danger", "id": "babe-fereydun", "title": "Fereydun and the cow", "date": [977, 1010, "the Shahnameh, c. 1000 CE, from older stories"],
+        "retelling": "The evil king Zahhak kills the father of the baby Fereydun. His mother Faranak hides the child on a farm. A cow with the name Barmaye gives him milk, and he lives. When he is three years old, his mother takes him to the Alborz Mountains. He grows up there and later wins against Zahhak.",
+        "elements": ["+ An evil king", "+ His mother hides him", "~ A cow feeds him", "+ He becomes king and wins against Zahhak"], "sourceIds": ["wiki-fereydun"] },
+      { "theme": "fallen-star", "id": "fall-yima", "title": "King Yima loses his glory", "date": [-500, 1010, "Avesta, and later the Shahnameh"],
+        "retelling": "Yima is the best king of the first age. He has a divine glory, and he shines like the sun. Then a lie enters his mind, and the glory leaves him. In later stories he has the name Jamshid. The demon king Zahhak takes his place and has him cut in two with a saw.",
+        "elements": ["~ A shining king, not an angel", "~ He accepts a lie", "~ His glory leaves him", "+ An evil king rules"], "sourceIds": ["wiki-yima"] },
+      { "theme": "righteous-sufferer", "id": "suffer-cow", "title": "The soul of the cow complains", "date": [-1500, -600, "the Gathas, Yasna 29"],
+        "retelling": "The soul of the cow suffers and cries to heaven. She asks who made her, and for whom, because people treat her with violence. She wants a strong protector. This old poem has the name “the lament of the cow”. The one who is innocent here is an animal, and she speaks for the whole good creation.",
+        "elements": ["+ The cow, an innocent creature", "- ", "~ Divine beings speak together about it", "~ She must have a protector", "? The poem is difficult to read"], "sourceIds": ["wiki-geush-urvan"] },
+      { "theme": "love-songs", "id": "love-vis-ramin", "title": "Vis and Ramin", "date": [1050, 1060, "a Persian poem of the 11th century CE, from an older story"], "sensitivity": { "type": "sexual-content", "reason": "The story is about love outside marriage." },
+        "retelling": "Vis is a princess of Media. The old king of Marv wants her as his wife. But his brother Ramin already loves her. The two love each other against all rules. The poet Gorgani wrote the poem in Islamic times, but the story comes from Iran before Islam, and it shows customs of that time.",
+        "elements": ["+ Vis and Ramin", "? We did not read the images of the poem", "- It is a love story, not a holy text"], "sourceIds": ["wiki-vis-ramin"] },
+      { "theme": "lost-son", "id": "lost-sohrab", "title": "Rostam and his son Sohrab", "date": [977, 1010, "the Shahnameh, c. 1000 CE"], "sensitivity": { "type": "violence", "reason": "A father kills his son." },
+        "retelling": "The hero Rostam has a son, Sohrab, with the princess Tahmineh. Father and son do not know each other. They meet as fighters of two armies, and people who know the truth do not tell them. Rostam kills the young man, and only then he learns the name of his son.",
+        "elements": ["~ He grew up without his father", "- Not until it is too late", "- He kills him", "~ Secrets destroy a family"], "sourceIds": ["wiki-rostam-sohrab"] }
+    ],
+    "notes": {
+      "sun-stands-still": ["uncertain", "Late Zoroastrian books possibly say that the sun stood still at noon before evil came into the world. We know this only from general knowledge and did not check a source.", []],
+      "heaven-and-earth-apart": ["partial", "In the Bundahishn, the sky is the first creation, before water and earth. Ahura Mazda makes them one after the other. They were not one body before.", ["bundahis-1"]],
+      "plagues": ["partial", "In the Vendidad, King Yima keeps death and disease away from the creatures. Sickness comes from the evil side. It is not a punishment from the good God.", ["vendidad-2"]],
+      "wise-judge": ["partial", "Rashnu, the power of justice, is one of three guards at the bridge where the souls go after death. We did not find a story about a clever human judge.", ["wiki-chinvat"]],
+      "swallowed-by-a-fish": ["partial", "The hero Keresaspa cooks his meal on a hill, but the hill is the back of a sleeping dragon. The dragon wakes up, and later the hero kills it. It does not swallow him.", ["wiki-keresaspa"]],
+      "trickster": ["partial", "In the Bundahishn, Ahura Mazda offers the evil spirit a fight with a limit of nine thousand years. The evil spirit says yes, and he does not understand that he will thus lose. A wise God wins by his knowledge.", ["bundahis-1"]],
+      "wisdom-sayings": ["partial", "The Middle Persian book Menog-i Khrad has the name “the Spirit of Wisdom”. We know it only from a reference work and did not read its sayings.", ["wiki-menog-khrad"]],
+      "enjoy-your-days": ["partial", "Zoroastrians must bring happiness into the world, and the tradition does not accept extreme ascetic life. The reason is the fight against evil. It is not that death ends all.", ["wiki-zoro-influence"]],
+      "death-and-return": ["partial", "No god dies and comes back. But all the dead will stand up at the end of time.", ["bundahis-30"]],
+      "raising-the-dead": ["partial", "At the end, Saoshyant and his helpers wake all the dead in fifty-seven years, first Gayomard and then the first human pair. It happens one time, for all people.", ["bundahis-30"]],
+      "fasting": ["partial", "The Bundahishn says that people will stop eating meat, then milk, and then all food before the last savior comes. It is a picture of the future, not a rule for today.", ["bundahis-30"]],
+      "peace-not-revenge": ["partial", "In the Bundahishn, Ahura Mazda goes to the evil spirit and offers him peace, if he helps the good creation. The evil spirit says no.", ["bundahis-1"]]
+    },
+    "searched": ["sons-of-god-and-giants", "confusion-of-languages", "strangers-at-the-door", "do-not-look-back", "sacrifice-of-a-child", "waters-part", "wonders-of-water-and-food", "pyramids", "scapegoat", "control-of-desire"]
+  },
+  "hinduism": {
+    "versions": [
+      { "theme": "divine-council", "id": "council-earth", "title": "The Earth asks the gods for help", "date": [300, 1000, "Vishnu Purana, 1st millennium CE"],
+        "retelling": "Demons press the Earth, and she cannot carry the weight. She goes to the gods and tells them her pain. The gods go with her to Vishnu. He promises help: a part of himself will be born on earth, in the family of Yadu. That child is Krishna.",
+        "elements": ["~ Vishnu gives the answer", "+ The gods and the Earth", "+ Krishna will be born"], "sourceIds": ["vishnu-5-3"] },
+      { "theme": "scapegoat", "id": "goat-indra", "title": "Indra gives away his guilt", "date": [-900, -600, "Taittiriya Samhita 2.5.1"],
+        "retelling": "The god Indra kills a priest, and all creatures call him a murderer. He carries the guilt for a year. Then he asks others to take it. The earth takes one third, the trees take one third, and women take one third. Each asks for a gift in return: the holes in the earth close again, cut trees grow again, and women can have children.",
+        "elements": ["+ Earth, trees, and women", "+ The guilt of killing a priest", "~ They receive a gift for it", "- One time, in myth"], "sourceIds": ["wiki-brahmahatya"] },
+      { "theme": "peace-not-revenge", "id": "peace-kshama", "title": "Kshama, patience and forgiveness", "date": [-400, 400, "Manusmriti and the epics"],
+        "retelling": "The Sanskrit word kshama means patience and forgiveness. The law book of Manu puts it in a list of ten laws for all people, with self-control and purity. A person who forgives others becomes free from anger. A king must also have patience with people who speak against him in pain.",
+        "elements": ["+ Forgive and be patient", "+ Anger harms the person who has it", "~ The law books also have punishments, and warriors must fight"], "sourceIds": ["wiki-kshama"] }
+    ],
+    "notes": {
+      "heaven-and-earth-apart": ["partial", "In the Rigveda, Sky and Earth are father and mother of the gods. The Atharvaveda speaks about a cosmic pillar, the skambha, which holds up all things. We did not read a text here that tells who pushed them apart.", ["wiki-dyaus", "wiki-skambha"]]
+    },
+    "searched": ["confusion-of-languages"]
+  },
+  "jainism": {
+    "versions": [
+      { "theme": "seven-years-of-hunger", "id": "hunger-bhadrabahu", "title": "The twelve years of hunger", "date": [600, 1200, "Digambara tradition about c. 300 BCE; inscriptions from c. 600 CE"],
+        "retelling": "King Chandragupta has sixteen dreams in one night. The monk Bhadrabahu explains them. In one dream a serpent with twelve heads comes near: twelve years of death and hunger will come to the land. Bhadrabahu goes to the south of India with twelve thousand students. The king becomes a monk and goes with him.",
+        "elements": ["~ Twelve years", "+ A serpent with twelve heads", "+ The monk Bhadrabahu", "~ They go to another land"], "sourceIds": ["wiki-bhadrabahu"] },
+      { "theme": "strangers-at-the-door", "id": "guest-shreyansa", "title": "The first food for a monk", "date": [800, 1200, "Jain texts about the lives of the Tirthankaras"],
+        "retelling": "Rishabha is the first person who leaves his home and lives as a monk. People do not know how to give food to a monk, and he walks for 400 days without food. Then King Shreyansa remembers an earlier life and understands what to do. Jains remember this day in the festival of Akshaya Tritiya.",
+        "elements": ["~ Rishabha, a holy man", "+ King Shreyansa", "~ People do not know what he needs", "- ", "~ A festival remembers the gift"], "sourceIds": ["wiki-rishabha"] },
+      { "theme": "strong-hero", "id": "strong-bahubali", "title": "Bahubali wins and gives up", "date": [800, 900, "Adipurana, 9th century CE"],
+        "retelling": "Two brothers want one kingdom. To save their armies, they fight alone, with eyes, in water, and as wrestlers. Bahubali wins all three fights against his brother Bharata. But then he sees that the world has no value for him. He gives up everything and stands still for a year. Plants grow around his legs.",
+        "elements": ["~ His own body and will", "+ Three contests with his brother", "~ Pride and disgust with the world", "~ He becomes free"], "sourceIds": ["wiki-bahubali"] },
+      { "theme": "god-who-helps", "id": "help-dharanendra", "title": "The serpent god covers Parshva", "date": [800, 1400, "medieval Jain texts and pictures"],
+        "retelling": "Parshva sits in deep meditation. His enemy Kamath wants to stop him and sends rain without end. The water rises to his neck. The serpent god Dharanendra holds his hoods over the head of Parshva, and the goddess Padmavati protects his body. Parshva reaches full knowledge. In pictures, he has the hoods of a serpent over his head.",
+        "elements": ["~ An enemy with power over the rain", "+ Dharanendra and Padmavati", "+ They cover him from the water", "~ A holy man reaches his goal"], "sourceIds": ["wiki-parshvanatha"] },
+      { "theme": "the-one-who-will-come", "id": "come-padmanabha", "title": "The teachers of the next age", "date": [300, 1200, "Jain texts about the cycles of time"],
+        "retelling": "In each half of the wheel of time, twenty-four teachers come. In our half, Mahavira was the last one. In the next half, twenty-four new teachers will be born. The first will be Padmanabha. In an earlier life he was King Bimbisara, who lived at the time of Mahavira.",
+        "elements": ["+ Padmanabha, the first of twenty-four", "+ From a new birth on earth", "~ He shows the path. He does not judge", "- The wheel turns again and again"], "sourceIds": ["wiki-tirthankara"] },
+      { "theme": "messengers-and-guardians", "id": "angel-padmavati", "title": "Padmavati and the guardian gods", "date": [800, 1200, "medieval Jain texts and statues"],
+        "retelling": "Each of the great teachers has a male and a female guardian, a yaksha and a yakshi. Padmavati is the guardian of Parshva. With her husband Dharanendra, she protected him from an attack. A teacher who is free does not answer prayers, but many Jains ask the guardians for help in this life.",
+        "elements": ["+ Yakshas and yakshis", "- They do not bring a message", "+ They protect the teachers and the faithful", "+ Yes, for help in this life"], "sourceIds": ["wiki-padmavati"] }
+    ],
+    "notes": {
+      "false-accusation": ["uncertain", "Jains possibly tell the story of Sudarshana, a faithful man whom a queen accuses. We looked for a source and found none that we could open.", []],
+      "heaven-and-earth-apart": ["absent", "Jains teach that the universe has no beginning and no creator. Nobody made heaven and earth, and thus nobody separated them.", ["wiki-jain-god"]],
+      "people-from-clay": ["absent", "Jainism does not accept a god who makes the world. Souls have always existed, and they are born again and again.", ["wiki-jain-god"]],
+      "great-flood": ["absent", "The world does not start again after one flood. Time is a wheel with better and worse ages, and the last age of our half will be full of misery for 21,000 years.", ["wiki-jain-cosmology"]],
+      "confusion-of-languages": ["partial", "Jain texts tell the opposite: when a Tirthankara speaks in the holy assembly, all people and animals can understand him.", ["wiki-samavasarana"]],
+      "animal-that-speaks": ["partial", "In the holy assembly of a Tirthankara, the animals have their own hall and understand his words. They listen, but they do not speak.", ["wiki-samavasarana"]],
+      "waters-part": ["partial", "The word Tirthankara means a person who makes a ford. The teachers show a way across the sea of birth and death. The sea is an image.", ["wiki-jain-cosmology"]],
+      "wise-judge": ["absent", "In Jain teaching, the universe has no judge. Each act brings its own result. We did not find a story with a clever human judge.", ["wiki-jainism"]],
+      "divine-council": ["partial", "Gods, people, and animals come together in a round hall to hear a Tirthankara. The gods are listeners. They do not decide the fate of the world.", ["wiki-samavasarana"]],
+      "righteous-sufferer": ["partial", "People beat Mahavira and disturbed him in his meditation, and he stayed calm. The Jain answer is karma: pain comes from earlier deeds, and patience burns it away.", ["wiki-karma-jainism"]],
+      "wisdom-sayings": ["partial", "The Uttaradhyayana Sutra has 36 chapters with stories, parables, and advice. Some Jains believe that it has the words of Mahavira. Its goal is freedom, not success in life.", ["wiki-uttaradhyayana"]],
+      "love-songs": ["partial", "Neminatha is on his way to marry Rajmati when he hears the cries of animals that will be killed for the feast. He turns around and becomes a monk. The story ends love; it does not praise it.", ["wiki-neminatha"]],
+      "death-and-return": ["absent", "A soul that is free does not come back. All other souls are born again after death, but this is a law and not a victory.", ["wiki-mahavira"]],
+      "pyramids": ["partial", "Early Jains built stupas. Archaeologists found the remains of Jain stupas near Mathura.", ["wiki-jainism"]],
+      "scapegoat": ["absent", "Nobody can carry the karma of another person. Jain writers say that nothing can come between our acts and their fruit.", ["wiki-karma-jainism"]]
+    },
+    "searched": ["sons-of-god-and-giants", "do-not-look-back", "sacrifice-of-a-child", "child-in-danger", "plagues", "sun-stands-still", "giant-slain", "swallowed-by-a-fish", "gods-divide-the-world", "fallen-star", "hymn-to-the-sun", "trickster", "enjoy-your-days", "wonders-of-water-and-food", "lost-son", "good-shepherd", "raising-the-dead"]
+  },
+  "buddhism": {
+    "versions": [
+      { "theme": "gods-divide-the-world", "id": "divide-four-kings", "title": "The Four Heavenly Kings", "date": [-300, 500, "early Buddhist texts, and later art"],
+        "retelling": "Four kings guard the world, one for each direction. Each king leads an army of spirits. The king of the north is the chief, and he is also a lord of wealth. In Chinese temples, their large statues stand in a hall near the entrance. They protect the teaching of the Buddha.",
+        "elements": ["? The texts do not say who chose them", "+ North, south, east, and west", "- ", "- They work together"], "sourceIds": ["wiki-four-kings"] }
+    ],
+    "notes": {
+      "heaven-and-earth-apart": ["partial", "In the Aggañña Sutta, the world shrinks and grows again in long cycles. Nobody pushes heaven and earth apart. Beings of light come down and slowly become heavy.", ["wiki-agganna"]],
+      "sons-of-god-and-giants": ["partial", "The asuras are powerful demigods who fight the gods. They are one of the forms in which a being can be born. They are not children of gods and women.", ["wiki-asura-buddhism"]],
+      "seven-years-of-hunger": ["partial", "Buddhist texts say that war, sickness, and hunger will come when the teaching declines. After that, the world becomes better, and Maitreya will come. Nobody stores food.", ["wiki-maitreya"]],
+      "child-in-danger": ["partial", "In a Jataka story, a female spirit wants to take a baby and eat it. The wise Mahosadha finds the true mother and saves the child. The story is about wisdom, not about the future of the child.", ["wiki-judgment-solomon"]],
+      "waters-part": ["partial", "The Buddha can walk on water as if it were earth. He also comes through the air to stop a war about the water of a river. The river does not open.", ["wiki-buddha-miracles"]],
+      "sun-stands-still": ["partial", "A text about the powers of meditation says that a monk can touch the moon and the sun with his hand. The sun does not stop.", ["wiki-buddha-miracles"]],
+      "giant-slain": ["partial", "The enemies of the Buddha send a wild, drunk elephant against him. The Buddha makes it calm. He wins against a giant animal, and nobody dies.", ["wiki-buddha-miracles"]],
+      "enjoy-your-days": ["absent", "The Dhammapada (48) says the opposite: death takes a man who gathers flowers and thinks only about his pleasures. Life is short, and thus practice is urgent.", ["dhammapada-muller"]],
+      "good-shepherd": ["partial", "The Dhammapada (135) compares old age and death with a cowherd who drives his cows. In the Zen pictures of the ox, a man looks for his ox and tames it. The ox is his own mind.", ["dhammapada-muller", "wiki-ox-herding"]],
+      "scapegoat": ["absent", "The Dhammapada (165) says that purity and impurity belong to oneself, and that no one can purify another. Some local customs send evil away with an object, but we did not check them.", ["dhammapada-muller"]]
+    },
+    "searched": ["confusion-of-languages", "do-not-look-back", "swallowed-by-a-fish", "death-and-return"]
+  },
+  "sikhism": {
+    "versions": [
+      { "theme": "plagues", "id": "plague-har-krishan", "title": "The child Guru and the smallpox", "date": [1664, 1664, "1664 CE, in Delhi"], "sensitivity": { "type": "distress", "reason": "A child dies of a disease." },
+        "retelling": "Guru Har Krishan is a child when he comes to Delhi in 1664. Smallpox is in the city. Sikh tradition remembers that he helped the sick, and that he became sick himself. He died before his eighth birthday. The disease is not a punishment here. The holy person goes to the people who suffer.",
+        "elements": ["- Nobody sends it", "- ", "- ", "~ The Guru serves the sick and dies"], "sourceIds": ["wiki-har-krishan"] },
+      { "theme": "miraculous-birth", "id": "birth-nanak", "title": "The birth of Guru Nanak", "date": [1580, 1750, "birth stories of the 16th-18th century CE, about 1469"],
+        "retelling": "Nanak is born in 1469 in a village in the Punjab. His parents are a normal couple, and a Muslim midwife with the name Daultan helps. The stories say that the baby laughed like an adult, and that she was surprised. They also say that gods greeted him, and that people who read the stars saw his greatness.",
+        "elements": ["~ Mata Tripta, a married woman", "- A natural birth, not from a virgin", "+ He laughs like an adult", "+ The first Guru of the Sikhs"], "sourceIds": ["wiki-guru-nanak", "wiki-nanak-life"] }
+    ],
+    "notes": {
+      "heaven-and-earth-apart": ["partial", "A hymn of Guru Nanak says that in the beginning there was only darkness, no earth and no sky, only the order of God (Guru Granth Sahib 1035). God creates. Nobody pushes two bodies apart.", ["sggs-1035"]],
+      "false-accusation": ["partial", "The emperor Jahangir accused Guru Arjan of help for a rebel prince. The Guru did not become a Muslim, and he died after torture in 1606. The accusation is political, not about love.", ["wiki-guru-arjan"]],
+      "sun-stands-still": ["partial", "The child Nanak sleeps under a tree. In one story, the shadow of the tree does not move, and it protects him from the sun. In another story, a cobra gives the shade.", ["wiki-guru-nanak"]],
+      "god-who-helps": ["partial", "In a story about Panja Sahib, a man on a hill does not share his water. Guru Nanak helps his thirsty friend Mardana and stops a boulder with his hand. The helper is a teacher, not a god.", ["wiki-panja-sahib"]],
+      "gods-divide-the-world": ["absent", "Sikhs believe in one creator, Ik Onkar. No group of gods shares the world.", ["wiki-ik-onkar"]],
+      "divine-council": ["absent", "Sikhs believe in one creator, Ik Onkar. God does not ask a council of gods.", ["wiki-ik-onkar"]],
+      "trickster": ["partial", "In a story, Guru Nanak sleeps with his feet toward the Kaaba. A judge moves his feet away, and the Kaaba follows them. The surprise teaches that God is in all directions. Nanak is a teacher, not a cheat.", ["wiki-guru-nanak"]],
+      "wisdom-sayings": ["partial", "Guru Tegh Bahadur wrote more than a hundred hymns, and they are part of the Guru Granth Sahib. The whole book is teaching in songs, not a list of sayings.", ["wiki-tegh-bahadur"]],
+      "ages-of-metal": ["partial", "Sikhs also speak about our time as Kali Yuga, a dark age, because people love the things of the world. The gurus teach a way out in this same age.", ["wiki-sikhism"]],
+      "lost-son": ["partial", "The young Nanak gives the money of his father to feed hungry holy men. His father is angry and hits him. The son is not lost: he sees a better use of money.", ["wiki-guru-nanak"]],
+      "good-shepherd": ["partial", "The young Nanak takes care of the animals of his family. They go into a field and eat the crops, but later the field has no damage.", ["wiki-guru-nanak"]]
+    },
+    "searched": ["people-from-clay", "first-garden", "long-lived-ancestors", "sons-of-god-and-giants", "great-flood", "confusion-of-languages", "do-not-look-back", "seven-years-of-hunger", "waters-part", "animal-that-speaks", "wise-judge", "swallowed-by-a-fish", "dragon-of-the-sea", "fallen-star", "tree-of-the-world", "enjoy-your-days", "temptation-of-the-holy-one", "death-and-return", "raising-the-dead", "end-of-the-world", "pyramids", "scapegoat"]
+  },
+  "confucianism": {
+    "versions": [
+      { "theme": "false-accusation", "id": "accuse-gongye", "title": "Confucius trusts a man from prison", "date": [-480, -200, "Analects 5.1"],
+        "retelling": "Gongye Chang was in prison. Confucius says that he was not guilty of any crime. Then he does something strong: he gives this man his own daughter as a wife. The text does not say who accused him, or why. The point is the judge of character: a good person looks at the truth and not at the chains.",
+        "passages": [["although he was put in bonds, he had not been guilty of any crime", "Analects 5.1", "analects-legge"]],
+        "elements": ["+ Gongye Chang", "- ", "- ", "+ Prison", "+ He marries the daughter of Confucius"], "sourceIds": ["analects-legge"] },
+      { "theme": "ages-of-metal", "id": "ages-datong", "title": "The Great Unity", "date": [-300, -100, "Book of Rites, chapter Liyun"],
+        "retelling": "Confucius speaks about an old time with the name Great Unity. People loved not only their own parents and children. The old, the weak, and the lonely had what they needed. There were no thieves, and nobody closed the outer door. That time is gone. Later thinkers used the same words for a good future.",
+        "elements": ["~ A time of unity, and then our time", "+ Down", "+ Each family thinks about itself", "~ Later readers hope that it can return"], "sourceIds": ["wiki-datong"] }
+    ],
+    "notes": {
+      "strangers-at-the-door": ["partial", "The Analects start with the joy of friends who come from far away (1.1). It is a joy of learning together. No god comes in the clothes of a stranger.", ["analects-legge"]],
+      "waters-part": ["partial", "Yu the Great does not stop the flood with walls, as his father did. He digs channels, and the water goes to the sea. It is hard work, not a miracle.", ["wiki-yu"]],
+      "sun-stands-still": ["partial", "The Analects (19.21) compare the faults of a good man with an eclipse: all people see them, and when he changes, all people look up to him. It is an image, not a story.", ["analects-legge"]],
+      "ascent-to-heaven": ["partial", "The dead of a family become ancestors, and the living honor them. We did not find a story in which a living person goes up to heaven.", ["wiki-ancestor-china"]],
+      "gods-divide-the-world": ["partial", "Yu the Great divides the land into nine provinces after the flood. The one who divides is a human king, not a group of gods.", ["wiki-yu"]],
+      "dragon-of-the-sea": ["partial", "In a later legend, a yellow dragon and a black turtle help Yu against the flood. The dragon is a friend. Yu also kills a snake monster with nine heads.", ["wiki-yu"]],
+      "fallen-star": ["partial", "A bad ruler can lose the Mandate of Heaven, and then his family loses the throne. The one who falls is a king, and Heaven gives the mandate to another family.", ["wiki-mandate"]],
+      "scapegoat": ["partial", "In the Analects (20.1), a king asks Heaven to put the guilt of the people on him alone. A ruler carries the blame by his own choice.", ["analects-legge"]]
+    },
+    "searched": ["heaven-and-earth-apart", "people-from-clay", "long-lived-ancestors", "sons-of-god-and-giants", "confusion-of-languages", "do-not-look-back", "strong-hero", "giant-slain", "swallowed-by-a-fish", "god-who-helps", "divine-council", "hymn-to-the-sun", "messengers-and-guardians", "trickster", "tree-of-the-world", "holy-fire", "levels-of-heaven", "lost-son", "good-shepherd", "death-and-return", "raising-the-dead", "tree-of-life", "pyramids"]
+  },
+  "taoism": {
+    "versions": [
+      { "theme": "people-from-clay", "id": "clay-jade-emperor", "title": "The Jade Emperor makes people from clay", "date": [1000, 1900, "Chinese folk stories; the date is not certain"],
+        "retelling": "In one story, the Jade Emperor makes the first people from clay. He puts them in the sun to become hard. Then rain comes and damages some of the figures. This is why some people are sick or have a different body. In the more common story, the goddess Nüwa makes people from yellow clay.",
+        "elements": ["+ The Jade Emperor, or Nüwa", "+ Clay", "~ The sun makes them hard", "- "], "sourceIds": ["wiki-jade-emperor", "wiki-nuwa"], "note": "This story belongs to Chinese folk religion as much as to Taoism." },
+      { "theme": "god-who-helps", "id": "help-mazu", "title": "Mazu saves the sailors", "date": [1100, 1900, "stories about a woman of the 10th century CE"],
+        "retelling": "Lin Mo is a girl on an island near the coast of China. Her father and her brother are on the sea in a typhoon. She sits at her loom and goes into a trance, and her spirit holds the men above the water. Her mother wakes her, and she loses her brother. After her death, sailors pray to her as Mazu.",
+        "elements": ["~ The storm", "+ Mazu, first a human girl", "+ Her spirit saves men from the sea", "+ Sailors honor her in many countries"], "sourceIds": ["wiki-mazu"] },
+      { "theme": "love-songs", "id": "love-weaver", "title": "The Cowherd and the Weaver Girl", "date": [-200, 600, "old Chinese star story"],
+        "retelling": "Zhinü, the daughter of the Jade Emperor, comes down to earth. A cowherd hides her magic robe, and she becomes his wife. Later she finds the robe and visits her father in heaven. He makes a river in the sky between the two, the Milky Way. One time each year, on the seventh day of the seventh month, they can meet.",
+        "elements": ["+ A star and a cowherd", "+ Two stars and a river of light", "- It is a story about love and duty"], "sourceIds": ["wiki-jade-emperor"] },
+      { "theme": "good-shepherd", "id": "shepherd-wong-tai-sin", "title": "Wong Tai Sin and the stone sheep", "date": [300, 1000, "a legend about a man of the 4th century CE"],
+        "retelling": "A poor boy becomes a shepherd when he is eight years old. At fifteen, he meets an immortal on Red Pine Mountain and learns the Tao. The legend says that forty years later he could change stones into sheep. Today many people visit his temple in Hong Kong and ask him for help.",
+        "elements": ["+ Wong Tai Sin, a poor boy", "+ Real sheep, and then sheep from stones", "~ He helps the people who ask him"], "sourceIds": ["wiki-wong-tai-sin"] },
+      { "theme": "raising-the-dead", "id": "raise-nezha", "title": "Nezha gets a body from lotus roots", "date": [1550, 1620, "the novel Fengshen Yanyi, 16th century CE"], "sensitivity": { "type": "distress", "reason": "The story contains the suicide of a child." },
+        "retelling": "The wild boy Nezha brings his family into danger with the dragon kings, and he gives up his own life. His teacher, Taiyi Zhenren, does not leave him in death. He makes a new body from lotus roots and puts the soul of Nezha into it. Nezha comes back with a spear of fire and wheels of wind and fire.",
+        "elements": ["+ Nezha, a young god", "~ His teacher decides it", "+ He gets a new body from a lotus"], "sourceIds": ["wiki-nezha"] }
+    ],
+    "notes": {
+      "sons-of-god-and-giants": ["partial", "The first being, Pangu, is often a hairy giant with horns. He makes the world. He is not a child of a god and a woman.", ["wiki-pangu"]],
+      "great-flood": ["partial", "In one story behind the myth of Pangu, a brother and a sister are the only people who live after a flood. They float in a gourd. The atlas has the flood of Yu under Confucianism.", ["wiki-pangu"]],
+      "strangers-at-the-door": ["partial", "In the story of the Peach Blossom Spring, a fisherman finds a hidden village. The people receive him with kindness for more than a week. The guest is a normal man.", ["wiki-peach-blossom"]],
+      "do-not-look-back": ["partial", "The fisherman who leaves the Peach Blossom Spring makes marks on his way. He wants to come back, but nobody can find the place again. The rule here is not to tell others.", ["wiki-peach-blossom"]],
+      "false-accusation": ["partial", "Zhu Bajie tries to win a woman in heaven by force, when he is drunk. She reports him, and he must live on earth. The accusation is true.", ["wiki-zhu-bajie"]],
+      "waters-part": ["partial", "The Eight Immortals go across the sea, each with a personal magic object. The water does not open.", ["wiki-xian"]],
+      "strong-hero": ["partial", "The monkey king Sun Wukong has great strength and many magic arts. He has no secret weak point, but pride brings him trouble.", ["wiki-sun-wukong"]],
+      "giant-slain": ["partial", "Zhong Kui is a large man with a black beard and an angry face. He wins against ghosts and commands thousands of demons. Here the good one is the giant.", ["wiki-zhong-kui"]],
+      "wise-judge": ["partial", "People who are accused of a crime could go to the City God and ask him for a sign that they are innocent. The judge is a god, often the spirit of a good official.", ["wiki-city-god"]],
+      "righteous-sufferer": ["partial", "After his wife dies, Zhuangzi sits and drums on a bowl. His friend thinks that this is wrong. Zhuangzi answers that death is a change, as the seasons are. He does not ask who is guilty.", ["wiki-zhuangzi", "wiki-xian"]],
+      "lost-son": ["partial", "Nezha becomes the enemy of his father, and they fight. Another deity makes the son obey. They come together again by power, not by love.", ["wiki-nezha"]],
+      "ritual-washing": ["partial", "Before some great rites, Taoists have a time of purification with the name zhai. They do not eat some foods, and they say what they did wrong.", ["wiki-taoist-zhai"]]
+    },
+    "searched": ["rival-brothers", "confusion-of-languages", "sacrifice-of-a-child", "seven-years-of-hunger", "child-in-danger", "animal-that-speaks", "sun-stands-still", "hymn-to-the-sun", "holy-fire", "temple-inner-room", "pyramids"]
+  },
+  "mesoamerican": {
+    "versions": [
+      { "theme": "child-in-danger", "id": "babe-hero-twins", "title": "The twins on the anthill", "date": [1550, 1560, "Popol Vuh, 16th century CE, from older stories"],
+        "retelling": "Blood Moon gives birth to twins, Hunahpu and Xbalanque. They cry, and their grandmother wants them out of the house. Their older half brothers put them on an anthill. The twins live. Later they win against the lords of the underworld, and they become the sun and the moon.",
+        "elements": ["~ Their own family does not want them", "~ They live by their own power", "~ They grow up outside", "+ Heroes, and then sun and moon"], "sourceIds": ["wiki-hero-twins"] },
+      { "theme": "strong-hero", "id": "strong-zipacna", "title": "Zipacna, the maker of mountains", "date": [1550, 1560, "Popol Vuh, 16th century CE, from older stories"],
+        "retelling": "Zipacna is a giant caiman, and he says that he makes the mountains. Four hundred boys fear his strength and try to kill him in a deep hole. He cheats them, and he destroys their house on top of them. Then the hero twins make a false crab under a mountain. Zipacna is hungry, he goes in, and the mountain holds him.",
+        "elements": ["~ He is born with it", "+ He kills four hundred boys", "+ Hunger and pride", "+ A mountain falls on him"], "sourceIds": ["wiki-zipacna", "popol-vuh-spence"] },
+      { "theme": "god-who-helps", "id": "help-quetzalcoatl", "title": "Quetzalcoatl brings back the bones", "date": [1530, 1600, "Nahua texts of the 16th century CE"],
+        "retelling": "The people of the fourth world are dead. Quetzalcoatl does not accept this. He goes down to the lord of the dead and steals their bones. He falls, and the bones break. With his own blood he gives them life, and these are the people of today. He also gives people maize, books, and the calendar.",
+        "elements": ["+ The lord of the dead", "+ Quetzalcoatl", "+ Bones, blood, and maize", "+ People live again"], "sourceIds": ["wiki-five-suns", "wiki-quetzalcoatl"] },
+      { "theme": "gods-divide-the-world", "id": "divide-tezcatlipocas", "title": "The four Tezcatlipocas", "date": [1530, 1600, "Nahua texts of the 16th century CE"],
+        "retelling": "The first divine pair has four sons, and all have the name Tezcatlipoca. Each has a color: black, white, blue, and red. The white one is Quetzalcoatl, and the blue one is Huitzilopochtli. Together they make the world. But the black one and the white one also fight, and in this fight they destroy older worlds.",
+        "elements": ["~ Four sons of the first pair", "~ Four colors", "- ", "+ They destroy older worlds"], "sourceIds": ["wiki-tezcatlipoca"] },
+      { "theme": "love-songs", "id": "love-popoca", "title": "Popocatépetl and Iztaccíhuatl", "date": [1600, 2000, "a popular story; the date is not certain"],
+        "retelling": "The princess Iztaccíhuatl loves the warrior Popocatépetl. Her father sends him to war and promises her as his wife. A false message says that he is dead, and she dies of sorrow. He comes back and carries her body to the hills. The gods cover them with snow, and they become two mountains near Mexico City.",
+        "elements": ["+ A princess and a warrior", "+ Snow, fire, and two mountains", "~ The gods change them"], "sourceIds": ["wiki-popocatepetl-legend"] },
+      { "theme": "raising-the-dead", "id": "raise-twins", "title": "The twins come back from the river", "date": [1550, 1560, "Popol Vuh, 16th century CE, from older stories"], "sensitivity": { "type": "violence", "reason": "People die by fire and by sacrifice." },
+        "retelling": "The lords of the underworld burn the hero twins and put the dust of their bones in a river. In the water, the twins get new bodies, first as two catfish and then as boys. They dance, and they kill each other and come back to life. The lords want the same wonder for themselves. The twins kill them, and this time nobody comes back.",
+        "elements": ["+ The hero twins", "- Nobody. It is their own plan", "+ They come back as fish, and then as boys"], "sourceIds": ["wiki-hero-twins"] },
+      { "theme": "prayer-and-direction", "id": "pray-kiche", "title": "The first people pray for the sun", "date": [1550, 1560, "Popol Vuh, 16th century CE, from older stories"],
+        "retelling": "In the Popol Vuh, the first people of the Kʼicheʼ live in the dark. They lift their eyes to heaven and pray to the Creator and the Former. They ask for a life in peace and for the sun. No sun comes, and they are afraid. Then they go to the place Tulan, and there they receive their gods.",
+        "elements": ["+ Spoken words, with eyes to heaven", "? The text does not say it", "~ Up, to heaven", "+ The Creator and the Former"], "sourceIds": ["popol-vuh-spence"] }
+    ],
+    "notes": {
+      "strangers-at-the-door": ["partial", "The lords of the underworld invite their guests to a seat of honor, but the seat is a red-hot stone. They are bad hosts, and later they lose their power.", ["popol-vuh-spence"]],
+      "false-accusation": ["partial", "Blood Moon is pregnant by a miracle. Her father does not believe her and wants her killed. The messengers believe her and let her go. Here the woman is the innocent one.", ["wiki-hero-twins"]],
+      "waters-part": ["uncertain", "The Popol Vuh possibly says that the ancestors came across the sea on stones, as if there were no water. We know this only from general knowledge and did not check the passage.", []],
+      "seven-years-of-hunger": ["partial", "In the Popol Vuh, the first people suffer from cold and hunger at Tulan. The text gives no number of years and no wise plan.", ["popol-vuh-spence"]],
+      "plagues": ["partial", "In the 16th century, a disease with the Nahuatl name cocoliztli killed millions of people in Mexico. This is history, not a story about a god who punishes.", ["wiki-cocoliztli"]],
+      "wise-judge": ["partial", "Nezahualcoyotl, king of Texcoco, had a system of 80 laws, and people had great respect for his judges. We did not find a story with a clever test.", ["wiki-nezahualcoyotl"]],
+      "swallowed-by-a-fish": ["partial", "The dust of the dead hero twins goes into a river, and they come back first as catfish. The fish is a step from death to life, but it does not swallow them.", ["wiki-hero-twins"]],
+      "one-with-the-divine": ["partial", "Aztec priests saw many gods as sides of one power, teotl, which is in all things. We did not find a method by which a person becomes one with it.", ["wiki-teotl", "wiki-aztec-philosophy"]],
+      "the-holy-name": ["partial", "The Popol Vuh says that Heart of Heaven is the name of God. We did not find a rule that forbids the name, or a practice of repeating it.", ["popol-vuh-1-1"]],
+      "wisdom-sayings": ["partial", "Aztec thinkers taught that a good life has balance, because the earth is not stable. Poems with the name of Nezahualcoyotl say that life is short, but specialists doubt that he wrote all of them.", ["wiki-aztec-philosophy", "wiki-nezahualcoyotl"]],
+      "peace-not-revenge": ["partial", "The goddess Tlazolteotl forgives the wrong deeds of people who confess to her priests. It is forgiveness by a goddess, not a rule to forgive enemies.", ["wiki-tlazolteotl"]],
+      "truth-and-honesty": ["partial", "People could tell their wrong deeds to a priest of the goddess Tlazolteotl, and she cleaned them. The truth here is a part of healing.", ["wiki-tlazolteotl"]]
+    },
+    "searched": ["long-lived-ancestors", "do-not-look-back", "righteous-sufferer", "lost-son", "good-shepherd", "golden-rule", "care-for-the-poor"]
+  }
+}

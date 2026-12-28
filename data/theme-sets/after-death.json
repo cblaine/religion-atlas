@@ -92,7 +92,7 @@
     { "from": "raise-asclepius", "to": "raise-lazarus", "cause": "independent", "confidence": "speculative", "same": ["A healer and son of a god brings back the dead"], "different": ["Zeus punishes the healer", "In John, God sends the healer"], "explanation": "Early Christians and their critics already compared Jesus with Asclepius. The comparison was famous, but it does not show the origin of the story.", "sourceIds": ["wiki-asclepius", "apollodorus-3"], "status": "draft" }
   ],
   "agree": "Love does not accept death without a fight. Often it is a woman who does not go away.",
-  "disagree": "In the Bible, God can give life back. In Greece, the order of the world does not permit it. In India, Savitri wins with her mind. The Buddha gives no miracle, but insight. In the Egyptian and Norse stories, only animals come back.",
+  "disagree": "In the Bible, God can give life back. In Greece, the order of the world does not permit it. In India, Savitri wins with her mind. The Buddha gives no miracle, but insight. In the Egyptian and Norse stories, only animals come back. The hero twins of the Popol Vuh plan their own death and return, and nobody weeps for them.",
   "reflection": ["Which helps more: hope for a miracle, or the knowledge that all people mourn?"]
 },
 {

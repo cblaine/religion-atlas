@@ -109,6 +109,7 @@ for (const th of themes) {
   for (const c of th.checkedDates ?? []) need(th.versions.some((v) => v.id === c), w, `checkedDates: unknown version "${c}"`);
   for (const t of tier1) need(seen.has(t.id) !== (t.id in th.coverage), w, `"${t.id}" needs a version or a coverage state, and not both`);
   for (const [t, s] of Object.entries(th.coverage)) need(traditionIds.has(t) && STATES.includes(s), w, `incorrect coverage "${t}: ${s}"`);
+  for (const [t, list] of Object.entries(th.coverageSources)) checkSources(list, 'source-checked', `${w} note for ${t}`);
   for (const p of th.path ?? []) { need(versionIds.has(p.versionId) && LEVELS.includes(p.confidence), `${w} path`, 'unknown version or confidence'); checkSources(p.sourceIds, th.status, `${w} path`); }
 }
 
@@ -156,23 +157,71 @@ for (const b of beliefs) {
   for (const t of [...Object.keys(b.teach), ...Object.keys(b.differ)]) need(traditionIds.has(t), `belief ${b.id}`, `unknown tradition "${t}"`);
   need(b.theme ? themeIds.has(b.theme) : questionIds.has(b.question), `belief ${b.id}`, 'unknown theme or question');
 }
+
+// The files of the Learn section, the daily life questions, and the comparisons of two religions.
+const LEARN = ['claims', 'words', 'figures', 'teachers', 'feasts', 'theories'];
+const learn = Object.fromEntries(await Promise.all(LEARN.map(async (f) => [f, await json(`learn/${f}.json`)])));
+const [daily, pairs] = await Promise.all(['daily.json', 'pairs.json'].map(json));
+const learnIds = Object.fromEntries(LEARN.map((f) => [f, ids(learn[f], f)])), dailyIds = ids(daily, 'daily');
+const tier1Ids = new Set(tier1.map((t) => t.id));
+
+function checkGo(go, where) {
+  const [, page, id, query] = go.match(/^#\/(\w+)(?:\/([\w-]+))?(?:\?(.*))?$/) ?? [];
+  const q = new URLSearchParams(query);
+  const ok = { theme: themeIds, tradition: traditionIds, link: linkIds, learn: new Set([undefined, 'quiz', ...LEARN]) }[page];
+  need(['river', 'compare', 'threads', 'themes', 'theme', 'tradition', 'link', 'bible', 'learn', 'my'].includes(page) && (!ok || ok.has(id)), where, `incorrect address ${go}`);
+  for (const v of [q.get('v'), ...(q.get('compare')?.split(',') ?? [])].filter(Boolean)) need(themes.find((t) => t.id === id)?.versions.some((x) => x.id === v), where, `unknown version "${v}"`);
+  if (q.get('q')) need((q.get('tab') === 'daily' ? dailyIds : questionIds).has(q.get('q')), where, `unknown question in ${go}`);
+  if (q.get('tab') === 'pair') for (const k of ['a', 'b']) need(!q.has(k) || tier1Ids.has(q.get(k)), where, `unknown tradition in ${go}`);
+  if (page === 'learn' && q.get('at')) need(learnIds[id]?.has(q.get('at')), where, `unknown place in ${go}`);
+  if (page === 'river' && q.get('theme')) need(themeIds.has(q.get('theme')), where, `unknown theme in ${go}`);
+}
+const checkViews = (views, where) => { for (const t of Object.keys(views ?? {})) need(traditionIds.has(t), where, `unknown tradition "${t}"`); };
+
 for (const p of paths) {
   need(p.steps.length >= 5 && p.steps.length <= 10, `path ${p.id}`, 'a path needs 5 to 10 steps');
-  for (const s of p.steps) {
-    const [, page, id, query] = s.go.match(/^#\/(\w+)(?:\/([\w-]+))?(?:\?(.*))?$/) ?? [];
-    const q = new URLSearchParams(query);
-    const ok = { theme: themeIds, tradition: traditionIds, link: linkIds }[page];
-    need(['river', 'compare', 'theme', 'tradition', 'link', 'bible'].includes(page) && (!ok || ok.has(id)), `path ${p.id}`, `incorrect address ${s.go}`);
-    for (const v of [q.get('v'), ...(q.get('compare')?.split(',') ?? [])].filter(Boolean)) need(themes.find((t) => t.id === id)?.versions.some((x) => x.id === v), `path ${p.id}`, `unknown version "${v}"`);
-    if (q.get('q')) need(questionIds.has(q.get('q')), `path ${p.id}`, `unknown question in ${s.go}`);
-    if (page === 'river' && q.get('theme')) need(themeIds.has(q.get('theme')), `path ${p.id}`, `unknown theme in ${s.go}`);
+  for (const s of p.steps) checkGo(s.go, `path ${p.id}`);
+}
+for (const f of LEARN) for (const x of learn[f]) {
+  const w = `${f} ${x.id}`;
+  need(x.sourceIds?.length, w, 'no source');
+  checkSources(x.sourceIds, 'source-checked', w);
+  checkSens(x.sensitivity, w);
+  checkViews(x.views, w);
+  if (x.go) checkGo(x.go, w);
+  if (x.traditionId) need(traditionIds.has(x.traditionId), w, `unknown tradition "${x.traditionId}"`);
+}
+for (const c of learn.claims) {
+  need(['false', 'half', 'misleading', 'disputed'].includes(c.verdict) && c.claim && c.text, `claims ${c.id}`, 'the claim, the verdict, or the text is missing');
+  if (c.quote) checkSources([c.quote[2]], 'source-checked', `claims ${c.id}`);
+}
+const KINDS = ['year', 'light', 'spring', 'turn', 'harvest', 'freedom', 'victory', 'birth', 'holy-word', 'dead', 'memory'];
+for (const f of learn.feasts) need(KINDS.includes(f.kind) && f.months.every((m) => m >= 1 && m <= 12) && f.when && f.text, `feasts ${f.id}`, 'the months, the time, or the text is not correct');
+for (const t of learn.teachers) for (const k of ['when', 'start', 'turn', 'message', 'problem', 'end', 'after']) need(t[k], `teachers ${t.id}`, `"${k}" is empty`);
+for (const t of learn.theories) for (const k of ['idea', 'strong', 'weak']) need(t[k], `theories ${t.id}`, `"${k}" is empty`);
+for (const d of daily) {
+  const g = new Set(d.groups.map((x) => x.id)), w = `daily ${d.id}`;
+  need(d.agree && d.disagree, w, 'both "agree" and "disagree" are mandatory');
+  checkSens(d.sensitivity, w);
+  for (const t of tier1) need(d.answers[t.id], w, `no answer for "${t.id}"`);
+  for (const [t, a] of Object.entries(d.answers)) {
+    need(tier1Ids.has(t) && a.text && a.g.length && a.g.every((x) => g.has(x)), w, `incorrect answer for "${t}"`);
+    checkSources(a.s, a.s.length ? 'source-checked' : 'draft', `${w} ${t}`);
   }
+}
+ids(pairs.map((p) => ({ id: [p.a, p.b].sort().join(' and ') })), 'pairs');
+for (const p of pairs) {
+  const w = `pair ${p.a} and ${p.b}`;
+  need(tier1Ids.has(p.a) && tier1Ids.has(p.b) && p.a !== p.b, w, 'unknown tradition');
+  need(p.title && p.relation && p.same?.length && p.different?.length && p.mistake, w, 'a text is missing');
+  checkSens(p.sensitivity, w);
+  checkSources(p.sourceIds, 'source-checked', w);
 }
 
 const count = (list) => `${list.filter((x) => x.status !== 'draft').length} of ${list.length}`;
 console.log(`${index.traditions.length} traditions, ${themes.length} themes, ${sources.length} sources`);
 console.log(`Source-checked: ${count(versions)} versions, ${count(links)} links`);
-const used = JSON.stringify([links, themes, index, bible]) + JSON.stringify(await Promise.all(tier1.map((t) => json(`traditions/${t.id}.json`))));
+const used = JSON.stringify([links, themes, index, bible, learn, daily, pairs]) + JSON.stringify(await Promise.all(tier1.map((t) => json(`traditions/${t.id}.json`))));
 const unused = sources.filter((s) => !used.includes(`"${s.id}"`)).map((s) => s.id);
 if (unused.length) console.log(`Note: no entry uses these sources: ${unused.join(', ')}`);
 for (const p of problems) console.log(`PROBLEM ${p}`);

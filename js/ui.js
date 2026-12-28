@@ -96,7 +96,7 @@ export function causeTag(l) {
 
 export function lineSample(l) {
   const c = CONFIDENCE[l.confidence];
-  const color = l.group === 'parallel' ? CAUSE[l.cause].color : '#5f584d';
+  const color = l.group === 'parallel' ? CAUSE[l.cause].color : 'var(--c-unknown)';
   const ns = 'http://www.w3.org/2000/svg';
   const svg = document.createElementNS(ns, 'svg');
   svg.setAttribute('width', 44); svg.setAttribute('height', 8); svg.setAttribute('aria-hidden', 'true');

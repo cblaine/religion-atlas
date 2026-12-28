@@ -1,13 +1,17 @@
-// Makes full source records from the short lists in data/source-sets.json.
+// Makes full source records from the short lists in data/source-sets.json and data/source-sets-2.json.
 // The application and the tools use this file, so that both see the same records.
 
 const JPS = 'english%7CThe%20Holy%20Scriptures:%20A%20New%20Translation%20(JPS%201917)';
 // The names of the books in the addresses of ebible.org. Add a code here before you use a new book.
 const WEB_CODES = { Matthew: 'MAT', Mark: 'MRK', Luke: 'LUK', John: 'JHN', Acts: 'ACT', '1 Corinthians': '1CO', Hebrews: 'HEB', James: 'JAS', Revelation: 'REV',
-  Romans: 'ROM', '1 John': '1JN', '1 Peter': '1PE', '2 Peter': '2PE' };
+  Romans: 'ROM', '1 John': '1JN', '1 Peter': '1PE', '2 Peter': '2PE', Galatians: 'GAL', '2 Corinthians': '2CO', '1 Timothy': '1TI', Philippians: 'PHP' };
 
-export function expandSources(sources, sets) {
-  const out = [...sources];
+// Each list has the day on which its sources were opened. "lists" are these files, in order.
+export const SOURCE_LISTS = ['source-sets.json', 'source-sets-2.json'];
+export const expandSources = (sources, lists) => [...sources, ...lists.flatMap(expandList)];
+
+function expandList(sets) {
+  const out = [];
   const add = (r) => out.push({ authors: [], year: null, type: 'text', perspective: 'tradition', rights: 'public-domain', ...r, checkedOn: sets.unopened.includes(r.id) ? null : sets.checkedOn });
   for (const [id, article] of Object.entries(sets.wikipedia)) {
     add({ id: `wiki-${id}`, type: 'web', perspective: 'reference', title: article, authors: ['Wikipedia contributors'], url: `https://en.wikipedia.org/wiki/${encodeURI(article.replaceAll(' ', '_'))}`, rights: 'CC-BY-SA' });

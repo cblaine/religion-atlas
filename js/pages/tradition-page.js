@@ -8,7 +8,7 @@ const bullets = (items) => h('ul', {}, items.map((i) => h('li', {}, i)));
 export async function traditionPage(view, id) {
   const t = db.traditions.get(id);
   if (!t) return false;
-  const [d, questions] = await Promise.all([t.tier === 1 ? detail(id) : null, load('questions.json')]);
+  const [d, questions, pairs, daily] = await Promise.all([t.tier === 1 ? detail(id) : null, ...['questions.json', 'pairs.json', 'daily.json'].map(load)]);
   const versions = versionsOf(id);
   const links = linksOf(id);
   const lineage = links.filter((l) => l.group === 'lineage');
@@ -28,6 +28,8 @@ export async function traditionPage(view, id) {
       ? [gate(t.sensitivity, t.name, () => h('p', { class: 'lead' }, t.summary)), h('p', { class: 'muted' }, 'This is a short entry. Its text and dates are not checked yet.')]
       : [
         h('p', { class: 'lead' }, d.summary),
+        h('nav', { class: 'chips', 'aria-label': 'Comparisons' }, pairs.filter((p) => p.a === id || p.b === id).map((p) => db.traditions.get(p.a === id ? p.b : p.a)).map((o) =>
+          h('a', { class: 'chip', href: hashFor('compare', null, { tab: 'pair', a: id, b: o.id }) }, swatch(o), `Compare with ${o.name}`)), h('a', { class: 'chip', href: hashFor('compare', null, { tab: 'pair', a: id }) }, 'Compare with another tradition')),
         figure(d.image),
         h('section', {}, h('h2', {}, 'Origin: two accounts'), status(d.origin.status),
           h('div', { class: 'accounts' },
@@ -45,6 +47,8 @@ export async function traditionPage(view, id) {
             h('div', {}, h('h3', {}, 'Practices'), bullets(d.practices)), h('div', {}, h('h3', {}, 'Places'), bullets(d.places)))),
         h('section', {}, h('h2', {}, 'Answers to the large questions'), status('draft'),
           h('dl', { class: 'answers' }, questions.map((q) => h('div', {}, h('dt', {}, link(hashFor('compare', null, { tab: 'questions', q: q.id }), q.question)), h('dd', {}, q.answers[id].text))))),
+        h('section', {}, h('h2', {}, 'Daily life'),
+          h('dl', { class: 'answers' }, daily.map((q) => h('div', {}, h('dt', {}, link(hashFor('compare', null, { tab: 'daily', q: q.id }), q.question)), h('dd', {}, gate(q.sensitivity, q.question, () => h('span', {}, q.answers[id].text, ' ', cite(q.answers[id].s)))))))),
         d.sensitivityNotes && h('section', {}, h('h2', {}, 'Sensitive subjects'), d.sensitivityNotes.map((n) => gate(n, n.title, () => h('div', { class: 'claim' }, h('h3', {}, n.title), h('p', {}, n.text), status('draft')))))
       ],
 

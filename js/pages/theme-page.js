@@ -73,11 +73,11 @@ export function themePage(view, id, params) {
         h('ol', { class: 'events' }, theme.path.map((p) => h('li', {}, h('span', { class: 'when' }, p.date), h('div', {}, h('p', {}, p.text, ' ', link(hashFor('theme', id, { v: p.versionId }), 'Read it')), h('span', { class: 'conf', title: CONFIDENCE[p.confidence].text }, CONFIDENCE[p.confidence].name), ' ', cite(p.sourceIds)))))),
       h('section', {}, h('h2', {}, 'Connections and their causes'), h('ul', { class: 'plain' }, db.links.filter((l) => l.themeId === id).map((l) => linkRow(l, true)))),
       rest.length > 0 && h('section', {}, h('h2', {}, 'Other traditions'),
-        h('p', { class: 'muted' }, '“Not researched” means that the atlas has no checked answer yet. It does not mean that the tradition has no such idea.'),
-        h('ul', { class: 'coverage' }, rest.map(([t, s]) => h('li', {}, traditionLink(db.traditions.get(t)), ` ${STATE[s]}. `, theme.coverageNotes[t] && h('span', { class: 'muted' }, theme.coverageNotes[t]))))),
+        h('p', { class: 'muted' }, '“Not found” describes the sources of this atlas. It is not proof that the tradition has no such idea.'),
+        h('ul', { class: 'coverage' }, rest.map(([t, s]) => h('li', {}, traditionLink(db.traditions.get(t)), ` ${STATE[s]}. `, theme.coverageNotes[t] && h('span', { class: 'muted' }, theme.coverageNotes[t]), theme.coverageSources[t] && cite(theme.coverageSources[t]))))),
       h('section', { id: 'reflection' }, h('h2', {}, 'Questions for you'), h('p', { class: 'muted' }, 'There is no correct answer. Your text stays in this browser.'),
         theme.reflection.map((q, i) => textBox('reflections', `${id}:${i}`, q))),
-      h('section', {}, h('h2', {}, 'Sources'), sourceList([...(theme.sourceIds ?? []), ...theme.versions.flatMap((v) => [...v.sourceIds, ...v.passages.map((p) => p.sourceId)]), ...db.links.filter((l) => l.themeId === id).flatMap((l) => l.sourceIds)])),
+      h('section', {}, h('h2', {}, 'Sources'), sourceList([...(theme.sourceIds ?? []), ...Object.values(theme.coverageSources).flat(), ...theme.versions.flatMap((v) => [...v.sourceIds, ...v.passages.map((p) => p.sourceId)]), ...db.links.filter((l) => l.themeId === id).flatMap((l) => l.sourceIds)])),
       noteBox(`theme:${id}`)))));
 
   // Go to the part that the address names.

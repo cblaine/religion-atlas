@@ -7,6 +7,7 @@ import { themesPage, themePage } from './pages/theme-page.js';
 import { comparePage } from './pages/compare-page.js';
 import { biblePage } from './pages/bible-page.js';
 import { threadsPage } from './pages/threads-page.js';
+import { learnPage } from './pages/learn-page.js';
 import { myPage } from './pages/my-page.js';
 import { linkPage, pathsPage, searchPage, aboutPage, drawPathbar } from './pages/other-pages.js';
 
@@ -22,6 +23,7 @@ const pages = {
   theme: ({ id, params }) => themePage(view, id, params),
   compare: ({ params }) => comparePage(view, params),
   link: ({ id }) => linkPage(view, id),
+  learn: ({ id, params }) => learnPage(view, id, params),
   paths: () => pathsPage(view),
   my: () => myPage(view),
   search: ({ params }) => searchPage(view, params.get('q') ?? ''),
@@ -35,7 +37,7 @@ async function route() {
     await loadCore();
     if (mine !== ticket) return;
     for (const a of document.querySelectorAll('[data-nav]')) {
-      const on = a.dataset.nav === (r.page === 'theme' ? 'themes' : r.page);
+      const on = a.dataset.nav === ({ theme: 'themes', paths: 'learn' }[r.page] ?? r.page);
       if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
     }
     if (r.page === 'river') {

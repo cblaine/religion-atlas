@@ -6,7 +6,7 @@
 import { readFile, writeFile, mkdir, access } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
-import { expandSources } from '../js/sources.js';
+import { expandSources, SOURCE_LISTS } from '../js/sources.js';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const cache = path.join(root, 'research', 'cache');
@@ -60,7 +60,7 @@ async function fetchOne({ id, url, fetchUrl }, retry = false) {
 
 await mkdir(cache, { recursive: true });
 let list = JSON.parse(await readFile(listFile, 'utf8'));
-if (listFile.endsWith('sources.json')) list = expandSources(list, JSON.parse(await readFile(path.join(root, 'data', 'source-sets.json'), 'utf8')));
+if (listFile.endsWith('sources.json')) list = expandSources(list, await Promise.all(SOURCE_LISTS.map(async (f) => JSON.parse(await readFile(path.join(root, 'data', f), 'utf8')))));
 const queue = [...list];
 await Promise.all(Array.from({ length: 5 }, async () => {
   while (queue.length) console.log(await fetchOne(queue.shift()));

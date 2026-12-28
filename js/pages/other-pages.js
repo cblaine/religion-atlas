@@ -3,6 +3,7 @@ import { h, hashFor, link, announce } from '../util.js';
 import { db, load, CAUSE, CONFIDENCE, LINEAGE, STATE } from '../data.js';
 import { linkTitle, linkBody, saveButton, noteBox, swatch, cite, status } from '../ui.js';
 import * as store from '../store.js';
+import { learnEntries } from './learn-page.js';
 
 export function linkPage(view, id) {
   const l = db.linkById.get(id);
@@ -13,16 +14,19 @@ export function linkPage(view, id) {
   return linkTitle(l);
 }
 
-export async function pathsPage(view) {
+export async function pathCards() {
   const paths = await load('paths.json');
   const now = store.read().path;
-  view.replaceChildren(h('article', { class: 'page' }, h('h1', {}, 'Guided paths'),
-    h('p', { class: 'lead' }, 'A path takes you through the atlas in a few steps. You can stop at any time and continue later.'),
-    h('ul', { class: 'cards' }, paths.map((p) => {
-      const here = now?.id === p.id;
-      return h('li', {}, h('div', { class: 'card' }, h('strong', {}, p.title), h('span', {}, p.summary), h('small', {}, `${p.steps.length} steps`),
-        h('span', { class: 'row' }, here && h('button', { class: 'btn primary', onclick: () => goStep(p, now.step) }, `Continue at step ${now.step + 1}`), h('button', { class: here ? 'btn' : 'btn primary', onclick: () => goStep(p, 0) }, here ? 'Start again' : 'Start'))));
-    }))));
+  return h('ul', { class: 'cards' }, paths.map((p) => {
+    const here = now?.id === p.id;
+    return h('li', {}, h('div', { class: 'card' }, h('strong', {}, p.title), h('span', {}, p.summary), h('small', {}, `${p.steps.length} steps`),
+      h('span', { class: 'row' }, here && h('button', { class: 'btn primary', onclick: () => goStep(p, now.step) }, `Continue at step ${now.step + 1}`), h('button', { class: here ? 'btn' : 'btn primary', onclick: () => goStep(p, 0) }, here ? 'Start again' : 'Start'))));
+  }));
+}
+
+export async function pathsPage(view) {
+  view.replaceChildren(h('article', { class: 'page' }, h('p', { class: 'crumb' }, link('#/learn', 'Learn')), h('h1', {}, 'Guided paths'),
+    h('p', { class: 'lead' }, 'A path takes you through the atlas in a few steps. You can stop at any time and continue later.'), await pathCards()));
   return 'Guided paths';
 }
 
@@ -81,6 +85,12 @@ export async function searchPage(view, q) {
     for (const s of b.stories) push('Bible passage', s.name, hashFor('bible', slug), `${b.book === 'Letters' ? '' : `${b.book} `}${s.ref}. ${s.text ?? ''}`);
   }
   for (const x of questions) push('Question', x.question, hashFor('compare', null, { tab: 'questions', q: x.id }), `${x.agree} ${x.disagree}`);
+  for (const x of await load('daily.json')) push('Daily life', x.question, hashFor('compare', null, { tab: 'daily', q: x.id }), `${x.agree} ${x.disagree}`, x.sensitivity, `${x.id} ${Object.values(x.answers).map((a) => a.text).join(' ')}`);
+  for (const p of await load('pairs.json')) {
+    const names = [p.a, p.b].map((t) => db.traditions.get(t).name).join(' and ');
+    push('Comparison', `${names}: ${p.title}`, hashFor('compare', null, { tab: 'pair', a: p.a, b: p.b }), p.relation, p.sensitivity, [...p.same, ...p.different].join(' '));
+  }
+  for (const x of await learnEntries()) push(x.type, x.title, x.href, x.text, x.sens, x.extra);
   const hits = words.length ? items.filter((i) => words.every((w) => i.all.includes(w)))
     .map((i) => ({ ...i, score: words.reduce((n, w) => n + (i.head.startsWith(w) ? 3 : i.head.includes(w) ? 2 : 0), 0) }))
     .sort((a, b) => b.score - a.score).slice(0, 60) : [];
@@ -113,10 +123,12 @@ export function aboutPage(view) {
       h('p', {}, 'For most of the shorter themes, the check covered the main claims and all quotations, not each small detail. Many dates in these themes have the label “Date not checked”.'),
       h('p', {}, 'The ', link('#/bible', 'list of Bible stories'), ' contains passages with a known parallel. It does not contain the full Bible.'),
       h('p', {}, 'Many sources are reference articles such as Wikipedia. They are good for an overview, but a specialist book is better for a disputed question. Old translations are free to use, but modern scholars sometimes translate differently.'),
-      h('p', {}, 'In tables, “', STATE['not-researched'], '” means that the atlas has no checked answer yet. “', STATE.absent, '” means that the checked text does not contain it.')),
+      h('p', {}, 'In tables, “', STATE.partial, '” means that a tradition has something related, but not the same thing. “', STATE.absent, '” has two meanings, and the note tells you which one. Either the tradition gives a different answer, or we searched our sources and found nothing. A search that finds nothing is not proof.'),
+      h('p', {}, 'The section ', link('#/learn', 'Learn'), ' explains words, common claims, shared figures, teachers, feasts, and theories. All entries there have a source that the AI opened. In “Daily life”, an answer with the label “No source yet” comes from general knowledge.'),
+      h('p', {}, 'The texts about two religions and the number table on the ', link('#/compare?tab=pair', 'Compare page'), ' are simple. The numbers count shared groups of answers in this atlas. They do not measure how near two religions are.')),
     h('section', {}, h('h2', {}, 'Sensitive content'), h('p', {}, 'The atlas does not leave out sensitive content. It shows a warning first, with the reason. You decide.')),
     h('section', {}, h('h2', {}, 'A point of comparison'), h('p', {}, h('strong', {}, `${db.index.comparison.name}. `), db.index.comparison.text)),
-    h('section', {}, h('h2', {}, 'Your data'), h('p', {}, 'Notes, answers, and saved items stay in your browser. The site has no accounts and no tracking.')),
+    h('section', {}, h('h2', {}, 'Your data'), h('p', {}, 'Notes, answers, saved items, and your choice of light or dark mode stay in your browser. The site has no accounts and no tracking.')),
     h('section', {}, h('h2', {}, 'Licenses'), h('p', {}, 'The drawing uses D3 (ISC license). The fonts are EB Garamond, Alegreya Sans, and IM Fell English SC (SIL Open Font License). Each image names its author and license.'))));
   return 'About';
 }

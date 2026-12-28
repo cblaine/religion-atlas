@@ -37,6 +37,8 @@ function* passages(node) {
 let total = 0, bad = 0;
 const documents = (await readAll()).themes.map((t) => [t.id, t]);
 for (const f of await readdir(path.join(root, 'data', 'traditions'))) documents.push([f, await json(`traditions/${f}`)]);
+// The list of claims has quotations in the short form [text, place, source].
+for (const c of await json('learn/claims.json')) if (c.quote) documents.push([`claim ${c.id}`, { passages: [{ text: c.quote[0], locator: c.quote[1], sourceId: c.quote[2] }] }]);
 for (const [name, doc] of documents) {
   for (const p of passages(doc)) {
     total++;

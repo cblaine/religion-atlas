@@ -104,7 +104,7 @@
     { "from": "tempt-buddha", "to": "tempt-jesus", "cause": "independent", "confidence": "speculative", "same": ["A lonely place, hunger or effort, three attacks", "A new teacher starts his work after it"], "different": ["Mara is the power of desire and death", "The devil is an enemy of God"], "explanation": "Some writers proposed Buddhist influence on the gospels. We did not find evidence for it in the sources that we read.", "sourceIds": ["carus-mara", "web-matthew-4-1-11"] }
   ],
   "agree": "A teacher must first defeat the enemy inside or outside. The largest danger is not pain, but an attractive offer.",
-  "disagree": "Jesus and Zarathustra obey God against his enemy. The Buddha does not call a god. He understands desire, and then it has no power. For Buddhists, Mara can also be a picture of our own mind. The sage Vishvamitra does not stay strong. For Lü Dongbin, the one who tests him is his teacher.",
+  "disagree": "Jesus and Zarathustra obey God against his enemy. The Buddha does not call a god. He understands desire, and then it has no power. For Buddhists, Mara can also be a picture of our own mind. The sage Vishvamitra does not stay strong. For Lü Dongbin, the one who tests him is his teacher. For Adapa, the refusal is a loss: the food was really the food of life.",
   "reflection": ["Which of the offers would be hard for you to refuse?"]
 },
 {
@@ -179,8 +179,8 @@
     { "from": "son-lotus", "to": "son-pearl", "cause": "unknown", "confidence": "speculative", "same": ["The son does not know that he is the heir", "The father uses a clever way to reach him"], "different": ["Low work for many years", "A letter that wakes him at once"], "explanation": "The two texts are from nearly the same centuries, and trade routes connected India and Syria. But we found no evidence of contact between the stories.", "sourceIds": ["gnosis-pearl", "lotus-4"], "status": "draft" },
     { "from": "son-luke", "to": "son-lotus", "cause": "unknown", "confidence": "disputed", "same": ["A rich father, a poor son, low work, and a return"], "different": ["The son in Luke knows his guilt", "The son in the sutra does not know who he is"], "explanation": "The texts are from nearly the same time.", "arguments": ["For a relation: several scholars thought that one text influenced the other, or that both use one older story.", "Against it: the Buddhist part is too early for influence from Luke, and the lesson of each story is different."], "sourceIds": ["wiki-prodigal", "lotus-4", "web-luke-15-11-32"] }
   ],
-  "agree": "The child is worth more than the property. The father looks for a way that the child can accept.",
-  "disagree": "In Luke, the problem is guilt, and the answer is forgiveness. In the sutra, the problem is that the son does not know his own value. The answer is patient education. In the Hymn of the Pearl, the problem is that he forgets, and the answer is a call to wake up.",
+  "agree": "A parent and a child are far from each other, and the distance hurts. The most important moment is when one recognizes the other.",
+  "disagree": "In Luke, the problem is guilt, and the answer is forgiveness. In the sutra, the problem is that the son does not know his own value. The answer is patient education. In the Hymn of the Pearl, the problem is that he forgets, and the answer is a call to wake up. Yaqub waits with patience until his son is found. In the Odyssey, the father is the one who is lost. Rostam recognizes his son too late.",
   "reflection": ["Do you know the older brother in yourself?", "Which father is wiser?"]
 },
 {

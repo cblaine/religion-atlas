@@ -247,8 +247,8 @@
     { "from": "ages-hesiod", "to": "ages-daniel", "cause": "unknown", "confidence": "probable", "same": ["Gold, silver, bronze, and iron in the same order"], "different": ["Hesiod adds the heroes and has no hope", "Daniel expects the kingdom of God"], "explanation": "The scheme of metals was probably known in the whole eastern Mediterranean and the Near East. We do not know where it started.", "sourceIds": ["works-days", "jps-daniel-2"] },
     { "from": "ages-hesiod", "to": "ages-yuga", "cause": "unknown", "confidence": "speculative", "same": ["Each age is worse", "The present age is the worst"], "different": ["India has no metals but dice", "India has a cycle"], "explanation": "Some scholars propose a common Near Eastern or Indo-European source. The idea that the past was better also appears in many places.", "sourceIds": ["wiki-yuga", "works-days"], "status": "draft" }
   ],
-  "agree": "The past was golden, and our time is hard. Bad times follow a plan and will not continue forever.",
-  "disagree": "For Hesiod, there is no clear hope. Hindus expect a new cycle. Jews, Christians, and Zoroastrians expect one final victory of good. For Jains, the wheel of time turns down and then up again. The Aztecs expect that the fifth sun will also end.",
+  "agree": "The past was better, and our time is hard. Many versions say that the bad time will also end.",
+  "disagree": "For Hesiod, there is no clear hope. Hindus expect a new cycle. Jews, Christians, and Zoroastrians expect one final victory of good. For Jains, the wheel of time turns down and then up again. The Aztecs expect that the fifth sun will also end. In the Book of Rites, people lost the great unity because each family thinks about itself.",
   "reflection": ["Is our time worse than the past, or do we only remember the gold?"]
 }
 ]

@@ -30,6 +30,7 @@ export function expandTheme(theme, sources, tier1) {
   // A tradition without a version is "not researched", if the theme does not say more.
   theme.coverage ??= {};
   theme.coverageNotes ??= {};
+  theme.coverageSources ??= {};
   for (const id of tier1) if (!theme.versions.some((v) => v.traditionId === id)) theme.coverage[id] ??= 'not-researched';
   theme.links = (theme.links ?? []).map((l) => ({
     id: `p-${l.from}--${l.to}`, group: 'parallel', themeId: theme.id, directed: l.cause === 'transmission', status: theme.status, ...l

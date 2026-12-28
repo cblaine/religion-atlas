@@ -92,7 +92,7 @@ export async function threadsPage(view) {
       h('p', {}, status('draft'), ` All ${columns.length} full traditions have an answer here, so the numbers are easy to compare. But the beliefs are very general.`),
       table(beliefRows, 'Broad beliefs')),
     h('section', {}, h('h2', {}, 'Stories, ethics, practices, and places'),
-      h('p', {}, 'These threads are more exact. An empty place on a thread means that we did not look yet, so the true number can be higher. We looked for some themes, such as the flood, in more traditions than for others. Some knots mark a distant form of the story. For example, the Iranian version of the flood is a deadly winter.'),
+      h('p', {}, 'These threads are more exact. The sign × can mean that we searched our sources and found nothing, so the true number can be higher. We looked for some themes, such as the flood, more carefully than for others. Some knots mark a distant form of the story. For example, the Iranian version of the flood is a deadly winter.'),
       themeBox),
     tip);
 
@@ -118,7 +118,7 @@ export async function threadsPage(view) {
     h('p', { class: 'full' }, 'Select a thread to see what the traditions share and where they disagree. Select a knot to read that version. A shared thread does not mean the same teaching, and it does not prove contact.'),
     h('div', { class: 'legend threadkey' },
       h('div', {}, h('strong', {}, 'Knots'), [...new Set(columns.map((t) => t.family))].map((f) => h('span', { class: 'key' }, swatch({ id: f }), db.families.get(f).name))),
-      h('div', {}, h('strong', {}, 'Without a knot'), h('span', { class: 'key' }, h('i', { class: 'thin' }), 'Not researched'), h('span', { class: 'key' }, h('b', {}, '~'), 'Something related, but not the same thread'), h('span', { class: 'key' }, h('b', {}, '×'), 'Not found, or a different answer'), h('span', { class: 'key' }, h('b', {}, '?'), 'Uncertain'))),
+      h('div', {}, h('strong', {}, 'Without a knot'), h('span', { class: 'key' }, h('b', {}, '~'), 'Something related, but not the same thread'), h('span', { class: 'key' }, h('b', {}, '×'), 'Not found, or a different answer'), h('span', { class: 'key' }, h('b', {}, '?'), 'Uncertain'))),
     box));
   return 'Common threads';
 }

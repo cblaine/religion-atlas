@@ -172,8 +172,8 @@
     { "from": "accuse-joseph", "to": "accuse-yusuf", "cause": "transmission", "confidence": "strong", "same": ["The same person and the same event"], "different": ["The shirt proves that he is innocent", "The woman speaks and admits her guilt"], "explanation": "The Qur'an calls this the best of stories. Later Persian poets made the love of Zulaykha a symbol for the love of God.", "sourceIds": ["quran-12", "jps-genesis-39"] },
     { "from": "accuse-joseph", "to": "accuse-bellerophon", "cause": "unknown", "confidence": "speculative", "same": ["A guest or slave refuses the wife, and she lies"], "different": ["Bellerophon must fight monsters"], "explanation": "The Greek story has links with Lycia in Anatolia. The motif was possibly known around the eastern Mediterranean.", "sourceIds": ["iliad-butler", "jps-genesis-39"] }
   ],
-  "agree": "A person with less power can be right and still go to prison. Loyalty is worth more than safety, and the truth comes out later.",
-  "disagree": "In the Bible and the Qur'an, God directs events toward a good end. The Egyptian text is an adventure with magic. In the Greek story of Hippolytus, which is similar, the innocent man dies.",
+  "agree": "An accusation is not proof. In most versions, a person with less power is right and still suffers. The truth often comes out later.",
+  "disagree": "In the Bible and the Qur'an, God directs events toward a good end. The Egyptian text is an adventure with magic. In the Greek story of Hippolytus, which is similar, the innocent man dies. Gilgamesh is no servant: he is a king who refuses a goddess. For Confucius, prison does not prove guilt.",
   "reflection": ["Who decides whom people believe in these stories?", "What is different when a man tells such a story, and when a woman tells it?"]
 },
 {
@@ -213,8 +213,8 @@
     { "from": "hunger-joseph", "to": "hunger-stela", "cause": "unknown", "confidence": "disputed", "same": ["Egypt, seven years, a dream, a wise helper"], "different": ["The stela is about a temple and its income", "In Genesis, the king dreams before the hunger. In the stela, the helper dreams during it."], "explanation": "The stela is probably younger than Genesis, although it speaks about an old king.", "arguments": ["For a relation: both possibly use one Egyptian tradition of seven bad years.", "Against it: seven years of hunger were a common motif in the Near East, also in Gilgamesh."], "sourceIds": ["wiki-famine-stela", "jps-genesis-41", "gilgamesh-6"] },
     { "from": "hunger-joseph", "to": "hunger-yusuf", "cause": "transmission", "confidence": "strong", "same": ["The same dream and the same plan"], "different": ["In the Qur'an, his innocence is proved before he leaves prison"], "explanation": "The Qur'an tells the same story, with more attention to truth and patience.", "sourceIds": ["quran-12", "jps-genesis-41"] }
   ],
-  "agree": "Hunger is a danger that needs a plan. A ruler must listen to a wise person. Seven is the number of a complete time.",
-  "disagree": "In the stela, the solution is a gift to a god. In the story of Joseph, the solution is storage and good government, and God gives the knowledge. In Ugarit, a murder brings the drought. King Tang helps with money and not with a sacrifice.",
+  "agree": "Hunger is a danger that needs a plan. People ask what caused it, and what a leader must do. In several versions it takes seven years, but not in all.",
+  "disagree": "In the stela, the solution is a gift to a god. In the story of Joseph, the solution is storage and good government, and God gives the knowledge. In Ugarit, a murder brings the drought. King Tang helps with money and not with a sacrifice. In the Norse story, the chiefs sacrifice the king himself. Jain monks walk to another land.",
   "reflection": ["Who is the wise person that a government must listen to now?"]
 },
 {

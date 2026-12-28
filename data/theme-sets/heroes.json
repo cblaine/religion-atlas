@@ -79,8 +79,8 @@
   "links": [
     { "from": "sun-iliad", "to": "sun-joshua", "cause": "independent", "confidence": "speculative", "same": ["A war leader asks that the day will not end"], "different": ["Zeus refuses", "The God of Israel agrees"], "explanation": "Battles usually ended at night. The wish for a longer day comes easily from this fact.", "sourceIds": ["iliad-butler", "jps-joshua-10"] }
   ],
-  "agree": "The sun obeys the gods, and a leader can ask for its help.",
-  "disagree": "For Joshua, the miracle shows that God fights for Israel. In the Iliad, the prayer of a proud king fails. Readers also disagree about Joshua: some read a real event, and others read the language of a poem. Krishna only hides the sun. For the Aztecs, a sun that stands still is a danger.",
+  "agree": "The way of the sun is not only a machine. A person in great need can ask heaven to change it.",
+  "disagree": "For Joshua, the miracle shows that God fights for Israel. In the Iliad, the prayer of a proud king fails. Readers also disagree about Joshua: some read a real event, and others read the language of a poem. Krishna only hides the sun. For the Aztecs, a sun that stands still is a danger. In the Egyptian text, a mother stops the sun to save a child, and not to win a battle.",
   "reflection": ["Do gods take sides in a war?"]
 },
 {
@@ -125,8 +125,8 @@
     { "from": "strong-heracles", "to": "strong-samson", "cause": "unknown", "confidence": "disputed", "same": ["Each kills a lion with his hands", "A woman causes the end", "A miraculous birth"], "different": ["Samson fights for his people and his God", "Heracles becomes a god"], "explanation": "The Philistines came from the Aegean region, and they are the neighbors of Samson in the story.", "arguments": ["For contact: the area had links with Greece, and the details agree.", "For independent origin: strong heroes and lions appear in many cultures, also in Mesopotamia."], "sourceIds": ["wiki-samson", "wiki-heracles"] },
     { "from": "strong-gilgamesh", "to": "strong-samson", "cause": "unknown", "confidence": "speculative", "same": ["Wild long hair, and a woman who changes the hero"], "different": ["Shamhat makes Enkidu human", "Delilah takes the strength of Samson"], "explanation": "Reference works see one Near Eastern hero type in Gilgamesh, Enkidu, Samson, and Heracles. The type does not prove a direct loan.", "sourceIds": ["wiki-samson", "gilgamesh-1"] }
   ],
-  "agree": "Great strength comes from a god, and it does not protect a man from himself. The hero is lonely, angry, and in love.",
-  "disagree": "Gilgamesh finds wisdom, not victory. Heracles becomes a god. Samson dies as a prisoner who gets his strength for the last time from God.",  "reflection": ["What is your strength, and who knows your weak point?"]
+  "agree": "Great strength does not protect a man from himself. The danger is his own anger, pride, or desire.",
+  "disagree": "Gilgamesh finds wisdom, not victory. Heracles becomes a god. Samson dies as a prisoner who gets his strength for the last time from God. The Jain hero Bahubali wins, and then he gives up everything. Zipacna is the strong enemy, not the hero.",  "reflection": ["What is your strength, and who knows your weak point?"]
 },
 {
   "id": "giant-slain", "type": "story", "name": "The young man and the giant", "status": "source-checked",
@@ -268,7 +268,7 @@
   "reflection": ["If you came back from such a journey, what would you tell people?"]
 },
 {
-  "id": "swallowed-by-a-fish", "type": "story", "name": "In the belly of the fish", "status": "source-checked",
+  "id": "swallowed-by-a-fish", "coverage": { "egyptian": "partial", "canaanite": "partial", "taoism": "partial" }, "coverageNotes": { "egyptian": "The sky goddess Nut swallows the sun each evening. The sun goes through her body at night, and she gives birth to it in the morning. This is a story about the sun, not about a person in a fish.", "canaanite": "In the Baal Cycle, Baal warns his messengers about Mot, the god of death. Mot could take them like a lamb in his mouth. There is no fish.", "taoism": "The Zhuangzi tells about Kun, a giant fish that changes into the giant bird Peng. The fish does not swallow a person." }, "type": "story", "name": "In the belly of the fish", "status": "source-checked",
   "summary": "A sea animal swallows a person, who comes out alive and changed.",
   "elements": ["Why the person is in the sea", "Time inside", "What the person does inside", "After it"],
   "versions": [

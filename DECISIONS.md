@@ -95,21 +95,45 @@ You asked me to look at the Compare page, because it shows the gaps clearly.
 - **Loose matches.** Some versions are near to the theme, but not the same. Examples are Jesus and the first stone (a wise judgment without two mothers) and Nezha (the dragons are partly right).
 - **Remaining places.** Most belong to the Canaanite, Jain, Sikh, Gnostic, Confucian, and Taoist rows. I did not write "absent" without a source.
 
+## Ninth request: more content and new tools for comparison
+
+You asked for anything that helps people understand and compare the religions, and for the remaining gaps. You asked for local work only, so I made no commit and no push.
+
+- **Learn.** This section is new. It has 38 common claims, 32 words, 16 shared figures, 11 teachers, 39 feasts, 20 theories, and a quiz. In the navigation, "Learn" replaces "Guided paths". The paths are now a part of "Learn".
+- **Guided paths.** Eight paths are new. There are 16 now.
+- **Daily life.** The Compare page has nine new questions for the 17 full traditions, such as birth, food, and death. An answer without a source has the label "No source yet".
+- **Two religions.** You can select two traditions. There are 24 written comparisons. The other pairs show only the tables.
+- **The number table** counts shared groups of answers. It does not measure how near two religions are, and the page says this.
+- **13 new themes** are in two new groups: "Beings and symbols" and "The inner way".
+- **The gaps.** All 1,258 places (74 themes and 17 full traditions) have an answer now. In the last pass, 367 places were open. They got 48 new versions, 153 notes, and 166 places with only a search.
+- **"Not found" after a search.** This changes an earlier decision. Before, I left a place open if I had no source. Now a program searches the sources of the tradition for key words, and I looked at short parts of the first results. If I found nothing, the place says "Not found", and the note explains the search. This is weak evidence: the themes can exist in other texts.
+- **"Uncertain" without a source.** For four places I know a possible story only from general knowledge. The note says this.
+- **Where I would look first for errors:** the 166 searched places. The sources were few for the Canaanite, Jain, and Gnostic rows.
+- **Loose matches.** Some new versions are near to the theme, but not the same. Examples are Telemachus (the father is lost, not the son), King Domalde (three years, not seven), and Ishtar (a goddess, not the wife of a master).
+- **Dates.** The dates of the new versions in the last pass have the label "Date not checked".
+- **Wikipedia.** Most new sources are Wikipedia articles.
+
+## Tenth request: dark mode
+
+- **Start.** The site follows the setting of the device. The button in the header changes the mode, and the browser remembers the choice.
+- **Colors.** The dark mode has its own nine family colors. Adjacent lanes pass the color-vision test and the contrast test.
+- **Print.** A printed page always uses the light colors.
+
 ## Content
 
 - **Status for each section.** The origin accounts can be source-checked while the rest of a tradition page is a draft. The page shows a label for each part.
 - **Dates from general knowledge.** Many story dates did not come from an opened source. The page shows "Date not checked".
 - **Connections without a source** always have the level "speculative" and the status "draft".
 - **Paraphrase for texts with copyright.** The Popol Vuh translation of 1950 is not quoted. The page links to it.
-- **Quotations.** A program compared all 290 quotations with the downloaded sources, word by word.
+- **Quotations.** A program compared all 318 quotations with the downloaded sources, word by word.
 - **Old translations.** Most quotations come from old public-domain translations. Some of their words are not modern.
-- **"Not researched" stays visible.** I did not fill these cells from memory.
-- **Two sources** are in the list, but no entry uses them. They have no "opened" date.
+- **Empty cells.** I did not fill them from memory. See the ninth request for the meaning of "Not found".
+- **One source** is in the list, but no entry uses it. It has no "opened" date.
 - **Secular humanism** is a point of comparison on the About page. It is not a stream.
 
 ## Data format: differences from the specification
 
-- All theme files load at the start. The river needs their dates and markers. All data files together are about 870 KB without compression.
+- All theme files load at the start. The river needs their dates and markers. All data files together are about 1.2 MB without compression.
 - The new themes use a short format. The README explains it.
 - The text of each short entry is in `index.json`, because one small file for each entry has no advantage.
 - Element states are short strings, such as `"present | Mount Nisir"`.

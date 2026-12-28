@@ -1,6 +1,7 @@
 // Loads the JSON files and connects the records.
-import { expandSources } from './sources.js';
+import { expandSources, SOURCE_LISTS } from './sources.js';
 import { expandTheme } from './expand.js';
+import { applyAdditions } from './additions.js';
 
 const files = new Map();
 
@@ -23,13 +24,13 @@ export const db = {
 
 export async function loadCore() {
   if (db.index) return db;
-  const [index, links, sources, sets] = await Promise.all(['index.json', 'links.json', 'sources.json', 'source-sets.json'].map(load));
+  const [index, links, sources, additions, ...sets] = await Promise.all(['index.json', 'links.json', 'sources.json', 'additions.json', ...SOURCE_LISTS].map(load));
   const [single, grouped] = await Promise.all([index.themes.map((id) => `themes/${id}.json`), index.themeSets.map((id) => `theme-sets/${id}.json`)].map((list) => Promise.all(list.map(load))));
   for (const f of index.families) db.families.set(f.id, f);
   for (const t of index.traditions) db.traditions.set(t.id, t);
   for (const s of expandSources(sources, sets)) db.sources.set(s.id, s);
   const tier1 = index.traditions.filter((t) => t.tier === 1).map((t) => t.id);
-  const themes = new Map([...single, ...grouped.flat()].map((t) => [t.id, expandTheme(t, db.sources, tier1)]));
+  const themes = new Map(applyAdditions([...single, ...grouped.flat()], additions).map((t) => [t.id, expandTheme(t, db.sources, tier1)]));
   // The groups in the index control the order of the themes.
   for (const th of index.themeGroups.flatMap((g) => g.themes.map((id) => themes.get(id)))) {
     db.themes.set(th.id, th);
@@ -66,10 +67,10 @@ export const CONFIDENCE = {
 };
 
 export const CAUSE = {
-  transmission: { name: 'Contact or text', color: '#b3321f', icon: '→', text: 'The idea moved by contact or by text.' },
-  'common-source': { name: 'Common source', color: '#1d6fa5', icon: '⋔', text: 'Both come from an older shared source.' },
-  independent: { name: 'Independent', color: '#b07a10', icon: '∥', text: 'Each culture developed it separately.' },
-  unknown: { name: 'Unknown cause', color: '#5f584d', icon: '?', text: 'The evidence does not support a decision.' }
+  transmission: { name: 'Contact or text', color: 'var(--c-transmission)', icon: '→', text: 'The idea moved by contact or by text.' },
+  'common-source': { name: 'Common source', color: 'var(--c-common-source)', icon: '⋔', text: 'Both come from an older shared source.' },
+  independent: { name: 'Independent', color: 'var(--c-independent)', icon: '∥', text: 'Each culture developed it separately.' },
+  unknown: { name: 'Unknown cause', color: 'var(--c-unknown)', icon: '?', text: 'The evidence does not support a decision.' }
 };
 
 export const LINEAGE = {
@@ -83,9 +84,7 @@ export const STATE = {
   present: 'Present', partial: 'Partial', absent: 'Not found', uncertain: 'Uncertain', 'not-researched': 'Not researched'
 };
 
-export const THEME_TYPE = { story: 'Story', ethic: 'Ethics', structure: 'Structure', practice: 'Practice' };
+export const THEME_TYPE = { story: 'Story', ethic: 'Ethics', structure: 'Structure', practice: 'Practice', idea: 'Idea' };
 
-export const FAMILY_COLOR = {
-  european: '#3563ad', 'near-east': '#b57a10', abrahamic: '#8e2438', iranian: '#00937c', 'south-asian': '#d9661f',
-  'east-asian': '#356b1c', americas: '#a65fc0', african: '#8f4f10', oceanian: '#1f86c0'
-};
+// The colors are in css/atlas.css, with one set for the light mode and one for the dark mode.
+export const FAMILY_COLOR = Object.fromEntries(['european', 'near-east', 'abrahamic', 'iranian', 'south-asian', 'east-asian', 'americas', 'african', 'oceanian'].map((f) => [f, `var(--f-${f})`]));

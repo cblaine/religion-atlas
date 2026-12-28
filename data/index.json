@@ -1,13 +1,15 @@
 {
   "version": 1,
-  "contentDate": "2026-12-27",
+  "contentDate": "2026-12-28",
   "themes": ["great-flood", "creation", "underworld", "end-of-the-world", "golden-rule", "care-for-the-poor", "pyramids"],
-  "themeSets": ["beginnings", "gods", "families", "heroes", "powers", "wisdom", "holy-lives", "after-death", "places", "practices", "ethics"],
+  "themeSets": ["beginnings", "gods", "families", "heroes", "powers", "wisdom", "holy-lives", "after-death", "places", "practices", "ethics", "beings", "inner-way"],
   "themeGroups": [
     { "id": "beginnings", "name": "Beginnings", "themes": ["creation", "heaven-and-earth-apart", "people-from-clay", "first-garden", "rival-brothers", "long-lived-ancestors", "sons-of-god-and-giants", "great-flood", "confusion-of-languages"] },
     { "id": "families", "name": "Families, danger, and rescue", "themes": ["strangers-at-the-door", "do-not-look-back", "sacrifice-of-a-child", "false-accusation", "seven-years-of-hunger", "child-in-danger", "plagues", "waters-part"] },
     { "id": "heroes", "name": "Heroes, judges, and prophets", "themes": ["animal-that-speaks", "sun-stands-still", "strong-hero", "giant-slain", "wise-judge", "ascent-to-heaven", "swallowed-by-a-fish"] },
     { "id": "powers", "name": "Heaven and its powers", "themes": ["god-who-helps", "gods-divide-the-world", "divine-council","dragon-of-the-sea", "fallen-star", "hymn-to-the-sun"] },
+    { "id": "beings", "name": "Beings and symbols", "themes": ["the-one-who-will-come", "messengers-and-guardians", "trickster", "great-mother", "tree-of-the-world", "holy-fire"] },
+    { "id": "inner-way", "name": "The inner way", "themes": ["call-of-the-prophet", "one-with-the-divine", "leave-the-world", "images-of-the-divine", "the-holy-name", "levels-of-heaven", "women-who-lead"] },
     { "id": "wisdom", "name": "Wisdom and poetry", "themes": ["righteous-sufferer", "wisdom-sayings", "enjoy-your-days", "love-songs", "ages-of-metal"] },
     { "id": "holy-lives", "name": "Holy lives", "themes": ["miraculous-birth", "temptation-of-the-holy-one", "wonders-of-water-and-food", "lost-son", "good-shepherd"] },
     { "id": "after-death", "name": "Death and what comes after", "themes": ["death-and-return", "raising-the-dead", "underworld", "judgment-of-the-soul", "tree-of-life", "end-of-the-world"] },
