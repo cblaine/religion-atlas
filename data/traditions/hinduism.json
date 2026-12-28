@@ -1,0 +1,18 @@
+{
+  "id": "hinduism", "status": "draft",
+  "summary": "Hinduism is a large family of traditions from India. It has no single founder, creed, or center. Many Hindus share ideas such as dharma, karma, rebirth, and liberation, but they honor different gods and follow different paths.",
+  "origin": { "status": "source-checked",
+    "tradition": [ { "text": "Many Hindus call their tradition Sanatana Dharma, the eternal law. The old Puranic chronology puts its events long before 3000 BCE.", "sourceIds": ["wiki-hinduism"] }, { "text": "In the Bhagavad Gita, Krishna says that he is born in age after age, each time that evil becomes strong, to protect the good and restore piety.", "sourceIds": ["gita-telang-4"] } ],
+    "historians": [ { "text": "Scholars see Hinduism as a synthesis of Brahmanical religion with many other Indian cultures. It has different roots and no founder. This synthesis developed after the Vedic period, from c. 500-200 BCE to c. 300 CE.", "sourceIds": ["wiki-hinduism"] } ] },
+  "events": [
+    { "year": -1200, "label": "Rigveda", "text": "Poets compose the oldest hymns. Families keep them by memory.", "sourceIds": [] },
+    { "year": -600, "label": "Upanishads", "text": "Teachers ask about the self (atman) and the ultimate reality (brahman).", "sourceIds": [] },
+    { "year": 100, "label": "Epics and Gita", "text": "The great epics, among them the Bhagavad Gita, take their form.", "sourceIds": [] },
+    { "year": 1150, "label": "Angkor Wat", "text": "A Khmer king completes a very large temple for Vishnu in Cambodia.", "sourceIds": ["wiki-angkor-wat"] } ],
+  "branches": [ { "name": "Vaishnavism", "from": -200, "to": 2026, "text": "Devotion to Vishnu and his avatars, such as Krishna and Rama." }, { "name": "Shaivism", "from": -200, "to": 2026, "text": "Devotion to Shiva." }, { "name": "Shaktism", "from": 400, "to": 2026, "text": "Devotion to the Goddess." }, { "name": "Smarta", "from": 800, "to": 2026, "text": "Worship of five or more gods as forms of one reality." } ],
+  "teachings": ["Dharma: each person has duties for right living.", "Karma: actions have results in this life and the next.", "Moksha: the final goal is freedom from rebirth."],
+  "texts": ["Vedas and Upanishads", "Mahabharata, with the Bhagavad Gita", "Ramayana", "Puranas"],
+  "practices": ["Puja, worship at home and in temples", "Yoga and meditation", "Pilgrimage and festivals such as Diwali"],
+  "places": ["Varanasi", "The river Ganges", "Mount Kailash", "Angkor Wat"],
+  "sourceIds": ["wiki-hinduism", "gita-telang-4", "rigveda-10-129", "rigveda-10-117", "mahabharata-13-113", "katha-upanishad-1"]
+}

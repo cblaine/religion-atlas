@@ -1,0 +1,19 @@
+{
+  "id": "islam", "status": "draft",
+  "summary": "Muslims believe in one God and in Muhammad as his last prophet. The Qur'an is for them the word of God. Islam sees itself not as a new religion, but as the original faith of Abraham and all the prophets.",
+  "origin": { "status": "source-checked",
+    "tradition": [ { "text": "The angel Gabriel came to Muhammad in the cave of Hira with the first words of the Qur'an: “Read: In the name of thy Lord Who createth.” Muhammad then called his people in Mecca to serve one God only.", "sourceIds": ["quran-96-pickthall", "wiki-history-islam"] } ],
+    "historians": [ { "text": "The traditional dates are 610 CE for the first revelation and 622 CE for the move to Medina (hijra). Most detailed accounts come from oral tradition that was written down later. For this reason, historians use them with care.", "sourceIds": ["wiki-history-islam"] }, { "text": "Historians think that biblical stories were already known in Arabia by word of mouth.", "sourceIds": ["wiki-bible-quran"] } ] },
+  "events": [
+    { "year": 610, "label": "First revelation", "text": "Muhammad receives the first verses of the Qur'an.", "sourceIds": ["wiki-history-islam"] },
+    { "year": 622, "label": "Hijra", "text": "The community moves to Medina. The Islamic calendar starts here.", "sourceIds": ["wiki-history-islam"] },
+    { "year": 632, "label": "Death of Muhammad", "text": "The question of leadership later leads to the Sunni and Shia branches.", "sourceIds": [] },
+    { "year": 1258, "label": "Fall of Baghdad", "text": "The Mongols destroy the center of the Abbasid caliphate.", "sourceIds": [] } ],
+  "branches": [ { "name": "Sunni", "from": 661, "to": 2026, "text": "The majority. Follows the example of the Prophet and the community." }, { "name": "Shia", "from": 661, "to": 2026, "text": "Follows the leadership of Ali and his descendants." }, { "name": "Ibadi", "from": 690, "to": 2026, "text": "A small and old branch, mostly in Oman." }, { "name": "Sufism", "from": 800, "to": 2026, "text": "The mystical path, inside Sunni and Shia Islam." } ],
+  "teachings": ["There is no god but God, and Muhammad is his messenger.", "God sent prophets to all peoples.", "Each person will answer for every deed."],
+  "texts": ["Qur'an", "Hadith collections", "Works of law and mysticism"],
+  "practices": ["Prayer five times a day", "Fasting in Ramadan", "Zakat, a gift for the poor", "Pilgrimage to Mecca (Hajj)"],
+  "places": ["Mecca", "Medina", "Jerusalem", "Karbala"],
+  "image": { "file": "muhammad-gabriel.jpg", "alt": "A miniature painting: a winged angel with a crown points at a man with a white turban who sits on a rock", "caption": "Muhammad receives his first revelation from the angel Gabriel. Miniature from the Jami al-Tawarikh, Tabriz, Persia, early 14th century.", "credit": "Unknown artist, Wikimedia Commons", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Mohammed_receiving_revelation_from_the_angel_Gabriel.jpg", "sensitivity": { "type": "sacred-image", "reason": "This historical painting shows the face of Muhammad. Many Muslims object to all images of the Prophet, because such images can lead to disrespect or worship of a person. A Muslim artist made this picture for a Muslim ruler, and views were different in different times and places." } },
+  "sourceIds": ["wiki-history-islam", "wiki-bible-quran", "quran-96-pickthall", "quran-11-pickthall", "quran-107-pickthall", "bukhari-13"]
+}

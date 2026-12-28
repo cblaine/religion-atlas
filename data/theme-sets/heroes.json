@@ -1,0 +1,194 @@
+[
+{
+  "id": "animal-that-speaks", "checkedDates": ["speak-cow"], "type": "story", "name": "The animal that speaks", "status": "source-checked",
+  "summary": "An animal gets a human voice. It warns a person who does not see the danger.",
+  "elements": ["Animal", "Who gives the voice", "Message"],
+  "versions": [
+    { "id": "speak-cow", "traditionId": "egyptian", "title": "The cow that warns Bata", "date": [-1210, -1180, "papyrus of c. 1200 BCE"],
+      "retelling": "Bata takes care of cows and understands what they say. They tell him where the good grass is. One evening, the first cow says that his brother stands behind the door with a weapon. The second cow says the same. Bata looks under the door, sees the feet of his brother, and runs.",
+      "elements": ["+ A cow", "- Bata simply understands it", "+ Your brother waits to kill you"], "sourceIds": ["petrie-2", "wiki-two-brothers"] },
+    { "id": "speak-donkey", "traditionId": "judaism", "title": "The donkey of Balaam", "date": [-900, -400, "Numbers 22, first millennium BCE"],
+      "retelling": "The king of Moab pays the prophet Balaam to curse Israel. On the road, an angel with a sword stands in the way. Only the donkey sees him. Balaam beats her three times. God opens her mouth, and she asks: what did I do to you? Then Balaam sees the angel too.",
+      "passages": [["What have I done unto thee, that thou hast smitten me these three times?", "Numbers 22:28", "jps-numbers-22"]],
+      "elements": ["+ A donkey", "+ God", "+ Why do you beat me?"], "note": "A wall text from Deir Alla in Jordan, c. 800 BCE, also tells of the seer Balaam, son of Beor. There he sees visions of several gods.", "sourceIds": ["jps-numbers-22", "wiki-deir-alla", "wiki-balaam"] },
+    { "id": "speak-horse", "traditionId": "greek", "title": "The horse of Achilles", "date": [-750, -650, "Iliad, book 19"],
+      "retelling": "Achilles goes back to the war after the death of his friend Patroclus. He tells his horses to bring him home alive. The horse Xanthus bows his head and answers. The horses will save him now, but his day of death is near, and it is not their fault. The Furies stop his voice. Achilles says that he already knows it.",
+      "passages": [["we will indeed save you now, but the day of your death is near", "Iliad 19", "iliad-butler"]],
+      "elements": ["+ A horse", "+ The goddess Hera", "+ You will die soon"], "sourceIds": ["iliad-butler", "wiki-xanthus"] }
+  ],
+  "links": [
+    { "from": "speak-donkey", "to": "speak-horse", "cause": "independent", "confidence": "speculative", "same": ["An animal on the road gets a voice from a god", "It speaks about death and says that it is not guilty"], "different": ["Balaam is blind to the danger", "Achilles knows his fate"], "explanation": "The scenes are similar, but the motif is common in stories. We found no evidence of contact.", "sourceIds": ["jps-numbers-22", "iliad-butler"] },
+    { "from": "speak-cow", "to": "speak-donkey", "cause": "unknown", "confidence": "speculative", "same": ["A work animal sees a danger before the man does"], "different": ["Magic knowledge, or an act of God", "Balaam is a comic figure"], "explanation": "Both stories come from neighbor regions, but the similarity is general.", "sourceIds": ["petrie-2", "jps-numbers-22"] }
+  ],
+  "agree": "Animals see more than proud people do. A servant who cannot speak sometimes knows the truth.",
+  "disagree": "Balaam learns and obeys. Bata survives because he listens. Achilles hears the truth, but he does not change his way.",
+  "reflection": ["Whose warning do you not hear?"]
+},
+{
+  "id": "sun-stands-still", "type": "story", "name": "The sun must wait", "status": "source-checked",
+  "summary": "In a battle, a leader asks a god to change the length of the day.",
+  "elements": ["Who asks", "What the sky does", "Purpose"],
+  "sensitivity": { "type": "violence", "reason": "These are stories of war. The book of Joshua also describes the killing of whole towns." },
+  "versions": [
+    { "id": "sun-iliad", "traditionId": "greek", "title": "The prayer of Agamemnon, and Hera's sunset", "date": [-750, -650, "Iliad, books 2 and 18"],
+      "retelling": "Agamemnon prays that the sun will not go down before Troy is destroyed. Zeus does not agree. Later in the poem, the goddess Hera does the opposite. She sends the sun down early, so that the tired Greeks can rest.",
+      "passages": [["grant that the sun may not go down, nor the night fall, till the palace of Priam is laid low", "Iliad 2", "iliad-butler"]],
+      "elements": ["+ Agamemnon", "~ Zeus refuses. Hera later makes the day shorter.", "+ To win, or to rest"], "sourceIds": ["iliad-butler"] },
+    { "id": "sun-joshua", "traditionId": "judaism", "title": "Joshua at Gibeon", "date": [-700, -400, "Joshua 10, first millennium BCE"],
+      "retelling": "Five kings attack the city of Gibeon, and Joshua marches at night to help. God throws large hailstones on the enemy. Joshua speaks to the sun and the moon, and they stop until the battle ends. The text quotes an old book of poems, the book of Jashar.",
+      "passages": [["Sun, stand thou still upon Gibeon", "Joshua 10:12", "jps-joshua-10"]],
+      "elements": ["+ Joshua", "+ Sun and moon stop", "+ To finish the battle"], "sourceIds": ["jps-joshua-10"] }
+  ],
+  "links": [
+    { "from": "sun-iliad", "to": "sun-joshua", "cause": "independent", "confidence": "speculative", "same": ["A war leader asks that the day will not end"], "different": ["Zeus refuses", "The God of Israel agrees"], "explanation": "Battles usually ended at night. The wish for a longer day comes easily from this fact.", "sourceIds": ["iliad-butler", "jps-joshua-10"] }
+  ],
+  "agree": "The sun obeys the gods, and a leader can ask for its help.",
+  "disagree": "For Joshua, the miracle shows that God fights for Israel. In the Iliad, the prayer of a proud king fails. Readers also disagree about Joshua: some read a real event, and others read the language of a poem.",
+  "reflection": ["Do gods take sides in a war?"]
+},
+{
+  "id": "strong-hero", "type": "story", "name": "The strongest man", "status": "source-checked",
+  "summary": "A man with the power of many kills a lion and defeats armies. But he has one weak point, and it is often love.",
+  "elements": ["Source of strength", "Fight with a lion or monster", "Weak point", "Death"],
+  "sensitivity": { "type": "violence", "reason": "The story of Samson ends with the death of a large crowd and of Samson himself." },
+  "versions": [
+    { "id": "strong-gilgamesh", "traditionId": "mesopotamian", "title": "Gilgamesh and Enkidu", "date": [-2100, -1100, "from c. 2100 BCE"],
+      "retelling": "Gilgamesh is two parts god and one part man. Enkidu is his wild friend with long hair, whom a woman brings to the city. They kill the monster Humbaba and the Bull of Heaven. The gods decide that Enkidu must die. Then the strongest king learns that he is afraid of death.",
+      "elements": ["+ His mother is a goddess", "+ Humbaba and the Bull of Heaven", "~ His friend dies", "+ He cannot escape it"], "sourceIds": ["gilgamesh-1", "gilgamesh-6", "gilgamesh-10"] },
+    { "id": "strong-samson", "traditionId": "judaism", "title": "Samson and Delilah", "date": [-700, -400, "Judges 13-16, first millennium BCE"],
+      "retelling": "An angel tells a woman that she will have a son. Nobody may cut his hair, because he belongs to God. Samson kills a lion with his hands and many Philistines with the bone of a donkey. He loves Delilah, who sells his secret. They cut his hair and blind him. In the temple, he pushes the pillars, and all die.",
+      "passages": [["Let me die with the Philistines.", "Judges 16:30", "jps-judges-16"]],
+      "elements": ["+ God, and hair that nobody cuts", "+ A lion", "+ Delilah and his hair", "+ He dies with his enemies"], "sourceIds": ["jps-judges-16", "wiki-samson"] },
+    { "id": "strong-heracles", "traditionId": "greek", "title": "Heracles", "date": [-750, 200, "from the 8th century BCE"],
+      "retelling": "Heracles is the son of Zeus and a human woman. As a baby, he kills two snakes. In madness he kills his own children, and he must do twelve labors. The first is a lion with a skin that no weapon can cut. His wife gives him a shirt with poison, because she thinks it is a love charm. He burns himself, and the gods take him to Olympus.",
+      "elements": ["+ His father is Zeus", "+ The lion of Nemea", "+ His wife and a poisoned shirt", "~ He becomes a god"], "note": "Another Greek story also has the motif of the hair. A purple lock protects King Nisos, and his daughter Scylla betrays him for love.", "sourceIds": ["wiki-heracles", "apollodorus-2", "wiki-nisos"] }
+  ],
+  "links": [
+    { "from": "strong-heracles", "to": "strong-samson", "cause": "unknown", "confidence": "disputed", "same": ["Each kills a lion with his hands", "A woman causes the end", "A miraculous birth"], "different": ["Samson fights for his people and his God", "Heracles becomes a god"], "explanation": "The Philistines came from the Aegean region, and they are the neighbors of Samson in the story.", "arguments": ["For contact: the area had links with Greece, and the details agree.", "For independent origin: strong heroes and lions appear in many cultures, also in Mesopotamia."], "sourceIds": ["wiki-samson", "wiki-heracles"] },
+    { "from": "strong-gilgamesh", "to": "strong-samson", "cause": "unknown", "confidence": "speculative", "same": ["Wild long hair, and a woman who changes the hero"], "different": ["Shamhat makes Enkidu human", "Delilah takes the strength of Samson"], "explanation": "Reference works see one Near Eastern hero type in Gilgamesh, Enkidu, Samson, and Heracles. The type does not prove a direct loan.", "sourceIds": ["wiki-samson", "gilgamesh-1"] }
+  ],
+  "agree": "Great strength comes from a god, and it does not protect a man from himself. The hero is lonely, angry, and in love.",
+  "disagree": "Gilgamesh finds wisdom, not victory. Heracles becomes a god. Samson dies as a prisoner who gets his strength for the last time from God.",  "reflection": ["What is your strength, and who knows your weak point?"]
+},
+{
+  "id": "giant-slain", "type": "story", "name": "The young man and the giant", "status": "source-checked",
+  "summary": "A giant asks for a fight between two men. All are afraid, but a young or small fighter wins.",
+  "elements": ["The giant", "The small fighter", "Weapon", "What decides the fight"],
+  "sensitivity": { "type": "violence", "reason": "The stories describe a fight to the death." },
+  "versions": [
+    { "id": "giant-nestor", "traditionId": "greek", "title": "Nestor and Ereuthalion", "date": [-750, -650, "Iliad, book 7"],
+      "retelling": "The old Nestor tells the Greeks about his youth. Ereuthalion stood in front of the armies in the armor of a famous fighter and his iron mace. All the best men were afraid. Nestor was the youngest, but he fought him. Athena gave him victory, and he killed the tallest and strongest of men.",
+      "elements": ["+ Ereuthalion", "+ Nestor, the youngest", "- The text does not name it", "+ Athena helps"], "sourceIds": ["iliad-butler"] },
+    { "id": "giant-goliath", "traditionId": "judaism", "title": "David and Goliath", "date": [-700, -400, "1 Samuel 17, first millennium BCE"],
+      "retelling": "The Philistine Goliath is very tall and wears heavy bronze. For forty days he asks for one man to fight him. David is a young shepherd who brings food to his brothers. He refuses the armor of the king. He takes his sling and five stones. The stone goes into the forehead of Goliath, and David cuts off his head.",
+      "passages": [["Thou comest to me with a sword, and with a spear, and with a javelin; but I come to thee in the name of the LORD of hosts", "1 Samuel 17:45", "jps-i-samuel-17"]],
+      "elements": ["+ Goliath of Gath", "+ David, a shepherd", "+ A sling and a stone", "+ Trust in God"], "note": "In 2 Samuel 21:19, a man with the name Elhanan kills Goliath. Many scholars think that this is the older version.", "sourceIds": ["jps-i-samuel-17", "wiki-goliath"] },
+    { "id": "giant-quran", "traditionId": "islam", "title": "Dawud and Jalut", "date": [610, 632, "Qur'an 2, 7th century CE"],
+      "retelling": "King Talut leads a small army against Jalut. He tests his men at a river, and most of them drink against his command. The few who stay say that a small group often defeats a large one with the help of God. They pray for patience. Dawud kills Jalut, and God gives him the kingdom and wisdom.",
+      "passages": [["How many a little company hath overcome a mighty host by Allah's leave!", "Qur'an 2:249", "quran-2"]],
+      "elements": ["+ Jalut", "+ Dawud", "- The text does not name it", "+ God, and patience"], "sourceIds": ["quran-2"] },
+    { "id": "giant-hrungnir", "traditionId": "norse", "title": "Thor and Hrungnir", "date": [900, 1241, "Prose Edda, early 13th century CE"],
+      "retelling": "The giant Hrungnir drinks too much in Asgard and says that he will destroy it. He and Thor agree on a fight. The giant has a heart and a head of stone, and his weapon is a hone. Thor throws his hammer. The hammer breaks the hone and the skull of the giant. A piece of the hone stays in the head of Thor.",
+      "elements": ["+ Hrungnir", "- Thor is the strongest god", "+ A hammer against a hone", "+ Strength"], "sourceIds": ["skaldskaparmal"] }
+  ],
+  "links": [
+    { "from": "giant-nestor", "to": "giant-goliath", "cause": "unknown", "confidence": "disputed", "same": ["A giant in famous armor asks for one fighter", "The youngest man wins with divine help"], "different": ["David is a shepherd and uses a sling", "Nestor tells his own story to make others brave"], "explanation": "The Philistines had links with the Aegean world. The armor of Goliath and the fight between two champions remind scholars of Homer.", "arguments": ["For contact: the order of events is the same, and Greek and Philistine cultures were connected.", "For independent origin: a fight of champions was a known custom in several countries."], "sourceIds": ["iliad-butler", "wiki-goliath"] },
+    { "from": "giant-goliath", "to": "giant-quran", "cause": "transmission", "confidence": "strong", "same": ["The same fighters and the same result"], "different": ["The Qur'an tells more about the test at the river", "It does not tell about the sling"], "explanation": "The test at the river is similar to the story of Gideon in the book of Judges.", "sourceIds": ["quran-2", "jps-i-samuel-17"] },
+    { "from": "giant-goliath", "to": "giant-hrungnir", "cause": "independent", "confidence": "probable", "same": ["A stone hits a head"], "different": ["Thor is a god of great strength", "Hrungnir is a danger for the gods"], "explanation": "The details that agree are few. Fights with giants are common in stories.", "sourceIds": ["skaldskaparmal", "jps-i-samuel-17"] }
+  ],
+  "agree": "Size does not decide the fight. Courage and divine help are stronger than armor.",
+  "disagree": "David and Dawud win because they trust God. Nestor wins honor. Thor is not small at all: his story is about order against chaos.",
+  "reflection": ["What giant do all people around you fear?"]
+},
+{
+  "id": "wise-judge", "checkedDates": ["judge-chalk"], "type": "story", "name": "The wise judge and the two mothers", "status": "source-checked",
+  "summary": "Two women say that a child is theirs. The judge makes a cruel test, and the true mother shows herself.",
+  "elements": ["Judge", "The false mother", "Test", "How the judge knows"],
+  "sensitivity": { "type": "violence", "reason": "A judge says that he will hurt a child. The child is not killed." },
+  "versions": [
+    { "id": "judge-solomon", "traditionId": "judaism", "title": "The judgment of Solomon", "date": [-700, -400, "1 Kings 3, first millennium BCE"],
+      "retelling": "Two women live in one house, and each has a baby. One baby dies in the night. Each woman says that the living child is hers. King Solomon asks for a sword and commands: cut the child in two. One woman says: give it to her, but do not kill it. The other says: divide it. Solomon gives the child to the first.",
+      "passages": [["Divide the living child in two, and give half to the one, and half to the other.", "1 Kings 3:25", "jps-i-kings-3"]],
+      "elements": ["+ King Solomon", "+ A woman whose baby died", "+ A sword", "+ The mother lets go"], "sourceIds": ["jps-i-kings-3", "wiki-judgment-solomon"] },
+    { "id": "judge-mahosadha", "traditionId": "buddhism", "title": "Mahosadha and the goblin", "date": [-300, 500, "Jataka 546. The present text is of c. 5th century CE."],
+      "retelling": "A mother washes at a pool. A female goblin takes her baby and says that it is hers. The wise Mahosadha, the Buddha in an earlier life, draws a line. He tells the two to pull the child. The child cries, and the mother lets go and weeps. He asks the people whose heart is soft for a child. Then he sends the goblin away.",
+      "passages": [["the child is hers who can pull it over", "Jataka 546", "jataka-546"]],
+      "elements": ["+ Mahosadha", "+ A goblin who wants to eat the child", "+ A line on the ground", "+ The mother lets go"], "sourceIds": ["jataka-546", "wiki-judgment-solomon"] },
+    { "id": "judge-chalk", "traditionId": "chinese-folk", "title": "The Chalk Circle", "date": [1259, 1368, "Yuan dynasty play"],
+      "retelling": "A rich man dies. His first wife wants his property and says that the child of the second wife is hers. Judge Bao draws a circle with chalk and puts the child in it. The women must pull. The true mother does not pull hard, because she does not want to hurt him. Judge Bao understands.",
+      "elements": ["+ Judge Bao", "+ A wife who wants the property", "+ A circle of chalk", "+ The mother does not pull"], "sourceIds": ["wiki-chalk-circle", "wiki-judgment-solomon"] }
+  ],
+  "links": [
+    { "from": "judge-mahosadha", "to": "judge-chalk", "cause": "transmission", "confidence": "speculative", "same": ["A mark on the ground, and two women who pull"], "different": ["A goblin, or a wife who wants money"], "explanation": "Buddhist stories came to China with translations. The test is almost the same, but we did not find a study that proves the path.", "sourceIds": ["jataka-546", "wiki-chalk-circle"] },
+    { "from": "judge-solomon", "to": "judge-mahosadha", "cause": "unknown", "confidence": "disputed", "same": ["Two women, one child, a cruel test, love that lets go"], "different": ["A sword, or a pull", "The false mother is a goblin"], "explanation": "The core is the same, and scholars know many versions.", "arguments": ["For one origin: Hermann Gunkel thought that such a fine motif was not invented several times.", "Against a clear path: the known Indian versions are written later than the Bible, and nobody can find the source."], "sourceIds": ["wiki-judgment-solomon", "jataka-546"] }
+  ],
+  "agree": "Love wants the life of the child more than the right to have it. A good judge knows people, not only laws.",
+  "disagree": "Solomon shows that God gave wisdom to a king. Mahosadha shows the wisdom of the future Buddha. The Chinese play is about corrupt courts and one honest judge.",
+  "reflection": ["When was it love to let go?"]
+},
+{
+  "id": "ascent-to-heaven", "checkedDates": ["up-viraf"], "type": "story", "name": "Taken up to heaven", "status": "source-checked",
+  "summary": "A person goes to heaven alive, stays there, or comes back with a message.",
+  "elements": ["Who", "How", "Does the person die first?", "Does the person return?"],
+  "versions": [
+    { "id": "up-etana", "traditionId": "mesopotamian", "title": "Etana on the eagle", "date": [-2300, -650, "seals from the third millennium BCE, texts later"],
+      "retelling": "King Etana has no child. A snake has put an eagle in a pit, because the eagle ate its children. Etana saves the eagle. The eagle carries him up to the heaven of the god Anu to find the plant of birth. Etana is afraid and goes back, and then he tries again. A list of kings names his son, Balih.",
+      "elements": ["+ King Etana", "+ On the back of an eagle", "-", "+ He becomes the father of a son"], "sourceIds": ["wiki-etana"] },
+    { "id": "up-elijah", "traditionId": "judaism", "title": "Elijah and the chariot of fire", "date": [-700, -400, "2 Kings 2, first millennium BCE"],
+      "retelling": "The prophet Elijah and his student Elisha cross the Jordan on dry ground. A chariot and horses of fire come between them. Elijah goes up to heaven in a storm. Elisha cries and takes the cloak that fell down. The Bible also says about Enoch that he walked with God, and God took him.",
+      "passages": [["Elijah went up by a whirlwind into heaven", "2 Kings 2:11", "jps-ii-kings-2"]],
+      "elements": ["+ Elijah, and before him Enoch", "+ Storm and chariot of fire", "-", "~ Jews expect him before the last days"], "sourceIds": ["jps-ii-kings-2", "jps-genesis-5", "wiki-elijah"] },
+    { "id": "up-yudhishthira", "traditionId": "hinduism", "title": "Yudhishthira and the dog", "date": [-400, 400, "Mahabharata, final books"],
+      "retelling": "The old king Yudhishthira walks to the mountains with his brothers, their wife, and a dog. One after the other, they fall. The god Indra comes with a chariot and invites the king to heaven, but without the dog. The king refuses to leave a loyal friend. The dog is the god Dharma, who tested him.",
+      "elements": ["+ A just king", "+ The chariot of Indra", "- He enters alive", "-"], "sourceIds": ["wiki-yudhishthira", "wiki-heaven-ascent"] },
+    { "id": "up-ascension", "traditionId": "christianity", "title": "The ascension of Jesus", "date": [70, 100, "Acts 1, late 1st century CE"],
+      "retelling": "Forty days after his resurrection, Jesus speaks with his followers on the Mount of Olives. They will be his witnesses to the end of the earth. Then he goes up, and a cloud takes him from their eyes. Two men in white ask why they look at the sky. He will come back in the same way.",
+      "passages": [["as they were looking, he was taken up, and a cloud received him out of their sight", "Acts 1:9", "web-acts-1-1-11"]],
+      "elements": ["+ Jesus", "+ A cloud", "+ He died and rose", "+ Christians expect his return"], "sourceIds": ["web-acts-1-1-11", "wiki-ascension"] },
+    { "id": "up-miraj", "traditionId": "islam", "title": "The night journey of Muhammad", "date": [610, 900, "Qur'an 17, 7th century CE, and later tradition"],
+      "retelling": "God takes his servant in one night from the holy mosque to the far mosque. Later tradition tells more. Muhammad rides the animal Buraq to Jerusalem. The angel Jibril leads him through the heavens, where he meets earlier prophets. He receives the command to pray, and he returns in the same night.",
+      "passages": [["Glorified be He Who carried His servant by night from the Inviolable Place of Worship to the Far distant place of worship", "Qur'an 17:1", "quran-17"]],
+      "elements": ["+ Muhammad", "+ Buraq, and the angel Jibril", "-", "+ In the same night"], "sourceIds": ["quran-17", "wiki-miraj"] },
+    { "id": "up-viraf", "traditionId": "zoroastrianism", "title": "The journey of Viraf", "date": [600, 1000, "Middle Persian, final form c. 9th-10th century CE"],
+      "retelling": "The priests are not sure that their rituals help the souls. They choose the good man Viraf. He drinks wine with a strong plant, and his soul leaves his body for seven days. Two guides show him the bridge, the reward of good people, and the punishment of bad people. He returns and tells a writer all that he saw.",
+      "elements": ["+ Viraf, a pious man", "+ A sacred drink and two guides", "~ His soul leaves the body", "+ After seven days"], "sourceIds": ["viraf", "wiki-arda-viraf"] }
+  ],
+  "links": [
+    { "from": "up-elijah", "to": "up-ascension", "cause": "transmission", "confidence": "probable", "same": ["A teacher goes up while the student looks", "The Spirit comes to the students after that"], "different": ["Elijah does not die", "Jesus rises from death first"], "explanation": "The writer of Luke and Acts often uses images from the stories of Elijah and Elisha.", "sourceIds": ["web-acts-1-1-11", "jps-ii-kings-2", "wiki-ascension"] },
+    { "from": "up-viraf", "to": "up-miraj", "cause": "unknown", "confidence": "disputed", "same": ["A guide shows heaven and hell to a good man", "He returns with instructions"], "different": ["The soul of Viraf travels", "Many Muslims say that Muhammad went with his body"], "explanation": "Both texts belong to the same region and to centuries of close contact.", "arguments": ["For Iranian influence: the idea of a journey through the next world is old in Iran.", "Against it: the book of Viraf got its final form after the start of Islam, so the influence could go the other way. Jewish and Christian ascent texts are also older."], "sourceIds": ["viraf", "wiki-miraj", "wiki-arda-viraf"] },
+    { "from": "up-etana", "to": "up-elijah", "cause": "independent", "confidence": "speculative", "same": ["A living man goes up to the sky"], "different": ["Etana wants a plant for a child", "Elijah stays with God"], "explanation": "The place of the gods is above in most cultures of the region, so a journey up is a natural image.", "sourceIds": ["wiki-etana", "jps-ii-kings-2"] }
+  ],
+  "agree": "Heaven is above, and the border opens for a few people. The person who goes there gets a special authority.",
+  "disagree": "Etana and Viraf return with help for the living. Elijah and Yudhishthira stay. For Christians, the ascension shows that Jesus is Lord. For Muslims, Muhammad stays a human and a servant of God.",
+  "reflection": ["If you came back from such a journey, what would you tell people?"]
+},
+{
+  "id": "swallowed-by-a-fish", "type": "story", "name": "In the belly of the fish", "status": "source-checked",
+  "summary": "A sea animal swallows a person, who comes out alive and changed.",
+  "elements": ["Why the person is in the sea", "Time inside", "What the person does inside", "After it"],
+  "versions": [
+    { "id": "fish-jonah", "traditionId": "judaism", "title": "Jonah", "date": [-500, -300, "after the exile, c. 5th-4th century BCE"],
+      "retelling": "God sends Jonah to the enemy city of Nineveh. He takes a ship in the opposite direction. A storm comes, and he tells the sailors to throw him into the sea. A great fish swallows him. He prays inside for three days, and the fish puts him on dry land. He goes to Nineveh, the city changes, and he is angry about the mercy of God.",
+      "passages": [["Jonah was in the belly of the fish three days and three nights", "Jonah 2:1", "jps-jonah-1-2"]],
+      "elements": ["+ He runs away from God", "+ Three days", "+ He prays", "+ He does his work, but he is angry"], "sourceIds": ["jps-jonah-1-2", "wiki-jonah"] },
+    { "id": "fish-heracles", "traditionId": "greek", "title": "Heracles and the sea monster of Troy", "date": [-600, 200, "Greek versions. The part inside the monster is late."],
+      "retelling": "The king of Troy did not pay the gods for their work on the walls. A sea monster comes, and the king must give his daughter Hesione. Heracles saves her and kills the monster. In one late version, he jumps into its mouth and fights inside for three days. When he comes out, he has no hair.",
+      "elements": ["+ To save a woman", "~ Three days, in a late version", "~ He cuts the monster from inside", "+ He is not paid, and he attacks Troy"], "sourceIds": ["apollodorus-2", "wiki-hesione"], "status": "draft" },
+    { "id": "fish-yunus", "traditionId": "islam", "title": "Yunus, the man of the fish", "date": [610, 632, "Qur'an 37, 7th century CE"],
+      "retelling": "Yunus runs away to a full ship. They draw lots, and he loses. The fish swallows him, and he is guilty. If he had not praised God, he would stay in its belly until the last day. God puts him on an empty beach, sick, and lets a plant grow over him. Then he goes to a hundred thousand people, and they believe.",
+      "passages": [["And the fish swallowed him while he was blameworthy", "Qur'an 37:142", "quran-37"]],
+      "elements": ["+ He runs away", "- The text does not say it", "+ He praises God", "+ The people believe"], "sourceIds": ["quran-37"] },
+    { "id": "fish-matsyendra", "traditionId": "hinduism", "title": "Matsyendranatha, the student in the fish", "date": [900, 1400, "legends about a teacher of c. 10th century CE"],
+      "retelling": "Parents throw a baby into the ocean, because he was born under bad stars. A fish swallows him and swims to the bottom of the sea. There the god Shiva teaches the secrets of yoga to his wife Parvati. The child hears all of it and practices for twelve years. He comes out as a master.",
+      "elements": ["+ Bad stars at his birth", "+ Twelve years", "+ He learns yoga", "+ He becomes a great teacher"], "sourceIds": ["wiki-matsya-myth"] }
+  ],
+  "links": [
+    { "from": "fish-jonah", "to": "fish-yunus", "cause": "transmission", "confidence": "strong", "same": ["The same prophet, ship, lots, and fish"], "different": ["The Qur'an does not show him angry at God's mercy here"], "explanation": "The Qur'an refers to the known story in a few sentences.", "sourceIds": ["quran-37", "jps-jonah-1-2"] },
+    { "from": "fish-jonah", "to": "fish-heracles", "cause": "unknown", "confidence": "speculative", "same": ["A sea monster, and three days inside"], "different": ["Jonah prays, and Heracles fights"], "explanation": "The three days appear only in late Greek texts. It is possible that a writer added them under the influence of Jonah.", "sourceIds": ["wiki-hesione", "wiki-jonah"], "status": "draft" },
+    { "from": "fish-jonah", "to": "fish-matsyendra", "cause": "independent", "confidence": "speculative", "same": ["A man in a fish becomes a teacher"], "different": ["Punishment and prayer, or a school of yoga"], "explanation": "Reference works name the two stories together. We found no evidence of contact.", "sourceIds": ["wiki-matsya-myth", "wiki-jonah"] }
+  ],
+  "agree": "The belly of the fish is a kind of death. The person comes back with new knowledge.",
+  "disagree": "Jonah and Yunus learn about the mercy of God. Heracles shows his strength. Matsyendranatha is lucky: the fish is his classroom. Christians read the three days as a sign for the death and resurrection of Jesus.",
+  "reflection": ["When did a dark time teach you something?", "Why is Jonah angry that his enemies are saved?"]
+}
+]

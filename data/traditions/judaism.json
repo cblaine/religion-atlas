@@ -1,0 +1,18 @@
+{
+  "id": "judaism", "status": "draft",
+  "summary": "Judaism is the religion and way of life of the Jewish people. At its center are one God, the covenant between God and Israel, and the study and practice of the Torah. Christianity and Islam both have deep connections to it.",
+  "origin": { "status": "source-checked",
+    "tradition": [ { "text": "God called Abram to leave his country and promised to make him a great nation. Later, at Mount Sinai, God made a covenant with the people of Israel and gave them the Torah through Moses.", "sourceIds": ["genesis-11-12-jps1917", "exodus-19-jps1917"] } ],
+    "historians": [ { "text": "In the 12th to 11th centuries BCE, the religion of Israel separated from Canaanite religion and became the worship of Yahweh. At first, people did not deny other gods. Strict monotheism developed slowly.", "sourceIds": ["wiki-origins-judaism"] }, { "text": "During the exile in Babylon, groups of Judeans developed the ideas of election, law, and covenant. These ideas became the center of the religion.", "sourceIds": ["wiki-origins-judaism"] } ] },
+  "events": [
+    { "year": -1150, "label": "Early Israel", "text": "The worship of Yahweh becomes separate from Canaanite religion.", "sourceIds": ["wiki-origins-judaism"] },
+    { "year": -586, "label": "Exile in Babylon", "text": "Babylon destroys the First Temple and takes many Judeans away.", "sourceIds": [] },
+    { "year": 70, "label": "Second Temple destroyed", "text": "Rome destroys the Temple. Rabbis and synagogues become the center.", "sourceIds": [] },
+    { "year": 500, "label": "Babylonian Talmud", "text": "The great collection of rabbinic debate takes its form.", "sourceIds": [] } ],
+  "branches": [ { "name": "Rabbinic Judaism", "from": 70, "to": 2026, "text": "Study and law after the loss of the Temple." }, { "name": "Karaite Judaism", "from": 750, "to": 2026, "text": "Accepts the Bible but not the authority of the Talmud." }, { "name": "Hasidism", "from": 1740, "to": 2026, "text": "Joyful devotion around spiritual leaders." }, { "name": "Reform", "from": 1810, "to": 2026, "text": "Adapts practice to modern life." }, { "name": "Conservative", "from": 1880, "to": 2026, "text": "Keeps the law, with historical change." } ],
+  "teachings": ["Hear, O Israel: God is one.", "Life with God is a life of commandments, study, and good deeds.", "Every human is made in the image of God."],
+  "texts": ["Tanakh (Hebrew Bible)", "Mishnah and Talmud", "Prayer book"],
+  "practices": ["Shabbat, a weekly day of rest", "Food laws (kashrut)", "Passover, Yom Kippur, and other holy days"],
+  "places": ["Jerusalem", "Western Wall", "Hebron"],
+  "sourceIds": ["wiki-origins-judaism", "genesis-11-12-jps1917", "exodus-19-jps1917", "shabbat-31a", "leviticus-19-jps1917", "genesis-1-jps1917"]
+}

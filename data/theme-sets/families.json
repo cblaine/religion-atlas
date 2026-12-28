@@ -1,0 +1,248 @@
+[
+{
+  "id": "strangers-at-the-door", "type": "story", "name": "The stranger is a god", "status": "source-checked",
+  "summary": "A god or a messenger comes as an ordinary traveler. The way people treat the guest decides their future.",
+  "elements": ["The guest", "The good host", "The bad hosts", "Punishment", "Reward"],
+  "sensitivity": { "type": "violence", "reason": "The Bible story contains a threat of sexual violence and the destruction of a city." },
+  "versions": [
+    { "id": "guest-sodom", "traditionId": "judaism", "title": "Abraham, Lot, and Sodom", "date": [-900, -400, "Genesis 18-19, first millennium BCE"],
+      "retelling": "Three men come to the tent of Abraham. He runs to them and gives them the best food, and they promise a son. Two of them go to Sodom. Only Lot gives them a bed. The men of the city want to attack the guests. The guests are angels. They lead Lot and his family out, and fire destroys the city.",
+      "passages": [["he ran to meet them from the tent door, and bowed down to the earth", "Genesis 18:2", "jps-genesis-18-19"]],
+      "elements": ["+ God and angels, as men", "+ Abraham and Lot", "+ The men of Sodom", "+ Fire", "+ A son, and rescue"], "sourceIds": ["jps-genesis-18-19", "wiki-sodom"] },
+    { "id": "guest-quran", "traditionId": "islam", "title": "The honored guests of Abraham", "date": [610, 632, "7th century CE"],
+      "retelling": "Honored guests come to Abraham and greet him with peace. He serves a fat calf, but they do not eat, and he is afraid. They tell him not to fear, and they promise a wise son. His old wife is surprised. Then they say that they are sent to a guilty people, the people of Lot.",
+      "passages": [["Hath the story of Abraham's honoured guests reached thee", "Qur'an 51:24", "quran-51"]],
+      "elements": ["+ Angels", "+ Abraham", "+ The people of Lot", "+ Stones of clay", "+ A son, and rescue"], "sourceIds": ["quran-51"] },
+    { "id": "guest-baucis", "traditionId": "roman", "title": "Baucis and Philemon", "date": [8, 8, "Ovid, c. 8 CE. The place is in Phrygia."],
+      "retelling": "Jupiter and Mercury visit a town as poor travelers. All the houses are closed to them, except the hut of an old couple. Baucis and Philemon serve all that they have, and the wine never ends. The gods lead them up a hill. Water covers the town, and the hut becomes a temple. The couple die together and become two trees.",
+      "elements": ["+ Jupiter and Mercury", "+ A poor old couple", "+ The rich neighbors", "+ A flood", "+ A temple, and one death together"], "sourceIds": ["ovid-8", "wiki-baucis"] },
+    { "id": "guest-odin", "traditionId": "norse", "title": "Odin in the hall of Geirröth", "date": [900, 1270, "Grimnismol, written in the 13th century CE"],
+      "retelling": "King Geirröth captures a stranger in a blue cloak. The stranger does not say who he is, and the king puts him between two fires for eight nights. Only the young son Agnar gives him a drink. The stranger is Odin. He speaks his wisdom and shows his names. The king falls on his sword, and Agnar becomes king.",
+      "elements": ["+ Odin", "+ The boy Agnar", "+ King Geirröth", "+ The king dies", "+ Agnar becomes king"], "sourceIds": ["grimnismal"] },
+    { "id": "guest-atithi", "traditionId": "hinduism", "title": "The guest is like a god", "date": [-600, -300, "Taittiriya Upanishad, first millennium BCE"],
+      "retelling": "In the Upanishads, a teacher speaks to students who finish their studies. Honor your mother, your father, your teacher, and your guest as gods. The Sanskrit sentence about the guest is famous in India today. Here the guest is not a god who hides. The rule is valid for each guest.",
+      "elements": ["~ Each guest, as if a god", "+ Each household", "-", "-", "? "], "sourceIds": ["wiki-atithi"] }
+  ],
+  "links": [
+    { "from": "guest-sodom", "to": "guest-baucis", "cause": "unknown", "confidence": "speculative", "same": ["Divine guests, one good house, a bad town", "The hosts must leave, and the town is destroyed"], "different": ["Fire or water", "Lot's wife dies, and Baucis lives"], "explanation": "The order of events is very similar. The story of Ovid takes place in Anatolia, which is nearer to the Levant than Rome is. We found no proof of a common source.", "sourceIds": ["jps-genesis-18-19", "ovid-8"] },
+    { "from": "guest-sodom", "to": "guest-quran", "cause": "transmission", "confidence": "strong", "same": ["The same guests, meal, promise, and city"], "different": ["In the Qur'an, the angels do not eat"], "explanation": "The Qur'an speaks about a story that the listeners already know.", "sourceIds": ["quran-51", "jps-genesis-18-19"] },
+    { "from": "guest-baucis", "to": "guest-atithi", "cause": "unknown", "confidence": "speculative", "same": ["A guest has a holy rank"], "different": ["A test by gods, or a daily duty"], "explanation": "Greek xenia and the Indian rule are similar. A shared Indo-European custom is possible, but hospitality is also necessary in each society of travelers.", "sourceIds": ["wiki-atithi", "wiki-baucis"] }
+  ],
+  "agree": "You do not know who the stranger is. Thus, treat each guest with honor. The poor are often better hosts than the rich.",
+  "disagree": "In the Bible and in Ovid, a whole town is destroyed. In the Norse poem, only the cruel king dies. The Indian rule needs no threat at all. Religious groups also disagree about the sin of Sodom: violence against guests, sexual acts, or pride and no care for the poor.",
+  "reflection": ["How do you treat a person who can give you nothing?"]
+},
+{
+  "id": "do-not-look-back", "type": "story", "name": "Do not look back", "status": "source-checked",
+  "summary": "A person leaves a place of death. One rule applies: do not look. The person looks, and loses all.",
+  "elements": ["The place", "The rule", "Why the person looks", "The price"],
+  "versions": [
+    { "id": "look-lot", "traditionId": "judaism", "title": "Lot's wife", "date": [-900, -400, "Genesis 19, first millennium BCE"],
+      "retelling": "Angels lead Lot, his wife, and two daughters out of Sodom. They say: do not look behind you, and do not stop. Fire falls on the city. Lot's wife looks back, and she becomes a pillar of salt. The text does not say why she looked.",
+      "passages": [["But his wife looked back from behind him, and she became a pillar of salt.", "Genesis 19:26", "jps-genesis-18-19"]],
+      "elements": ["+ A burning city", "+ Do not look behind you", "? The text does not say it", "+ Her own life"], "sourceIds": ["jps-genesis-18-19", "wiki-lots-wife"] },
+    { "id": "look-orpheus", "traditionId": "greek", "title": "Orpheus and Eurydice", "date": [-450, 8, "Greek hints from the 5th century BCE. Ovid, c. 8 CE."],
+      "retelling": "Eurydice dies from the bite of a snake. The singer Orpheus goes to the land of the dead, and his song moves its rulers. They let her follow him, but he must not look at her before they reach the light. Near the end he is afraid that he lost her, and he turns. She disappears for the second time.",
+      "passages": [["he turned his eyes so he could gaze upon her", "Ovid, Metamorphoses 10", "ovid-10"]],
+      "elements": ["+ The land of the dead", "+ Do not look at her", "+ Love and fear", "+ The person that he loves"], "sourceIds": ["ovid-10", "wiki-looking-back"] },
+    { "id": "look-izanagi", "traditionId": "shinto", "title": "Izanagi and Izanami", "date": [700, 712, "Kojiki, 712 CE"],
+      "retelling": "The goddess Izanami dies when she gives birth to fire. Her husband Izanagi goes to the land of the dead to bring her back. She already ate the food there, but she will ask. She tells him not to look at her. He waits too long, makes a light, and sees a body full of maggots. He runs, and she sends monsters after him. He closes the way with a rock.",
+      "passages": [["Look not at me!", "Kojiki, section 9", "kojiki-izanagi"]],
+      "elements": ["+ The land of the dead", "+ Do not look at me", "+ He cannot wait", "+ She stays, and people must die"], "sourceIds": ["kojiki-izanagi", "wiki-izanagi"] }
+  ],
+  "links": [
+    { "from": "look-orpheus", "to": "look-izanagi", "cause": "unknown", "confidence": "disputed", "same": ["A husband goes to the dead to bring back his wife", "He must not look, and he looks"], "different": ["Izanagi sees a horrible body and runs away", "Orpheus loses her without any anger"], "explanation": "The two stories are very similar, but Greece and Japan are far apart.", "arguments": ["For contact: a story could travel across Asia over many centuries.", "For independent origin: the rule not to look is common in stories, and we found no text that connects the two."], "sourceIds": ["kojiki-izanagi", "ovid-10", "wiki-looking-back"] },
+    { "from": "look-lot", "to": "look-orpheus", "cause": "independent", "confidence": "speculative", "same": ["One look back has a terrible result"], "different": ["Lot's wife leaves a city, not the dead", "She loses herself"], "explanation": "A rule about a look is an old motif in stories. The two stories have a different purpose.", "sourceIds": ["wiki-looking-back", "jps-genesis-18-19"] }
+  ],
+  "agree": "A person who goes from death to life must not turn back. The border between the two worlds is strict.",
+  "disagree": "Orpheus looks because of love. Lot's wife breaks a command, but readers disagree: is it disobedience or sorrow for her home? In Japan, the look shows the truth about death, and the couple become enemies.",
+  "reflection": ["What do you look back at?", "Do you judge Lot's wife, or do you understand her?"]
+},
+{
+  "id": "sacrifice-of-a-child", "type": "story", "name": "The sacrifice of a son or daughter", "status": "source-checked",
+  "summary": "A god asks for a child, or a parent promises one. In some stories, an animal takes the place of the child. In others, nobody stops the knife.",
+  "elements": ["Parent and child", "Why", "Does the child agree?", "What stops it"],
+  "sensitivity": { "type": "violence", "reason": "These stories are about parents who prepare to kill a child, or who do it." },
+  "versions": [
+    { "id": "child-iphigenia", "traditionId": "greek", "title": "Iphigenia at Aulis", "date": [-600, 200, "from the 6th century BCE"],
+      "retelling": "King Agamemnon kills a holy deer, and the goddess Artemis is angry. She stops the wind, and the ships cannot sail to Troy. He sends for his daughter Iphigenia and says that she will marry Achilles. At the altar, he prepares to kill her. In one version, she dies. In another, Artemis takes her away and leaves a deer.",
+      "passages": [["substituting a deer for her at the altar", "Apollodorus, Epitome 3.22", "apollodorus-e"]],
+      "elements": ["+ Agamemnon and Iphigenia", "+ An angry goddess, and a war", "? It is different in each play", "~ A deer, in some versions"], "sourceIds": ["apollodorus-e", "wiki-iphigenia"] },
+    { "id": "child-isaac", "traditionId": "judaism", "title": "The binding of Isaac", "date": [-900, -400, "Genesis 22, first millennium BCE"],
+      "retelling": "God tests Abraham and tells him to offer his son Isaac. They walk for three days. Isaac asks: where is the lamb? Abraham says that God will provide it. He ties his son and takes the knife. An angel calls and stops him. Abraham sees a ram in a bush and offers it.",
+      "passages": [["Lay not thy hand upon the lad, neither do thou any thing unto him", "Genesis 22:12", "jps-genesis-22"]],
+      "elements": ["+ Abraham and Isaac", "+ A test by God", "? He only asks a question", "+ An angel, and a ram"],
+      "note": "The Bible also has a story without rescue. In Judges 11, Jephthah promises to offer what first comes out of his house. It is his only daughter.", "sourceIds": ["jps-genesis-22", "wiki-binding-isaac", "jps-judges-11"] },
+    { "id": "child-shunahshepa", "traditionId": "hinduism", "title": "Shunahshepa", "date": [-800, -500, "Aitareya Brahmana, first millennium BCE"],
+      "retelling": "King Harishchandra has no son. The god Varuna gives him one, but the king must promise to sacrifice him. The king waits again and again, and the son escapes to the forest. The son buys a poor boy, Shunahshepa, to die in his place. The boy is tied to the post. He prays to the gods, and his ropes fall off.",
+      "elements": ["+ A king, then a poor father who sells his son", "+ A promise to Varuna", "- He prays to be free", "+ His prayer to the gods"], "sourceIds": ["wiki-shunahshepa"] },
+    { "id": "child-quran", "traditionId": "islam", "title": "The dream of Abraham", "date": [610, 632, "7th century CE"],
+      "retelling": "Abraham sees in a dream that he sacrifices his son. He tells his son and asks for his opinion. The son says: do what God commands, and I will be patient. Both accept, and Abraham puts him down on his face. God calls: you already fulfilled the vision. A great sacrifice takes the place of the son.",
+      "passages": [["O my father! Do that which thou art commanded. Allah willing, thou shalt find me of the steadfast.", "Qur'an 37:102", "quran-37"]],
+      "elements": ["+ Abraham and his son", "+ A dream from God", "+ He agrees", "+ God, and a great sacrifice"], "note": "The Qur'an does not name the son. Most Muslims say that he is Ishmael.", "sourceIds": ["quran-37", "wiki-binding-isaac"] }
+  ],
+  "links": [
+    { "from": "child-isaac", "to": "child-quran", "cause": "transmission", "confidence": "strong", "same": ["The same father, test, and rescue"], "different": ["In the Qur'an, the son knows and agrees", "Muslims usually say that the son is Ishmael"], "explanation": "Both traditions honor Abraham. Jews read this story at the New Year. Muslims remember it in the Feast of Sacrifice.", "sourceIds": ["quran-37", "jps-genesis-22", "wiki-binding-isaac"] },
+    { "from": "child-isaac", "to": "child-iphigenia", "cause": "unknown", "confidence": "speculative", "same": ["A father at the altar with his child", "An animal takes the place"], "different": ["The command is a test, or a punishment", "Agamemnon does it for a war"], "explanation": "The change from child to animal is similar. We found no evidence that one text used the other.", "sourceIds": ["apollodorus-e", "jps-genesis-22"] },
+    { "from": "child-isaac", "to": "child-shunahshepa", "cause": "independent", "confidence": "speculative", "same": ["The victim is tied, and a divine act frees him"], "different": ["Shunahshepa's father sells him", "The boy saves himself with prayer"], "explanation": "The stories come from different ritual worlds. Both possibly remember, or criticize, human sacrifice.", "sourceIds": ["wiki-shunahshepa", "jps-genesis-22"] }
+  ],
+  "agree": "The child is the most valuable thing that a parent has. In most versions, the god does not take the life in the end.",
+  "disagree": "Abraham is a model of trust for Jews, Christians, and Muslims. Greek poets show Agamemnon as a guilty man, and his wife kills him for it. In India, the father who sells his son loses him. Christians read Isaac as an image of Christ.",
+  "reflection": ["Is there a command that you must refuse, even from a god?", "What do these stories say when you read them from the side of the child?"]
+},
+{
+  "id": "false-accusation", "checkedDates": ["accuse-bata"], "type": "story", "name": "The false accusation", "status": "source-checked",
+  "summary": "A powerful woman wants a young man. He refuses, and she says that he attacked her.",
+  "elements": ["The young man", "The woman", "Why he refuses", "Punishment", "How it ends"],
+  "sensitivity": { "type": "sexual-content", "reason": "The stories contain a sexual demand and a false accusation. Such stories do not show that real accusations are usually false." },
+  "versions": [
+    { "id": "accuse-bata", "traditionId": "egyptian", "title": "Anpu and Bata", "date": [-1210, -1180, "papyrus of c. 1200 BCE"],
+      "retelling": "Bata lives with his older brother Anpu and works for him. The wife of Anpu asks Bata to lie with her. He is angry, because she is like a mother to him. She tells her husband that Bata beat her. Anpu waits with a knife, but a cow warns Bata. A god puts a river with crocodiles between the brothers. Anpu learns the truth.",
+      "elements": ["+ Bata", "+ The wife of his brother", "+ She is like a mother", "+ His brother wants to kill him", "+ After many changes, he becomes king"], "sourceIds": ["petrie-2", "wiki-two-brothers"] },
+    { "id": "accuse-joseph", "traditionId": "judaism", "title": "Joseph and the wife of Potiphar", "date": [-900, -400, "Genesis 39, first millennium BCE"],
+      "retelling": "Joseph is a slave in Egypt, and his master Potiphar trusts him. The wife of Potiphar asks him again and again to lie with her. He refuses, because it is a sin against God and his master. She holds his coat, and he runs away without it. She shows the coat as proof. Potiphar puts him in prison, but God is with him.",
+      "passages": [["how then can I do this great wickedness, and sin against God?", "Genesis 39:9", "jps-genesis-39"]],
+      "elements": ["+ Joseph, a slave", "+ The wife of his master", "+ Loyalty and God", "+ Prison", "+ He becomes second to Pharaoh"], "sourceIds": ["jps-genesis-39", "wiki-joseph"] },
+    { "id": "accuse-bellerophon", "traditionId": "greek", "title": "Bellerophon", "date": [-750, -650, "Iliad, book 6"],
+      "retelling": "Antea, the wife of King Proetus, wants the handsome Bellerophon. He is an honorable man and refuses. She lies to the king and tells him to kill the guest. The king does not want to kill him. He sends him to Lycia with a letter that asks for his death. There Bellerophon must fight monsters, and he wins.",
+      "passages": [["Bellerophon was an honourable man and would not, so she told lies about him to Proetus", "Iliad 6", "iliad-butler"]],
+      "elements": ["+ Bellerophon", "+ The wife of the king", "+ Honor", "+ A letter that asks for his death", "~ Victory, but later the gods hate him"], "sourceIds": ["iliad-butler"] },
+    { "id": "accuse-yusuf", "traditionId": "islam", "title": "Yusuf and the torn shirt", "date": [610, 632, "Qur'an 12, 7th century CE"],
+      "retelling": "The woman closes the doors and calls Yusuf. He refuses, runs to the door, and she tears his shirt from behind. Her husband is at the door. A witness says: look at the shirt. It is torn at the back, so she lies. Later she invites the women of the city. When they see Yusuf, they cut their hands. He goes to prison, and in the end she admits the truth.",
+      "passages": [["I asked of him an evil act, and he is surely of the truthful", "Qur'an 12:51", "quran-12"]],
+      "elements": ["+ Yusuf", "+ The wife of his master", "+ He fears God", "+ Prison, although he is not guilty", "+ She admits the truth"], "sourceIds": ["quran-12"] }
+  ],
+  "links": [
+    { "from": "accuse-bata", "to": "accuse-joseph", "cause": "transmission", "confidence": "disputed", "same": ["The place is Egypt", "A trusted worker, the wife of the owner, a refusal, a lie"], "different": ["Joseph goes to prison", "Bata has a story full of magic after this"], "explanation": "The Egyptian text is older, and the Bible story takes place in Egypt.", "arguments": ["For contact: the place, the roles, and the order of events are the same.", "Against direct use: the motif is common in many countries, and the rest of the two stories is different."], "sourceIds": ["petrie-2", "wiki-two-brothers", "jps-genesis-39"] },
+    { "from": "accuse-joseph", "to": "accuse-yusuf", "cause": "transmission", "confidence": "strong", "same": ["The same person and the same event"], "different": ["The shirt proves that he is innocent", "The woman speaks and admits her guilt"], "explanation": "The Qur'an calls this the best of stories. Later Persian poets made the love of Zulaykha a symbol for the love of God.", "sourceIds": ["quran-12", "jps-genesis-39"] },
+    { "from": "accuse-joseph", "to": "accuse-bellerophon", "cause": "unknown", "confidence": "speculative", "same": ["A guest or slave refuses the wife, and she lies"], "different": ["Bellerophon must fight monsters"], "explanation": "The Greek story has links with Lycia in Anatolia. The motif was possibly known around the eastern Mediterranean.", "sourceIds": ["iliad-butler", "jps-genesis-39"] }
+  ],
+  "agree": "A person with less power can be right and still go to prison. Loyalty is worth more than safety, and the truth comes out later.",
+  "disagree": "In the Bible and the Qur'an, God directs events toward a good end. The Egyptian text is an adventure with magic. In the Greek story of Hippolytus, which is similar, the innocent man dies.",
+  "reflection": ["Who decides whom people believe in these stories?", "What is different when a man tells such a story, and when a woman tells it?"]
+},
+{
+  "id": "seven-years-of-hunger", "type": "story", "name": "Seven years of hunger", "status": "source-checked",
+  "summary": "The river or the rain fails for seven years. A dream or a wise person shows what to do.",
+  "elements": ["Seven years", "The dream", "The wise helper", "The solution"],
+  "versions": [
+    { "id": "hunger-gilgamesh", "traditionId": "mesopotamian", "title": "The Bull of Heaven", "date": [-1300, -1100, "Gilgamesh, standard version"],
+      "retelling": "Ishtar is angry with Gilgamesh and asks her father Anu for the Bull of Heaven. Anu warns her: if he gives it, there will be seven years of empty grain. He asks if she has food for the people and grass for the animals. She says that she stored it. The bull comes to Uruk, and Gilgamesh and Enkidu kill it.",
+      "elements": ["+ Seven years of empty grain", "-", "~ The goddess herself", "+ Stored grain"], "sourceIds": ["gilgamesh-6"] },
+    { "id": "hunger-joseph", "traditionId": "judaism", "title": "Joseph and the dreams of Pharaoh", "date": [-900, -400, "Genesis 41, first millennium BCE"],
+      "retelling": "Pharaoh dreams that seven thin cows eat seven fat cows, and that seven thin ears of grain eat seven full ears. No wise man in Egypt can explain it. Joseph comes from prison. He says that seven good years and then seven years of hunger will come. He tells Pharaoh to store one fifth of the grain, and Pharaoh makes him a ruler.",
+      "passages": [["there shall arise after them seven years of famine", "Genesis 41:30", "jps-genesis-41"]],
+      "elements": ["+ Seven good years, seven bad years", "+ The king dreams", "+ Joseph", "+ Store one fifth"], "sourceIds": ["jps-genesis-41"] },
+    { "id": "hunger-stela", "traditionId": "egyptian", "title": "The Famine Stela", "date": [-205, -180, "Ptolemaic period. The story is about King Djoser, c. 2670 BCE."],
+      "retelling": "The Nile does not rise for seven years, and King Djoser is sad. People steal, and the temples are closed. The king asks Imhotep, who finds that the god Khnum controls the water. Imhotep prays in the temple and falls asleep. In a dream, Khnum promises that the Nile will rise again. The king gives land and income to the temple of Khnum.",
+      "elements": ["+ Seven years without a high Nile", "+ Imhotep dreams, not the king", "+ Imhotep", "+ Gifts to the temple of Khnum"], "sourceIds": ["wiki-famine-stela"] },
+    { "id": "hunger-yusuf", "traditionId": "islam", "title": "Yusuf explains the dream", "date": [610, 632, "Qur'an 12, 7th century CE"],
+      "retelling": "The king sees seven fat cows that seven lean cows eat. A former prisoner remembers Yusuf. He tells them to plant for seven years and to leave the grain in the ear. Yusuf does not leave the prison before the women say that he is innocent. Then the king gives him the storehouses of the land.",
+      "passages": [["Set me over the storehouses of the land. Lo! I am a skilled custodian.", "Qur'an 12:55", "quran-12"]],
+      "elements": ["+", "+ The king dreams", "+ Yusuf", "+ Store the grain in the ear"], "sourceIds": ["quran-12"] }
+  ],
+  "links": [
+    { "from": "hunger-joseph", "to": "hunger-stela", "cause": "unknown", "confidence": "disputed", "same": ["Egypt, seven years, a dream, a wise helper"], "different": ["The stela is about a temple and its income", "In Genesis, the king dreams before the hunger. In the stela, the helper dreams during it."], "explanation": "The stela is probably younger than Genesis, although it speaks about an old king.", "arguments": ["For a relation: both possibly use one Egyptian tradition of seven bad years.", "Against it: seven years of hunger were a common motif in the Near East, also in Gilgamesh."], "sourceIds": ["wiki-famine-stela", "jps-genesis-41", "gilgamesh-6"] },
+    { "from": "hunger-joseph", "to": "hunger-yusuf", "cause": "transmission", "confidence": "strong", "same": ["The same dream and the same plan"], "different": ["In the Qur'an, his innocence is proved before he leaves prison"], "explanation": "The Qur'an tells the same story, with more attention to truth and patience.", "sourceIds": ["quran-12", "jps-genesis-41"] }
+  ],
+  "agree": "Hunger is a danger that needs a plan. A ruler must listen to a wise person. Seven is the number of a complete time.",
+  "disagree": "In the stela, the solution is a gift to a god. In the story of Joseph, the solution is storage and good government, and God gives the knowledge.",
+  "reflection": ["Who is the wise person that a government must listen to now?"]
+},
+{
+  "id": "child-in-danger", "checkedDates": ["babe-romulus"], "type": "story", "name": "The child in danger who becomes great", "status": "source-checked",
+  "summary": "A ruler fears a child, or a mother must hide it. The child survives with strange parents, often near water, and becomes a leader.",
+  "elements": ["Danger", "Rescue", "Who raises the child", "What the child becomes"],
+  "versions": [
+    { "id": "babe-sargon", "traditionId": "mesopotamian", "title": "Sargon in the basket", "date": [-800, -600, "text of the first millennium BCE, about a king of c. 2300 BCE"],
+      "retelling": "Sargon tells his own story. His mother is a high priestess and gives birth in secret. She puts him in a basket of rushes, closes it with bitumen, and gives it to the river. Akki, who draws water, takes him out and raises him as a gardener. The goddess Ishtar loves him, and he becomes king.",
+      "elements": ["~ A secret birth", "+ A basket on the river", "+ Akki, who draws water", "+ King of Akkad"], "sourceIds": ["wiki-sargon-birth"] },
+    { "id": "babe-moses", "traditionId": "judaism", "title": "Moses in the basket", "date": [-900, -400, "Exodus 2, first millennium BCE"],
+      "retelling": "Pharaoh commands that all newborn Hebrew boys must die in the river. A mother hides her son for three months. Then she puts him in a basket at the edge of the river, and his sister watches. The daughter of Pharaoh finds him and has pity. Without knowledge of it, she pays his own mother to feed him.",
+      "passages": [["she took for him an ark of bulrushes, and daubed it with slime and with pitch", "Exodus 2:3", "jps-exodus-2-3"]],
+      "elements": ["+ Pharaoh kills the boys", "+ A basket in the river", "+ The daughter of Pharaoh", "+ He leads his people out"], "sourceIds": ["jps-exodus-2-3", "wiki-moses"] },
+    { "id": "babe-romulus", "traditionId": "roman", "title": "The twins and the wolf", "date": [-300, 20, "written from the late 3rd century BCE"],
+      "retelling": "King Amulius took the throne from his brother. He fears the twin sons of his niece, and commands that they must die. A servant leaves them at the river Tiber. A wolf feeds them, and a shepherd raises them. When they are men, they kill the king and give the throne back to their grandfather.",
+      "elements": ["+ A king fears them", "+ The river and a wolf", "+ A shepherd", "+ The founder of Rome"], "sourceIds": ["wiki-romulus"] },
+    { "id": "babe-krishna", "traditionId": "hinduism", "title": "Krishna and King Kamsa", "date": [-100, 900, "Puranas, first millennium CE. The tradition is older."],
+      "retelling": "A voice from the sky tells King Kamsa that a child of Devaki will kill him. He puts Devaki and Vasudeva in prison and kills their children. When Krishna is born, Vasudeva carries him across the river to a family of cowherds. The boy grows up with them. Later he goes back and kills Kamsa.",
+      "elements": ["+ A king fears the child", "+ His father carries him across the river", "+ A family of cowherds", "+ A god on earth"], "sourceIds": ["vishnu-5-3", "wiki-krishna"] },
+    { "id": "babe-jesus", "traditionId": "christianity", "title": "Herod and the child of Bethlehem", "date": [70, 100, "Matthew 2, late 1st century CE"],
+      "retelling": "Wise men from the east ask King Herod where the new king of the Jews is born. Herod is afraid. An angel warns Joseph in a dream, and he takes the child and Mary to Egypt at night. Herod kills all boys in Bethlehem who are two years old or younger. After his death, the family returns.",
+      "passages": [["Arise and take the young child and his mother, and flee into Egypt", "Matthew 2:13", "web-matthew-2-1-18"]],
+      "elements": ["+ King Herod kills the boys", "+ A dream, and a journey to Egypt", "~ His own family", "+ The Christ, for Christians"], "note": "Most modern scholars do not think that the killing at Bethlehem is a historical event. No other source of the time names it.", "sourceIds": ["web-matthew-2-1-18", "wiki-massacre"] },
+    { "id": "babe-musa", "traditionId": "islam", "title": "The mother of Musa", "date": [610, 632, "Qur'an 28, 7th century CE"],
+      "retelling": "Pharaoh kills the sons of a people. God tells the mother of Musa to feed him, and when she is afraid, to put him in the river. God promises to give him back. The family of Pharaoh takes him, and the wife of Pharaoh loves him. He refuses all nurses, and so his mother gets him back.",
+      "passages": [["cast him into the river and fear not nor grieve. Lo! We shall bring him back unto thee", "Qur'an 28:7", "quran-28"]],
+      "elements": ["+ Pharaoh kills the boys", "+ The river, and a promise of God", "+ The family of Pharaoh", "+ A prophet"], "sourceIds": ["quran-28"] }
+  ],
+  "links": [
+    { "from": "babe-sargon", "to": "babe-moses", "cause": "transmission", "confidence": "disputed", "same": ["A mother, a basket with bitumen, a river, a rescue"], "different": ["Sargon goes from low to high", "Moses goes from the palace back to the slaves"], "explanation": "The basket is almost the same in both texts.", "arguments": ["For contact: the Sargon text was known in Assyria when Israel was under Assyrian power.", "Against it: abandoned children and heroes with a low start are a common motif, and nobody threatens Sargon."], "sourceIds": ["wiki-sargon-birth", "wiki-moses", "jps-exodus-2-3"] },
+    { "from": "babe-moses", "to": "babe-jesus", "cause": "transmission", "confidence": "strong", "same": ["A king kills the boys, and one child escapes", "Egypt has a part in both"], "different": ["Moses must leave Egypt, and Jesus finds safety there"], "explanation": "Matthew wants to show Jesus as a new Moses, and he quotes the Hebrew Bible.", "sourceIds": ["web-matthew-2-1-18", "wiki-massacre"] },
+    { "from": "babe-moses", "to": "babe-musa", "cause": "transmission", "confidence": "strong", "same": ["The same child and the same river"], "different": ["In the Qur'an, God speaks to the mother"], "explanation": "The Qur'an tells the known story from the side of the mother.", "sourceIds": ["quran-28", "jps-exodus-2-3"] },
+    { "from": "babe-krishna", "to": "babe-jesus", "cause": "unknown", "confidence": "speculative", "same": ["A king kills children because he fears one child", "The child escapes at night"], "different": ["Krishna later kills the king", "Herod dies without a fight"], "explanation": "People used this similarity for claims in both directions. The dates of the texts do not permit a decision, and a common motif is sufficient as an explanation.", "sourceIds": ["vishnu-5-3", "web-matthew-2-1-18"] }
+  ],
+  "agree": "Power is afraid of a child. The great person starts weak, and simple people save them. For believers, this shows that a divine plan protects the child.",
+  "disagree": "Krishna, Romulus, and Remus return and kill the bad king. Moses leads his people away from the king. Jesus does not take a throne. Sargon uses the story to prove that he has the right to rule.",
+  "reflection": ["Why do people like to hear that a leader had a poor or dangerous start?", "Who are the helpers in each story, and why do we forget their names?"]
+},
+{
+  "id": "plagues", "type": "story", "name": "Plagues from heaven", "status": "source-checked",
+  "summary": "Water becomes blood, and disease and darkness come. A god uses nature against a ruler or a land.",
+  "elements": ["Who sends them", "Water to blood", "Reason", "Result"],
+  "sensitivity": { "type": "violence", "reason": "The stories contain mass death. The Sumerian story starts with a rape." },
+  "versions": [
+    { "id": "plague-inanna", "traditionId": "mesopotamian", "title": "Inanna and the gardener", "date": [-2000, -1700, "Sumerian, early second millennium BCE"],
+      "retelling": "The goddess Inanna sleeps under a tree. The gardener Shukaletuda rapes her. She is very angry, and she looks for him. She sends plagues on the land, and one of them changes water into blood. He hides among the people of the cities. In the end she finds him, and he must die.",
+      "elements": ["+ Inanna", "+", "+ A crime against the goddess", "+ She finds the man"], "sourceIds": ["wiki-shukaletuda"] },
+    { "id": "plague-ipuwer", "traditionId": "egyptian", "title": "The words of Ipuwer", "date": [-1850, -1200, "Middle Kingdom text in a papyrus of the New Kingdom"],
+      "retelling": "The wise man Ipuwer complains to the lord of all. The land has no order. The poor are rich and the rich are poor. Foreigners come, and the river is blood. He asks why the ruler does not act. The poem belongs to an Egyptian type of text about a world without order.",
+      "elements": ["- No god sends them in the text", "~ A sentence says that the river is blood", "+ Loss of order", "? The end is lost"], "note": "Popular books call this text a proof of the Exodus. Most scholars reject this. In the text, foreigners enter Egypt. They do not leave it.", "sourceIds": ["wiki-ipuwer"] },
+    { "id": "plague-exodus", "traditionId": "judaism", "title": "The ten plagues of Egypt", "date": [-900, -400, "Exodus 7-12, first millennium BCE"],
+      "retelling": "Moses tells Pharaoh to let the people go, and Pharaoh refuses. God sends ten plagues. The river becomes blood. Frogs, insects, disease, hail, locusts, and darkness follow. In the last plague, the first son of each Egyptian family dies. The Israelites mark their doors with the blood of a lamb, and death passes over them.",
+      "passages": [["all the waters that were in the river were turned to blood", "Exodus 7:20", "jps-exodus-7"]],
+      "elements": ["+ The God of Israel", "+ The first plague", "+ Pharaoh does not free the slaves", "+ The people leave Egypt"], "sourceIds": ["jps-exodus-7", "jps-exodus-12", "wiki-plagues"] },
+    { "id": "plague-quran", "traditionId": "islam", "title": "Clear signs for Pharaoh", "date": [610, 632, "Qur'an 7, 7th century CE"],
+      "retelling": "Musa shows Pharaoh a staff that becomes a snake and a hand that becomes white. Pharaoh calls it magic. God sends years of hunger, and then flood, locusts, insects, frogs, and blood. Each time the people promise to believe, and each time they break the promise. Then God drowns them in the sea.",
+      "passages": [["So We sent against them the flood and the locusts and the vermin and the frogs and the blood", "Qur'an 7:133", "quran-7"]],
+      "elements": ["+ God", "+ One of the signs", "+ Pride", "+ The sea covers Pharaoh's people"], "sourceIds": ["quran-7"] }
+  ],
+  "links": [
+    { "from": "plague-inanna", "to": "plague-exodus", "cause": "unknown", "confidence": "speculative", "same": ["A divine power changes water into blood and sends several plagues"], "different": ["A goddess looks for one criminal", "God frees a people"], "explanation": "The Sumerian text is more than a thousand years older. Water that changes to blood is a rare motif, but we do not know a path between the texts.", "sourceIds": ["wiki-shukaletuda", "jps-exodus-7"] },
+    { "from": "plague-ipuwer", "to": "plague-exodus", "cause": "independent", "confidence": "probable", "same": ["The river is blood", "Servants run away"], "different": ["Foreigners come into Egypt", "The text has no story of freedom"], "explanation": "Most scholars do not see a relation. The sentence about blood is possibly an image for a time of trouble, or the red mud of a high flood.", "sourceIds": ["wiki-ipuwer", "wiki-plagues"] },
+    { "from": "plague-exodus", "to": "plague-quran", "cause": "transmission", "confidence": "strong", "same": ["Moses, Pharaoh, blood, frogs, and locusts"], "different": ["The Qur'an has a shorter list and does not tell of the death of the sons here"], "explanation": "The Qur'an speaks about the same event. It uses the plagues as signs that call people to believe.", "sourceIds": ["quran-7", "jps-exodus-7"] }
+  ],
+  "agree": "Nature is in the hand of a god. When people do great wrong, the world itself becomes sick.",
+  "disagree": "In Exodus, the plagues have a purpose: freedom for slaves. The Sumerian goddess looks for justice for herself. Ipuwer does not see a plan, and he asks why the ruler is silent.",
+  "reflection": ["Is it just that the children and slaves of Egypt suffer for Pharaoh?", "Do you see natural disasters as signs?"]
+},
+{
+  "id": "waters-part", "type": "story", "name": "The waters open", "status": "source-checked",
+  "summary": "Water moves to the side, and people go through on dry ground.",
+  "elements": ["Who opens the water", "How", "Why", "Danger behind"],
+  "versions": [
+    { "id": "part-westcar", "traditionId": "egyptian", "title": "The green jewel in the lake", "date": [-1800, -1550, "Westcar Papyrus, before c. 1550 BCE"],
+      "retelling": "King Sneferu is bored, and young women row a boat for him on the lake. One of them loses a green jewel in the water and stops. The priest Zazamankh speaks magic words. He puts one half of the water on the other half and finds the jewel on the ground. Then he puts the water back.",
+      "passages": [["he placed one part of the waters of the lake upon the other", "Westcar Papyrus", "petrie-1"]],
+      "elements": ["+ A priest", "+ Magic words", "+ A lost jewel", "-"], "sourceIds": ["petrie-1"] },
+    { "id": "part-exodus", "traditionId": "judaism", "title": "The sea in Exodus", "date": [-900, -400, "Exodus 14, first millennium BCE"],
+      "retelling": "The Israelites stand between the sea and the army of Pharaoh. Moses lifts his staff and holds his hand over the sea. God sends a strong east wind for the whole night. The people walk on dry ground, with a wall of water on each side. The Egyptians follow, and the water returns and covers them.",
+      "passages": [["the waters were a wall unto them on their right hand, and on their left", "Exodus 14:22", "jps-exodus-14"]],
+      "elements": ["+ God, through Moses", "+ A strong wind and a staff", "+ To save a people", "+ The army of Pharaoh"], "note": "Joshua, Elijah, and Elisha also go through the river Jordan on dry ground.", "sourceIds": ["jps-exodus-14", "wiki-red-sea"] },
+    { "id": "part-krishna", "traditionId": "hinduism", "title": "Vasudeva crosses the Yamuna", "date": [-100, 900, "sculpture from c. 1st century CE, and Puranas"],
+      "retelling": "Krishna is born in prison, and King Kamsa wants to kill him. His father Vasudeva carries the baby out at night. The river Yamuna is high because of the rain. It lets them go across. Vasudeva leaves the child with a family of cowherds and goes back.",
+      "elements": ["+ The river, for the divine child", "~ The water lets them pass", "+ To save a child", "+ King Kamsa"], "status": "draft", "sourceIds": ["wiki-vasudeva", "wiki-krishna"] },
+    { "id": "part-quran", "traditionId": "islam", "title": "Musa strikes the sea", "date": [610, 632, "Qur'an 26, 7th century CE"],
+      "retelling": "The two groups see each other, and the people of Musa are afraid. He says: my Lord is with me. God tells him to strike the sea with his staff. The sea opens, and each part is like a large mountain. God saves Musa and all who are with him, and the others drown.",
+      "passages": [["Smite the sea with thy staff. And it parted, and each part was as a mountain vast.", "Qur'an 26:63", "quran-26"]],
+      "elements": ["+ God, through Musa", "+ A staff", "+ To save a people", "+ The army of Pharaoh"], "sourceIds": ["quran-26"] }
+  ],
+  "links": [
+    { "from": "part-westcar", "to": "part-exodus", "cause": "unknown", "confidence": "speculative", "same": ["Egypt, a man of power, water on one side, dry ground"], "different": ["A game of a bored king", "The rescue of a people from slavery"], "explanation": "The Egyptian story is older, and both take place at the court of Egypt or near it. A few details are the same, but the meaning is very different.", "sourceIds": ["petrie-1", "jps-exodus-14"] },
+    { "from": "part-exodus", "to": "part-quran", "cause": "transmission", "confidence": "strong", "same": ["Moses, the staff, the sea, and the army"], "different": ["In Exodus, a wind works for a whole night", "In the Qur'an, he strikes the sea"], "explanation": "The Qur'an tells the same event. For Jews it is the center of Passover. Many Muslims fast on the day of Ashura to remember it.", "sourceIds": ["quran-26", "jps-exodus-14", "wiki-red-sea"] }
+  ],
+  "agree": "Water is a border between danger and safety. A power that is stronger than nature opens the way.",
+  "disagree": "For Jews, Christians, and Muslims, this is an act of God for people who are not free. In the Egyptian tale, it is a clever trick for a jewel. In the Krishna story, nature itself knows the god.",
+  "reflection": ["Where did a way open for you when you did not expect it?"]
+}
+]

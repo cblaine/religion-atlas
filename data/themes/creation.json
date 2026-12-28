@@ -1,0 +1,150 @@
+{
+  "id": "creation",
+  "type": "story",
+  "name": "The creation of the world",
+  "summary": "Many traditions explain how the world began. Some start with water, darkness, or empty space. Others say that the world had no beginning.",
+  "status": "source-checked",
+  "uncheckedDates": ["cre-egypt", "cre-rigveda", "cre-bundahis", "cre-theogony", "cre-tao", "cre-voluspa", "cre-john", "cre-el", "cre-maru"],
+  "elements": [
+    { "id": "before", "name": "Before the world" },
+    { "id": "maker", "name": "Who creates" },
+    { "id": "method", "name": "Method" },
+    { "id": "water", "name": "First waters" },
+    { "id": "split", "name": "Separation of sky and earth" },
+    { "id": "humans", "name": "Creation of humans" }
+  ],
+  "versions": [
+    {
+      "id": "cre-enuma", "traditionId": "mesopotamian", "title": "Enuma Elish",
+      "date": { "earliest": -1800, "latest": -1100, "basis": "historical", "label": "second millennium BCE" },
+      "retelling": "Before heaven and earth have names, there are only two waters that mix: Apsu and Tiamat. The gods are born in them. The young gods are noisy, and a war starts. The god Marduk fights Tiamat and kills her. He splits her body like a flat fish and makes the sky from one half. Then he makes people, with blood and bone, so that they serve the gods.",
+      "passages": [ { "text": "When in the height heaven was not named, And the earth beneath did not yet bear a name", "locator": "Tablet I", "translation": "L. W. King, 1902", "rights": "public-domain", "sourceId": "enuma-elish-king" }, { "text": "He split her up like a flat fish into two halves; One half of her he stablished as a covering for heaven.", "locator": "Tablet IV", "translation": "L. W. King, 1902", "rights": "public-domain", "sourceId": "enuma-elish-king" } ],
+      "elements": { "before": "present | Two waters that mix", "maker": "present | Marduk", "method": "present | Battle", "water": "present", "split": "present | The body of Tiamat", "humans": "present | From blood and bone, to serve the gods" },
+      "sourceIds": ["enuma-elish-king", "wiki-enuma"], "status": "source-checked"
+    },
+    {
+      "id": "cre-egypt", "traditionId": "egyptian", "title": "Khepera rises from the ocean",
+      "date": { "earliest": -2400, "latest": -300, "basis": "historical", "label": "Several versions over 2,000 years. This text: late." },
+      "retelling": "Before heaven and earth, there is a great ocean, Nu. The seeds of all life are in it, but they do not move. The creator god lifts himself out of the water as Khepera, “he who becomes”. There is no place to stand. He speaks the name of a place, and it appears. He thinks of each thing in his heart, says its name, and it exists.",
+      "passages": [],
+      "elements": { "before": "present | The ocean Nu", "maker": "present | One god, who makes himself", "method": "present | Thought and speech", "water": "present", "split": "present | The air god Shu keeps sky and earth apart", "humans": "present | From the tears of the god" },
+      "note": "Egypt had several creation stories at different temples. This is one of them, from the introduction by Budge.",
+      "sourceIds": ["budge-gods", "wiki-shu"], "status": "source-checked"
+    },
+    {
+      "id": "cre-genesis", "traditionId": "judaism", "title": "Genesis 1",
+      "date": { "earliest": -600, "latest": -400, "basis": "historical", "label": "c. 6th-5th century BCE" },
+      "retelling": "The earth is without form, and darkness lies on the deep. God speaks, and light exists. In six days he separates light and darkness, the waters above and below, and sea and land. He makes plants, lights in the sky, animals, and finally people, in his own image. He sees that all of it is good. On the seventh day he rests.",
+      "passages": [ { "text": "And God said: Let there be light. And there was light.", "locator": "Genesis 1:3", "translation": "Jewish Publication Society, 1917", "rights": "public-domain", "sourceId": "genesis-1-jps1917" }, { "text": "And God created man in His own image, in the image of God created He him; male and female created He them.", "locator": "Genesis 1:27", "translation": "Jewish Publication Society, 1917", "rights": "public-domain", "sourceId": "genesis-1-jps1917" } ],
+      "elements": { "before": "present | Darkness on the deep", "maker": "present | One God", "method": "present | Speech", "water": "present | The deep", "split": "present | He separates the waters", "humans": "present | In the image of God" },
+      "sourceIds": ["genesis-1-jps1917", "wiki-genesis-creation"], "status": "source-checked"
+    },
+    {
+      "id": "cre-john", "traditionId": "christianity", "title": "In the beginning was the Word",
+      "date": { "earliest": 90, "latest": 110, "basis": "historical", "label": "c. end of the 1st century CE" },
+      "retelling": "Christians share Genesis. The Gospel of John starts with the same words, “In the beginning”, and adds a new claim. The Word was with God and was God, and everything was made through him. Then the Word became flesh and lived among people. For Christians, this Word is Jesus.",
+      "passages": [ { "text": "In the beginning was the Word, and the Word was with God, and the Word was God.", "locator": "John 1:1", "translation": "World English Bible", "rights": "public-domain", "sourceId": "john-1-web" } ],
+      "elements": { "before": "present | God and the Word", "maker": "present | God, through the Word", "method": "present | The Word", "water": "absent | Not in this passage", "split": "absent | Not in this passage", "humans": "partial | The Word gives life and light to people" },
+      "sourceIds": ["john-1-web"], "status": "source-checked"
+    },
+    {
+      "id": "cre-gnostic", "traditionId": "gnosticism", "title": "Sophia and the blind maker",
+      "date": { "earliest": 120, "latest": 180, "basis": "historical", "label": "The Secret Book of John, before c. 180 CE" },
+      "retelling": "At the start, there is only the invisible Spirit, pure light that no words can describe. Other lights come from him, and the last of them is Sophia, Wisdom. She wants to create without her partner and without permission. Her child is not perfect: a snake with the face of a lion. She is ashamed and hides him in a cloud. His name is Yaldabaoth. He takes a part of her light and makes heavens, rulers, and the world. He does not know what is above him, and he says that he is the only God. Sophia weeps, and the lights above make a plan to bring the lost light home.",
+      "passages": [ { "text": "I am God and there is no other God beside me", "locator": "The Secret Book of John: the words of Yaldabaoth", "translation": "Frederik Wisse", "rights": "short-quotation", "sourceId": "gnosis-apocryphon-john" } ],
+      "elements": { "before": "present | The invisible Spirit and the world of light", "maker": "present | Yaldabaoth, an ignorant power", "method": "present | An error, and then a copy of the world above", "water": "partial | The water shows a divine image", "split": "partial | A border between the light above and the dark below", "humans": "present | The rulers make the body, but the light in it comes from above" },
+      "note": "This story puts a new first chapter before Genesis. It also uses ideas of the Greek philosopher Plato, who called the maker of the world a craftsman (demiurge). But for Plato, that craftsman was good.",
+      "sourceIds": ["gnosis-apocryphon-john", "wiki-apocryphon-john", "wiki-demiurge"], "status": "source-checked"
+    },
+    {
+      "id": "cre-quran", "traditionId": "islam", "title": "One piece, then parted",
+      "date": { "earliest": 610, "latest": 632, "basis": "historical", "label": "early 7th century CE" },
+      "retelling": "The Qur'an does not tell the creation as one long story. It speaks about it in many places, as a sign for people who think. Here it says that the heavens and the earth were one piece, and God parted them. He made every living thing from water.",
+      "passages": [ { "text": "Have not those who disbelieve known that the heavens and the earth were of one piece, then We parted them, and we made every living thing of water?", "locator": "Qur'an 21:30", "translation": "Marmaduke Pickthall, 1930", "rights": "public-domain", "sourceId": "quran-21-pickthall" } ],
+      "elements": { "before": "present | Heaven and earth in one piece", "maker": "present | One God", "method": "present | God parts them", "water": "partial | Life comes from water", "split": "present", "humans": "present | From clay, in Qur'an 15" },
+      "sourceIds": ["quran-21-pickthall", "quran-15"], "status": "source-checked"
+    },
+    {
+      "id": "cre-rigveda", "traditionId": "hinduism", "title": "The hymn of creation",
+      "date": { "earliest": -1200, "latest": -900, "basis": "historical", "label": "Rigveda 10, late second millennium BCE" },
+      "retelling": "At first there is neither existence nor non-existence, neither death nor life. One thing breathes without breath. Desire rises in it, and this is the first seed of mind. But then the hymn asks a surprising question: who really knows? The gods came later. Perhaps the one who looks down from the highest heaven knows how it began. Or perhaps he does not know.",
+      "passages": [ { "text": "Who verily knows and who can here declare it, whence it was born and whence comes this creation?", "locator": "Rigveda 10.129.6", "translation": "Ralph T. H. Griffith, 1896", "rights": "public-domain", "sourceId": "rigveda-10-129" }, { "text": "he verily knows it, or perhaps he knows not.", "locator": "Rigveda 10.129.7", "translation": "Ralph T. H. Griffith, 1896", "rights": "public-domain", "sourceId": "rigveda-10-129" } ],
+      "elements": { "before": "present | Not existence, and not non-existence", "maker": "uncertain | The hymn asks this question", "method": "present | Warmth and desire", "water": "uncertain | “Was water there?”", "split": "partial | A line between above and below", "humans": "absent" },
+      "note": "This is one of several creation accounts in Hindu texts. Others describe a cosmic person, a golden egg, or endless cycles.",
+      "sourceIds": ["rigveda-10-129"], "status": "source-checked"
+    },
+    {
+      "id": "cre-bundahis", "traditionId": "zoroastrianism", "title": "Endless light and endless dark",
+      "date": { "earliest": 700, "latest": 1100, "basis": "historical", "label": "Bundahishn: written after the 7th century CE, from older tradition" },
+      "retelling": "Ahura Mazda is on high in endless light, and he knows all things. The evil spirit Ahriman is in the abyss, in endless darkness, and he wants to destroy. Between them there is empty space. Ahura Mazda knows that an attack will come. He makes the good creation, and the world becomes the place where evil will finally lose.",
+      "passages": [ { "text": "between them was empty space", "locator": "Bundahishn 1.4", "translation": "E. W. West, 1880", "rights": "public-domain", "sourceId": "bundahis-1" } ],
+      "elements": { "before": "present | Light, darkness, and empty space", "maker": "present | Ahura Mazda. The evil spirit opposes him.", "method": "partial | A plan to defeat evil", "water": "absent | Not in this passage", "split": "absent | Not in this passage", "humans": "present | Gayomard, from mud, in other texts" },
+      "sourceIds": ["bundahis-1", "wiki-gayomart"], "status": "source-checked"
+    },
+    {
+      "id": "cre-theogony", "traditionId": "greek", "title": "From Chaos to the gods",
+      "date": { "earliest": -750, "latest": -650, "basis": "historical", "label": "Hesiod, c. 700 BCE" },
+      "retelling": "First Chaos, the great gap, exists. Then come Earth, Tartarus, and Eros. Earth gives birth to Heaven, equal to herself, so that he covers her. Their children are the Titans. Heaven hides his children in the earth. The youngest, Cronos, attacks his father and becomes king. Later his own son Zeus defeats him.",
+      "passages": [ { "text": "Verily at the first Chaos came to be, but next wide-bosomed Earth", "locator": "Theogony 116", "translation": "Hugh G. Evelyn-White, 1914", "rights": "public-domain", "sourceId": "theogony" } ],
+      "elements": { "before": "present | Chaos", "maker": "absent | Things are born. No one makes them.", "method": "present | Birth and family war", "water": "partial | Earth gives birth to the sea", "split": "partial | Earth gives birth to Heaven", "humans": "absent | Not in this passage" },
+      "sourceIds": ["theogony", "wiki-kumarbi"], "status": "source-checked"
+    },
+    {
+      "id": "cre-voluspa", "traditionId": "norse", "title": "The yawning gap",
+      "date": { "earliest": 950, "latest": 1270, "basis": "historical", "label": "Völuspá, written in the 13th century CE" },
+      "retelling": "In the age of the giant Ymir, there is no sand, no sea, no earth, and no sky. There is only an empty gap. The sons of Bur lift up the land and make Midgard, the world of people. The sun warms the stones, and green plants grow. The gods then give names to night, morning, and evening.",
+      "passages": [ { "text": "Earth had not been, | nor heaven above, But a yawning gap, | and grass nowhere.", "locator": "Völuspá 3", "translation": "Henry Adams Bellows, 1923", "rights": "public-domain", "sourceId": "voluspa-bellows" } ],
+      "elements": { "before": "present | An empty gap", "maker": "present | Odin and his brothers", "method": "present | They lift the land. In another version, they use the body of a giant.", "water": "absent | “Sea nor cool waves”", "split": "partial", "humans": "present | From two trees at the sea, in the Prose Edda" },
+      "sourceIds": ["voluspa-bellows", "prose-edda-brodeur"], "status": "source-checked"
+    },
+    {
+      "id": "cre-tao", "traditionId": "taoism", "title": "The Tao produced One",
+      "date": { "earliest": -400, "latest": -200, "basis": "historical", "label": "Tao Te Ching, c. 4th-3rd century BCE" },
+      "retelling": "There is no creator who speaks or fights. The Tao, the Way, produces One. One produces Two, Two produces Three, and Three produces all things. All things go from the dark to the bright, and breath holds them in harmony. It is a quiet process, like growth.",
+      "passages": [ { "text": "The Tao produced One; One produced Two; Two produced Three; Three produced All things.", "locator": "Tao Te Ching 42", "translation": "James Legge, 1891", "rights": "public-domain", "sourceId": "tao-te-ching-legge" } ],
+      "elements": { "before": "present | The Tao", "maker": "absent | A process, not a person", "method": "present | One, two, three, all things", "water": "absent | Not in this passage", "split": "partial | Dark and bright", "humans": "absent | Not in this passage" },
+      "sourceIds": ["tao-te-ching-legge"], "status": "source-checked"
+    },
+    {
+      "id": "cre-popol-vuh", "traditionId": "mesoamerican", "title": "The calm sea",
+      "date": { "earliest": 1550, "latest": 1701, "basis": "historical", "label": "Written c. 1550. Oldest copy c. 1701. The tradition is older." },
+      "retelling": "Everything is silent. There is only the calm sea under an empty sky. The makers are in the water, in the light. They talk with the Heart of Heaven, and they think and plan together. They say “Earth!”, and the earth rises from the water like a mist. Then they try several times to make people who can remember them: from mud, from wood, and at last from corn.",
+      "passages": [],
+      "paraphraseNote": "The checked translation can have copyright, so we give no quotation. Follow the source link.",
+      "elements": { "before": "present | Calm sea and empty sky", "maker": "present | Several makers together", "method": "present | Discussion and speech", "water": "present", "split": "partial | The earth rises", "humans": "present | Several attempts, and at last from corn" },
+      "note": "The text was written after the conquest. Some scholars look for Christian influence in its opening. We did not check this question.",
+      "sourceIds": ["popol-vuh-1-1", "popol-vuh-1-3", "wiki-popol-vuh"], "status": "source-checked"
+    },
+    {
+      "id": "cre-el", "traditionId": "canaanite", "title": "El, creator of the earth",
+      "date": { "earliest": -1400, "latest": 200, "basis": "historical", "label": "Ugarit, c. 14th-13th century BCE. A late inscription: 2nd century CE." },
+      "retelling": "We have no complete creation story from Ugarit or Phoenicia. But the titles of the god El tell us something. He is the father of the gods and the father of mankind, and inscriptions call him “El, creator of earth”. One of them comes from Libya, many centuries after Ugarit. In the poem about Baal, the storm god defeats the sea, but no creation follows.",
+      "passages": [],
+      "elements": { "before": "uncertain", "maker": "present | El", "method": "uncertain", "water": "uncertain | Baal fights the sea, but he does not create", "split": "uncertain", "humans": "partial | El is the father of mankind" },
+      "sourceIds": ["wiki-el", "wiki-baal-cycle"], "status": "source-checked"
+    },
+    {
+      "id": "cre-maru", "traditionId": "sikhism", "title": "Darkness, and the will of God",
+      "date": { "earliest": 1500, "latest": 1539, "basis": "historical", "label": "Guru Nanak, early 16th century CE" },
+      "retelling": "Guru Nanak describes the time before the world. For endless ages there was only darkness. There was no earth and no sky, no day and no night, no heaven and no hell. Even the Hindu gods Brahma, Vishnu, and Shiva did not exist. There was only the command of God. Then God wanted the world, and he created it. He holds it without a support.",
+      "passages": [ { "text": "For endless eons, there was only utter darkness.", "locator": "Guru Granth Sahib, page 1035", "translation": "English translation on srigranth.org", "rights": "short-quotation", "sourceId": "sggs-1035" }, { "text": "When He so willed, He created the world.", "locator": "Guru Granth Sahib, page 1036", "translation": "English translation on srigranth.org", "rights": "short-quotation", "sourceId": "sggs-1036" } ],
+      "elements": { "before": "present | Darkness and the command of God", "maker": "present | One God", "method": "present | His will", "water": "absent | Not in the quoted lines", "split": "absent | Not in the quoted lines", "humans": "absent | Not in the quoted lines" },
+      "sourceIds": ["sggs-1035", "sggs-1036"], "status": "source-checked"
+    },
+    {
+      "id": "cre-taiji", "traditionId": "confucianism", "title": "The Supreme Ultimate",
+      "date": { "earliest": 1017, "latest": 1073, "basis": "historical", "label": "Zhou Dunyi, 11th century CE" },
+      "retelling": "Confucius did not teach a creation story. More than a thousand years later, the Confucian thinker Zhou Dunyi explains a diagram. The Supreme Ultimate moves and makes yang. At its limit it becomes quiet and makes yin. From these two come the five phases: wood, fire, earth, metal, and water. It is a process that continues, and nobody commands it.",
+      "passages": [],
+      "elements": { "before": "present | The Supreme Ultimate", "maker": "absent | A process, not a person", "method": "present | Movement and rest", "water": "absent | Water is one of five later phases", "split": "partial | Yin and yang", "humans": "uncertain" },
+      "note": "Zhou Dunyi also used Taoist and Buddhist ideas.",
+      "sourceIds": ["wiki-taiji-philosophy"], "status": "source-checked"
+    }
+  ],
+  "coverage": { "buddhism": "uncertain", "jainism": "absent" },
+  "coverageNotes": { "jainism": "The tradition sees itself and the time cycles as eternal, with no creator.", "buddhism": "The Aggañña Sutta tells how a world shrinks and grows again, and how beings of light become heavy. It names no creator. It describes one cycle, not a first beginning." },
+  "agree": "Many accounts start before form: water, darkness, or an empty gap. Often the first act is a separation, such as light from darkness or sky from earth. In Egypt, Genesis, and the Popol Vuh, speech has the power to create.",
+  "disagree": "The accounts disagree about who creates, and why. Marduk creates after a battle, and people are servants. In Genesis, one God creates without a fight, and people carry his image. For Gnostics, the maker of this world is ignorant, and the true God is far above it. In the Tao Te Ching, there is no maker. The Rigveda says that perhaps nobody knows. For Jains, there was no beginning at all.",
+  "reflection": ["Does the world need a beginning to have a meaning?", "What do you think of a sacred text that says “perhaps he knows not”?"],
+  "sensitivity": null
+}

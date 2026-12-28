@@ -1,0 +1,17 @@
+{
+  "id": "greek", "status": "draft",
+  "summary": "The Greeks honored Zeus, Athena, Apollo, and many other gods, heroes, and local spirits. There was no holy book and no creed. Festivals, sacrifice, and the poems of Homer and Hesiod connected people. Mystery cults gave some of them hope after death.",
+  "origin": { "status": "source-checked",
+    "tradition": [ { "text": "Hesiod says that Chaos came first, then Earth. Earth gave birth to Heaven and the Titans. Zeus later defeated his father Cronos and became king of gods and people.", "sourceIds": ["theogony"] } ],
+    "historians": [ { "text": "Greek religion grew mostly from Proto-Indo-European religion, with possible older local elements. There was cultural development from the religion of the Mycenaean Bronze Age.", "sourceIds": ["wiki-greek"] }, { "text": "The name Zeus has the same origin as the Vedic Dyaus and the Roman Jupiter. All come from an older sky father, Dyeus.", "sourceIds": ["wiki-dyeus"] } ] },
+  "events": [
+    { "year": -1400, "label": "Mycenaean tablets", "text": "Clay tablets already contain names of gods such as Zeus and Poseidon.", "sourceIds": [] },
+    { "year": -700, "label": "Homer and Hesiod", "text": "Great poems give the gods clear characters and a family history.", "sourceIds": [] },
+    { "year": 392, "label": "Sacrifice forbidden", "text": "Christian emperors stop public sacrifice.", "sourceIds": [] } ],
+  "branches": [ { "name": "City cults", "from": -800, "to": 392, "text": "Public worship for the gods of each city." }, { "name": "Eleusinian Mysteries", "from": -600, "to": 395, "text": "Secret rites of Demeter and Persephone." }, { "name": "Orphism and Dionysus", "from": -550, "to": 200, "text": "Groups with ideas about the soul and purity." } ],
+  "teachings": ["Give the gods the honor that they deserve.", "Avoid hubris, the pride that goes past human limits.", "Protect guests and people who ask for help."],
+  "texts": ["Theogony of Hesiod", "Iliad and Odyssey", "Homeric Hymns"],
+  "practices": ["Animal sacrifice and shared meals", "Oracles, as at Delphi", "Games in honor of the gods, as at Olympia"],
+  "places": ["Olympia", "Delphi", "Eleusis", "Athens"],
+  "sourceIds": ["wiki-greek", "wiki-dyeus", "theogony", "hymn-demeter", "apollodorus-frazer", "odyssey-butler"]
+}

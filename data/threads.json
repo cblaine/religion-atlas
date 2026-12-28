@@ -1,0 +1,18 @@
+[
+  { "id": "after-death", "name": "Death is not the complete end", "question": "after-death", "status": "draft",
+    "text": "Something of the person continues: in a land of the dead, in a new life, or after a judgment.",
+    "differ": "They disagree about what continues, where it goes, and if a person has one life or many.",
+    "except": { "confucianism": "It leaves the question open. But the ancestors receive honor." } },
+  { "id": "soul", "name": "A person is more than a body", "question": "self", "status": "draft",
+    "text": "A person has a soul, a spirit, or a ghost.",
+    "differ": "For some, the soul is eternal. For others, only a weak ghost remains, or a person has several souls.",
+    "except": { "buddhism": "No permanent self exists.", "confucianism": "The person exists in relations with other people. There is no clear teaching about a soul." } },
+  { "id": "gods", "name": "There is a god, or there are gods", "question": "god", "status": "draft",
+    "text": "One or more divine beings are at the center of worship.",
+    "differ": "One God, many gods, and one reality with many forms are very different beliefs.",
+    "except": { "buddhism": "Gods can exist, but they are not at the center.", "jainism": "Perfect souls are divine, but no creator exists.", "confucianism": "Heaven is a moral power. Gods are not at the center." } },
+  { "id": "deeds", "name": "How you live now matters after death", "question": "after-death", "status": "draft",
+    "text": "A judgment or a law such as karma connects this life with what comes next.",
+    "differ": "The connection can be a judge, a law of nature, or knowledge of the truth. The mercy of God can also change the result.",
+    "except": { "mesopotamian": "All people go to the same dark land.", "canaanite": "The dead go down to the land of Mot.", "norse": "There are several places. A final judgment is not clear.", "mesoamerican": "The type of death decides the path.", "confucianism": "It leaves the question open." } }
+]

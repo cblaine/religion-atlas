@@ -1,0 +1,129 @@
+{
+  "id": "underworld",
+  "type": "story",
+  "name": "The journey to the land of the dead",
+  "summary": "A god or a person goes to the world of the dead. The journey tests the law that nobody returns.",
+  "status": "source-checked",
+  "uncheckedDates": ["und-persephone", "und-nachiketas", "und-hermod", "und-peter", "und-samuel", "und-miraj", "und-pronoia"],
+  "elements": [
+    { "id": "traveler", "name": "Traveler" },
+    { "id": "reason", "name": "Reason" },
+    { "id": "ruler", "name": "Ruler of the dead" },
+    { "id": "test", "name": "Gate or test" },
+    { "id": "return", "name": "Return" },
+    { "id": "price", "name": "Price or condition" }
+  ],
+  "versions": [
+    {
+      "id": "und-ishtar", "traditionId": "mesopotamian", "title": "The descent of Ishtar",
+      "date": { "earliest": -1900, "latest": -650, "basis": "historical", "label": "Sumerian and Akkadian versions, second and first millennium BCE" },
+      "retelling": "The goddess Ishtar goes to the land of no return, where her sister Ereshkigal is queen. She demands that the gatekeeper open the gate. At each of seven gates, she must give up a piece of her clothes or jewels, and she arrives with no power. Ereshkigal attacks her with diseases. On earth, love and birth stop. The gods send a messenger. He sprinkles Ishtar with the water of life, and she goes back through the gates.",
+      "passages": [ { "text": "Gatekeeper, ho, open thy gate! Open thy gate that I may enter!", "locator": "Descent of Ishtar, front side", "translation": "Morris Jastrow, 1915", "rights": "public-domain", "sourceId": "ishtar-descent" }, { "text": "He sprinkled Ishtar with the waters of life and took hold of her.", "locator": "Descent of Ishtar, reverse side", "translation": "Morris Jastrow, 1915", "rights": "public-domain", "sourceId": "ishtar-descent" } ],
+      "elements": { "traveler": "present | A goddess", "reason": "uncertain | The text does not say it clearly", "ruler": "present | Her sister Ereshkigal", "test": "present | Seven gates", "return": "present", "price": "present | Her husband Tammuz has a part in the end of the story" },
+      "sourceIds": ["ishtar-descent", "wiki-inanna"], "status": "source-checked"
+    },
+    {
+      "id": "und-baal", "traditionId": "canaanite", "title": "Baal and Mot",
+      "date": { "earliest": -1400, "latest": -1200, "basis": "historical", "label": "Ugarit, c. 14th-13th century BCE" },
+      "retelling": "The storm god Baal becomes king of the gods and has a new palace. He sends messengers to Mot, the god of death, and tells him to accept his rule. Mot does not accept it. Baal goes down to Mot and dies. His sister Anat attacks Mot and destroys him. Then Baal lives again, and later the two gods fight until the sun goddess stops them.",
+      "passages": [],
+      "elements": { "traveler": "present | The storm god", "reason": "present | A conflict about rule", "ruler": "present | Mot, Death himself", "test": "uncertain", "return": "present", "price": "uncertain | The tablets are broken" },
+      "sourceIds": ["wiki-baal-cycle"], "status": "source-checked"
+    },
+    {
+      "id": "und-osiris", "traditionId": "egyptian", "title": "Osiris, king of the dead",
+      "date": { "earliest": -2400, "latest": 100, "basis": "historical", "label": "from the 24th century BCE (Pyramid Texts)" },
+      "retelling": "Osiris is a good king of Egypt. His brother Set kills him and takes the throne. His wife Isis finds his body and restores it, and she conceives their son Horus. But Osiris does not return to rule the living. He becomes the king of the dead. Horus grows up, defeats Set, and brings back order. In time, Egyptians hoped to follow Osiris after death.",
+      "passages": [],
+      "elements": { "traveler": "present | A god who is a king", "reason": "present | Murder by his brother", "ruler": "present | He becomes the ruler", "test": "uncertain", "return": "partial | He lives again, but stays with the dead", "price": "present | He leaves the world of the living" },
+      "note": "No Egyptian source gives the full story. The connected version comes mostly from the Greek writer Plutarch.",
+      "sourceIds": ["wiki-osiris"], "status": "source-checked"
+    },
+    {
+      "id": "und-persephone", "traditionId": "greek", "title": "Persephone and Demeter",
+      "date": { "earliest": -700, "latest": -550, "basis": "historical", "label": "Homeric Hymn, c. 7th-6th century BCE" },
+      "retelling": "Hades takes Persephone while she picks flowers. Her mother Demeter searches for her, and in her sorrow she stops the growth of all grain. People will die of hunger. Zeus sends Hermes to bring Persephone back. But Hades gives her a pomegranate seed, and she eats it. For this reason, she must live with him for one third of each year. When she returns, the earth has flowers again.",
+      "passages": [ { "text": "for the third part of the circling year to darkness and gloom, but for the two parts should live with her mother and the other deathless gods", "locator": "Homeric Hymn to Demeter", "translation": "Hugh G. Evelyn-White, 1914", "rights": "public-domain", "sourceId": "hymn-demeter" } ],
+      "elements": { "traveler": "present | A goddess, against her will", "reason": "present | Hades takes her", "ruler": "present | Hades", "test": "partial | The seed", "return": "present | Each year", "price": "present | One third of the year" },
+      "sourceIds": ["hymn-demeter"], "status": "source-checked"
+    },
+    {
+      "id": "und-nachiketas", "traditionId": "hinduism", "title": "Nachiketas and Death",
+      "date": { "earliest": -500, "latest": -200, "basis": "historical", "label": "Katha Upanishad, second half of the first millennium BCE" },
+      "retelling": "The boy Nachiketas sees his father give a poor sacrifice. He asks: to whom will you give me? His angry father answers: to Death. The boy goes to the house of Yama, the god of death, and waits three nights without food. Yama is ashamed, because he did not serve a guest. He offers three wishes. The boy asks for peace with his father, then for a fire ritual, and then for the truth about what happens after death.",
+      "passages": [ { "text": "hast dwelt in my house three nights without eating", "locator": "Katha Upanishad 1.1.9", "translation": "F. Max Müller, 1884", "rights": "public-domain", "sourceId": "katha-upanishad-1" } ],
+      "elements": { "traveler": "present | A human boy", "reason": "present | His father's angry words", "ruler": "present | Yama", "test": "present | Three nights, and offers of wealth", "return": "present | His father will welcome him", "price": "partial | He must refuse wealth to get the truth" },
+      "sourceIds": ["katha-upanishad-1"], "status": "source-checked"
+    },
+    {
+      "id": "und-hermod", "traditionId": "norse", "title": "Hermod rides to Hel",
+      "date": { "earliest": 1200, "latest": 1241, "basis": "historical", "label": "Prose Edda, early 13th century CE" },
+      "retelling": "The bright god Baldr is dead, and all the gods weep. Hermod takes Odin's horse and rides for nine nights through dark valleys. He jumps over the gate of Hel and finds Baldr in the seat of honor. Hel gives a condition: Baldr can return if all things in the world weep for him. All things weep, except one giantess, who is possibly Loki. Thus Baldr stays with the dead.",
+      "passages": [ { "text": "he rode nine nights through dark dales and deep", "locator": "Gylfaginning 49", "translation": "Arthur G. Brodeur, 1916", "rights": "public-domain", "sourceId": "prose-edda-brodeur" } ],
+      "elements": { "traveler": "present | A messenger of the gods", "reason": "present | To bring Baldr back", "ruler": "present | Hel", "test": "present | Bridge and gate", "return": "partial | Hermod returns. Baldr does not.", "price": "present | All things must weep" },
+      "sourceIds": ["prose-edda-brodeur"], "status": "source-checked"
+    },
+    {
+      "id": "und-peter", "traditionId": "christianity", "title": "The descent of Christ",
+      "date": { "earliest": 70, "latest": 110, "basis": "historical", "label": "1 Peter, c. late 1st century CE. The doctrine grew later." },
+      "retelling": "A short and difficult passage in the First Letter of Peter says that Christ, after his death, preached to the spirits in prison. Later Christians developed this idea into the harrowing of hell: Christ breaks the gates of death and leads out the dead. Christians still disagree about the meaning of the passage.",
+      "passages": [ { "text": "in which he also went and preached to the spirits in prison", "locator": "1 Peter 3:19", "translation": "World English Bible", "rights": "public-domain", "sourceId": "1peter-3-web" } ],
+      "elements": { "traveler": "present | Christ", "reason": "present | To preach to the spirits", "ruler": "absent | Not in this passage", "test": "absent | Not in this passage", "return": "present | Resurrection", "price": "partial | He dies for others" },
+      "sourceIds": ["1peter-3-web"], "status": "source-checked"
+    },
+    {
+      "id": "und-xibalba", "traditionId": "mesoamerican", "title": "The Hero Twins in Xibalba",
+      "date": { "earliest": 1550, "latest": 1701, "basis": "historical", "label": "Popol Vuh, written c. 1550. The tradition is older." },
+      "retelling": "The lords of Xibalba, the underworld, challenge two brothers to a ball game. They trick the brothers and kill them. The head of one brother hangs in a tree. A princess of the underworld comes near, the head spits in her hand, and she becomes pregnant. She escapes to the world above. Her twin sons grow up and go to Xibalba. They survive every test and defeat the lords of death with tricks.",
+      "passages": [],
+      "elements": { "traveler": "present | Two pairs of brothers", "reason": "present | A challenge to a ball game", "ruler": "present | The lords of Xibalba", "test": "present | Houses with dangers", "return": "present | The twins win", "price": "present | The death of their father" },
+      "sourceIds": ["popol-vuh-spence"], "status": "source-checked"
+    },
+    {
+      "id": "und-viraf", "traditionId": "zoroastrianism", "title": "The seven days of Arda Viraf",
+      "date": { "earliest": 800, "latest": 1200, "basis": "historical", "label": "Arda Viraf, 9th-10th century CE. Final form: 11th-12th century." },
+      "retelling": "The people of Iran do not know any more what to believe. The priests choose the best man among them, Viraf. He drinks three cups of wine with a drug, and he sleeps for seven days. His seven sisters pray next to him. His soul crosses the Chinvat bridge. Two holy guides show him the joy of good people in heaven and the pain of bad people in hell. Then he wakes up and tells what he saw.",
+      "passages": [ { "text": "We shall show thee the reward of the pious", "locator": "The Book of Arda Viraf", "translation": "Martin Haug, 1872", "rights": "public-domain", "sourceId": "viraf" } ],
+      "elements": { "traveler": "present | A human priest, in a vision", "reason": "present | To learn if the religion is true", "ruler": "present | The evil spirit in hell", "test": "present | The Chinvat bridge", "return": "present | After seven days", "price": "partial | He risks his life with the drug" },
+      "sourceIds": ["viraf", "wiki-arda-viraf"], "status": "source-checked"
+    },
+    {
+      "id": "und-samuel", "traditionId": "judaism", "title": "Samuel comes up from the earth",
+      "date": { "earliest": -700, "latest": -400, "basis": "historical", "label": "1 Samuel 28, first millennium BCE" },
+      "retelling": "In the Hebrew Bible, the dead go to Sheol, a quiet and dark place under the earth. King Saul is afraid of a battle, and God does not answer him. At night he goes to a woman in En-dor who can call the dead, although this is forbidden. An old man in a robe comes up. It is the prophet Samuel, and he is angry. He says that Saul and his sons will be with him the next day.",
+      "passages": [ { "text": "Why hast thou disquieted me, to bring me up?", "locator": "1 Samuel 28:15", "translation": "Jewish Publication Society, 1917", "rights": "public-domain", "sourceId": "jps-i-samuel-28" } ],
+      "elements": { "traveler": "present | The dead prophet comes up. The king does not go down.", "reason": "present | Saul wants advice", "ruler": "absent | Not in this passage", "test": "partial | A forbidden ritual", "return": "partial | Only for one talk", "price": "present | Saul hears that he will die" },
+      "sourceIds": ["jps-i-samuel-28", "wiki-sheol"], "status": "source-checked"
+    },
+    {
+      "id": "und-miraj", "traditionId": "islam", "title": "Muhammad sees hell",
+      "date": { "earliest": 700, "latest": 1500, "basis": "historical", "label": "stories about the night journey, after the Qur'an" },
+      "retelling": "Later stories about the night journey of Muhammad say that he also saw hell. The angel Gabriel goes with him. He meets the angel who guards the fire, and he sees how people are punished for their deeds. The Qur'an itself does not tell this visit. Some Muslims think that the most terrible of these stories were invented.",
+      "passages": [],
+      "elements": { "traveler": "present | The prophet Muhammad", "reason": "partial | God shows him the other world", "ruler": "present | An angel guards the fire", "test": "uncertain", "return": "present", "price": "absent" },
+      "sourceIds": ["wiki-miraj", "wiki-jahannam"], "status": "source-checked"
+    },
+    {
+      "id": "und-mulian", "traditionId": "buddhism", "title": "Mulian looks for his mother",
+      "date": { "earliest": 265, "latest": 900, "basis": "historical", "label": "Chinese sutra, 3rd-4th century CE. The long story: early 9th century." },
+      "retelling": "Mulian is a student of the Buddha with great powers. He looks for his dead mother. In the long Chinese story, he goes through hell and finds her there, held by iron nails. The Buddha gives him a rod that breaks the walls of the prison. She is born again as a hungry ghost, and food becomes fire at her mouth. The Buddha tells him to give a feast to the monks on the full moon of the seventh month. This is the start of the Ghost Festival.",
+      "passages": [],
+      "elements": { "traveler": "present | A monk", "reason": "present | Love for his mother", "ruler": "uncertain", "test": "present | The walls of hell", "return": "present | He comes back, and she can have a better birth", "price": "present | Gifts to the community of monks" },
+      "sourceIds": ["wiki-mulian"], "status": "source-checked"
+    },
+    {
+      "id": "und-pronoia", "traditionId": "gnosticism", "title": "The light goes down three times",
+      "date": { "earliest": 120, "latest": 350, "basis": "historical", "label": "The Secret Book of John, 2nd century CE and later" },
+      "retelling": "At the end of the Secret Book of John, a divine voice speaks. She is Pronoia, the first thought of the true God. Two times she goes down into the darkness, but the ground of chaos shakes, and she goes back to the light. The third time, she comes to the middle of the prison. This prison is the human body. She calls: wake up from the deep sleep. A person weeps and asks who calls him. She lifts him up and marks him with five seals, so that death has no more power over him.",
+      "passages": [ { "text": "He who hears, let him get up from the deep sleep.", "locator": "The Secret Book of John", "translation": "Frederik Wisse", "rights": "short-quotation", "sourceId": "gnosis-apocryphon-john" } ],
+      "elements": { "traveler": "present | A divine power of light", "reason": "present | To wake the people who sleep", "ruler": "partial | The rulers of chaos", "test": "present | Two times, chaos shakes and she leaves", "return": "present | She goes up again", "price": "absent" },
+      "sourceIds": ["gnosis-apocryphon-john"], "status": "source-checked"
+    }
+  ],
+  "coverage": { "jainism": "partial", "sikhism": "not-researched", "confucianism": "not-researched", "taoism": "not-researched" },
+  "coverageNotes": { "jainism": "Jains describe seven hells under the earth. No judge sends a soul there: its own karma does this, and the soul leaves when the karma ends. We did not find a story of a visitor." },
+  "agree": "The land of the dead has a ruler, a border, and strict laws. The traveler goes for love, truth, or conflict. A return is possible, but it almost always has a price. In several stories, plants or birth stop on earth during the absence.",
+  "disagree": "The victory is not the same. Persephone returns each year, but only for a part of it. Baldr does not return. Osiris lives, but as king of the dead. The twins defeat death with clever tricks. For Christians, the event is unique and opens life for all people. The story of Nachiketas is not about escape: he goes to Death to learn. Viraf and Muhammad also go to see and to tell. For Gnostics, the land of the dead is this world and this body.",
+  "reflection": ["What would you ask Death, if you had one question?", "Do these stories teach people to accept death, or to hope against it?"],
+  "sensitivity": null
+}

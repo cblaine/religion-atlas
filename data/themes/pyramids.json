@@ -1,0 +1,84 @@
+{
+  "id": "pyramids",
+  "type": "structure",
+  "name": "Pyramids and stepped monuments",
+  "summary": "People in many regions built very large monuments with a wide base and a narrow top. The shapes are similar, but the purposes are often different.",
+  "status": "source-checked",
+  "elements": [
+    { "id": "shape", "name": "Shape" },
+    { "id": "purpose", "name": "Main purpose" },
+    { "id": "summit", "name": "Use of the top" },
+    { "id": "tomb", "name": "Royal tomb" },
+    { "id": "mountain", "name": "Sacred mountain idea" }
+  ],
+  "versions": [
+    {
+      "id": "pyr-egypt", "traditionId": "egyptian", "title": "The pyramids of Egypt",
+      "date": { "earliest": -2700, "latest": -1500, "basis": "historical", "label": "from the 27th century BCE" },
+      "retelling": "The first Egyptian pyramid is the step pyramid of King Djoser, from the 27th century BCE. It started as a flat tomb and grew to six levels. Later kings built pyramids with smooth sides, and the largest is at Giza. A pyramid was a tomb for a dead king. It stood in a group of temples and other buildings for the rituals of the king. Many centuries later, the kings of Kush at Meroe, in Sudan, also built pyramids.",
+      "passages": [],
+      "elements": { "shape": "present | First stepped, then smooth sides", "purpose": "present | Tomb of a king", "summit": "absent | A capstone. Nobody used the top.", "tomb": "present", "mountain": "uncertain | Other explanations refer to the rays of the sun" },
+      "image": { "file": "giza.jpg", "alt": "The Great Pyramid at Giza under a blue sky", "caption": "The Great Pyramid of Khufu at Giza, Egypt.", "credit": "Francisco Anzola, Wikimedia Commons", "license": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Khufu_Pyramid_(2347083369).jpg" },
+      "sourceIds": ["wiki-djoser", "wiki-pyramid", "unesco-memphis", "unesco-meroe"], "status": "source-checked"
+    },
+    {
+      "id": "pyr-ziggurat", "traditionId": "mesopotamian", "title": "The ziggurats of Mesopotamia",
+      "date": { "earliest": -2200, "latest": -500, "basis": "historical", "label": "c. 2200-500 BCE" },
+      "retelling": "A ziggurat was a high platform of bricks with ramps or stairs. The ziggurat of Ur was built for the moon god Nanna in approximately the 21st century BCE. People believed that a ziggurat was a home for the god of the city. It was not a tomb, and it was not a place for public worship. A small shrine probably stood on the top, but no physical evidence of one remains.",
+      "passages": [],
+      "elements": { "shape": "present | Stepped platforms", "purpose": "present | Home of the city god", "summit": "partial | Probably a shrine. The evidence is only in texts.", "tomb": "absent", "mountain": "uncertain" },
+      "image": { "file": "ziggurat-ur.jpg", "alt": "A massive brick platform with a long central staircase in the desert", "caption": "The partly reconstructed ziggurat of Ur, Iraq.", "credit": "Hardnfast, Wikimedia Commons", "license": "CC BY 3.0", "url": "https://commons.wikimedia.org/wiki/File:Ancient_ziggurat_at_Ali_Air_Base_Iraq_2005.jpg" },
+      "sourceIds": ["wiki-ziggurat", "unesco-chogha"], "status": "source-checked"
+    },
+    {
+      "id": "pyr-babel", "traditionId": "judaism", "title": "The Tower of Babel",
+      "date": { "earliest": -900, "latest": -400, "basis": "historical", "label": "Genesis 11, first millennium BCE" },
+      "retelling": "All people speak one language. In a plain in Shinar they build a city and a tower with its top in heaven, to make a name for themselves. God comes down to see it. He confuses their language, so that they cannot understand each other, and he sends them across the earth. This is a story about a great tower, not a building of Judaism. Many scholars connect it to the ziggurat Etemenanki in Babylon.",
+      "passages": [
+        { "text": "Come, let us build us a city, and a tower, with its top in heaven, and let us make us a name", "locator": "Genesis 11:4", "translation": "Jewish Publication Society, 1917", "rights": "public-domain", "sourceId": "genesis-11-12-jps1917" }
+      ],
+      "elements": { "shape": "partial | A tower. The text does not give its shape.", "purpose": "present | Fame for its builders", "summit": "partial | “Its top in heaven”", "tomb": "absent", "mountain": "absent" },
+      "sourceIds": ["genesis-11-12-jps1917", "wiki-babel"], "status": "source-checked"
+    },
+    {
+      "id": "pyr-mesoamerica", "traditionId": "mesoamerican", "title": "The pyramids of Mesoamerica",
+      "date": { "earliest": -1000, "latest": 1521, "basis": "historical", "label": "first millennium BCE to 1521 CE" },
+      "retelling": "Mesoamerican pyramids usually have flat tops, often with a temple, and stairs up their sides. In shape and use, they are more similar to ziggurats than to Egyptian pyramids. The oldest monuments were simple burial mounds. At Teotihuacan, the Pyramids of the Sun and the Moon stand in a great city that people built between the 1st and 7th centuries CE. The later Aztecs called it the place where the gods were created.",
+      "passages": [],
+      "elements": { "shape": "present | Stepped, with stairs and a flat top", "purpose": "present | Platform for a temple and ritual", "summit": "present | Temple", "tomb": "partial | Some contain burials", "mountain": "uncertain" },
+      "image": { "file": "teotihuacan-sun.jpg", "alt": "A very wide stepped pyramid above green plants", "caption": "The Pyramid of the Sun, Teotihuacan, Mexico.", "credit": "Daniel Case, Wikimedia Commons", "license": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Pyramid_of_the_Sun,_Teotihuacan,_from_path_to_parking_lot.jpg" },
+      "sourceIds": ["wiki-meso-pyramids", "unesco-teotihuacan"], "status": "source-checked"
+    },
+    {
+      "id": "pyr-borobudur", "traditionId": "buddhism", "title": "Borobudur",
+      "date": { "earliest": 750, "latest": 850, "basis": "historical", "label": "8th and 9th centuries CE" },
+      "retelling": "Borobudur in Java is a Buddhist monument in three levels: a pyramid base with five square terraces, three round platforms, and one large stupa at the top. Seventy-two open stupas stand around the platforms, each with a statue of the Buddha. Java also had much older stepped stone structures. The builders thus possibly combined an Indian religion with a local form.",
+      "passages": [],
+      "elements": { "shape": "present | Square terraces, then circles", "purpose": "present | Buddhist temple and pilgrimage", "summit": "present | A large stupa", "tomb": "absent", "mountain": "present | Local beliefs about mountains, and possibly its old name" },
+      "image": { "file": "borobudur.jpg", "alt": "The wide stepped temple of Borobudur in green land, with trees around it", "caption": "Borobudur, Java, Indonesia.", "credit": "Zaenulihsan91, Wikimedia Commons", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Borobudur_Magelang.jpg" },
+      "sourceIds": ["unesco-borobudur", "wiki-borobudur"], "status": "source-checked"
+    },
+    {
+      "id": "pyr-angkor", "traditionId": "hinduism", "title": "Angkor Wat, a temple mountain",
+      "date": { "earliest": 1113, "latest": 1150, "basis": "historical", "label": "12th century CE" },
+      "retelling": "Angkor Wat in Cambodia was first a Hindu temple and later became Buddhist. Its levels rise to five towers. The towers represent the five peaks of Mount Meru, the home of the gods. The walls and the moat represent the mountains and the ocean around it. Here the sacred mountain idea is clear.",
+      "passages": [],
+      "elements": { "shape": "partial | Rising galleries with towers", "purpose": "present | Temple", "summit": "present | Central tower", "tomb": "uncertain", "mountain": "present | Mount Meru" },
+      "sourceIds": ["wiki-angkor-wat", "unesco-angkor"], "status": "source-checked"
+    }
+  ],
+  "coverage": { "canaanite": "not-researched", "zoroastrianism": "not-researched", "christianity": "not-researched", "islam": "not-researched", "jainism": "not-researched", "sikhism": "not-researched", "confucianism": "not-researched", "taoism": "not-researched", "greek": "not-researched", "norse": "not-researched" },
+  "coverageNotes": {},
+  "path": [
+    { "date": "27th century BCE", "text": "Egypt builds the step pyramid of Djoser as a tomb.", "confidence": "strong", "versionId": "pyr-egypt", "sourceIds": ["wiki-djoser"] },
+    { "date": "c. 2200 BCE", "text": "Mesopotamia builds ziggurats. Their purpose is different, and we found no evidence that they came from Egypt.", "confidence": "probable", "versionId": "pyr-ziggurat", "sourceIds": ["wiki-ziggurat"] },
+    { "date": "first millennium BCE", "text": "The writers of Genesis tell a story about a great tower in Babylon.", "confidence": "probable", "versionId": "pyr-babel", "sourceIds": ["wiki-babel"] },
+    { "date": "first millennium BCE", "text": "Mesoamerica develops its own stepped pyramids from burial mounds.", "confidence": "strong", "versionId": "pyr-mesoamerica", "sourceIds": ["wiki-meso-pyramids", "wiki-precolumbian"] },
+    { "date": "8th-12th centuries CE", "text": "Buddhist and Hindu builders in Southeast Asia make temples in the form of a sacred mountain.", "confidence": "strong", "versionId": "pyr-angkor", "sourceIds": ["wiki-borobudur", "wiki-angkor-wat"] }
+  ],
+  "agree": "All these monuments use great height to show power and to connect with something above. The shared shape has a practical reason: each level is smaller than the level below, so most of the weight is near the ground. People can thus discover it many times. In Peru, the city of Caral has large pyramid structures that are about 5,000 years old, with no known connection to Egypt.",
+  "disagree": "The purposes are different. An Egyptian pyramid closes around a dead king. A ziggurat is the home of a god. A Mesoamerican pyramid lifts a temple and its rituals. Borobudur is a path for pilgrims. In Genesis, the great tower is not holy at all: it is a sign of human pride. Mainstream researchers reject theories that one culture taught all the others.",
+  "reflection": ["Why do people connect height with the holy?", "When you see two similar things, what evidence would convince you that one came from the other?"],
+  "sensitivity": null,
+  "sourceIds": ["unesco-caral"]
+}

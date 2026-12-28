@@ -1,0 +1,130 @@
+{
+  "id": "end-of-the-world",
+  "type": "story",
+  "name": "The end and renewal of the world",
+  "summary": "The present world will end, or one age will finish. In many traditions, a better world follows.",
+  "status": "source-checked",
+  "uncheckedDates": ["end-kalki", "end-maitreya", "end-bundahis", "end-daniel", "end-revelation", "end-voluspa", "end-atum", "end-jain", "end-li-hong", "end-five-suns"],
+  "elements": [
+    { "id": "signs", "name": "Signs before the end" },
+    { "id": "figure", "name": "Figure who comes" },
+    { "id": "judgment", "name": "Judgment" },
+    { "id": "raising", "name": "The dead rise" },
+    { "id": "renewal", "name": "New world" },
+    { "id": "cycle", "name": "It happens again" }
+  ],
+  "versions": [
+    {
+      "id": "end-bundahis", "traditionId": "zoroastrianism", "title": "The river of molten metal",
+      "date": { "earliest": 700, "latest": 1100, "basis": "historical", "label": "Bundahishn: written after the 7th century CE. The core idea is older." },
+      "retelling": "At the end of time, the savior Soshyans comes, and all the dead rise with their bodies. Metal in the mountains melts and flows over the earth like a river. All people must walk through it. For the righteous, it feels like warm milk. For the wicked, it feels like molten metal. But then all people are pure. Evil is destroyed, and the world is perfect without end.",
+      "passages": [ { "text": "when one is righteous, then it seems to him just as though he walks continually in warm milk", "locator": "Bundahishn 30.20", "translation": "E. W. West, 1880", "rights": "public-domain", "sourceId": "bundahis-30" } ],
+      "elements": { "signs": "present | People slowly stop eating", "figure": "present | Soshyans", "judgment": "present | The molten metal", "raising": "present", "renewal": "present | A perfect world", "cycle": "absent | It happens once" },
+      "sourceIds": ["bundahis-30", "wiki-frashokereti"], "status": "source-checked"
+    },
+    {
+      "id": "end-daniel", "traditionId": "judaism", "title": "Those who sleep in the dust",
+      "date": { "earliest": -168, "latest": -160, "basis": "historical", "label": "Daniel 12, 2nd century BCE" },
+      "retelling": "Daniel sees a time of trouble that is worse than all before it. The angel Michael stands up for his people. Many who sleep in the dust wake: some to everlasting life, and some to shame. The wise shine like the sky. This is the clearest promise in the Hebrew Bible that the dead will rise.",
+      "passages": [ { "text": "And many of them that sleep in the dust of the earth shall awake, some to everlasting life, and some to reproaches and everlasting abhorrence.", "locator": "Daniel 12:2", "translation": "Jewish Publication Society, 1917", "rights": "public-domain", "sourceId": "daniel-12-jps1917" } ],
+      "elements": { "signs": "present | A time of trouble", "figure": "present | The angel Michael", "judgment": "present", "raising": "present | Many, not all", "renewal": "uncertain | Not clear in this passage", "cycle": "absent" },
+      "sourceIds": ["daniel-12-jps1917"], "status": "source-checked"
+    },
+    {
+      "id": "end-revelation", "traditionId": "christianity", "title": "A new heaven and a new earth",
+      "date": { "earliest": 90, "latest": 100, "basis": "historical", "label": "Revelation, c. end of the 1st century CE" },
+      "retelling": "After great battles and the final judgment, John sees a new heaven and a new earth. A holy city, the new Jerusalem, comes down from God. God now lives with people. He takes away every tear, and there is no more death or pain.",
+      "passages": [ { "text": "He will wipe away every tear from their eyes. Death will be no more; neither will there be mourning, nor crying, nor pain, any more.", "locator": "Revelation 21:4", "translation": "World English Bible", "rights": "public-domain", "sourceId": "revelation-21-web" } ],
+      "elements": { "signs": "present | From earlier chapters", "figure": "present | Christ returns", "judgment": "present", "raising": "present", "renewal": "present | New heaven and new earth", "cycle": "absent" },
+      "sourceIds": ["revelation-21-web"], "status": "source-checked"
+    },
+    {
+      "id": "end-quran", "traditionId": "islam", "title": "The earthquake",
+      "date": { "earliest": 610, "latest": 632, "basis": "historical", "label": "early 7th century CE" },
+      "retelling": "The earth shakes with its final earthquake and gives up what is in it. A person asks: what is the matter with it? On that day, the earth tells its news. People come out in groups to see their deeds. Whoever did good with the weight of an atom will see it, and whoever did evil with the weight of an atom will see it.",
+      "passages": [ { "text": "And whoso doeth good an atom's weight will see it then", "locator": "Qur'an 99:7", "translation": "Marmaduke Pickthall, 1930", "rights": "public-domain", "sourceId": "quran-99-pickthall" } ],
+      "elements": { "signs": "present | The earthquake", "figure": "absent | Not in this passage", "judgment": "present | Every small deed", "raising": "present | The earth gives up its burdens", "renewal": "absent | Not in this passage", "cycle": "absent" },
+      "sourceIds": ["quran-99-pickthall"], "status": "source-checked"
+    },
+    {
+      "id": "end-kalki", "traditionId": "hinduism", "title": "Kalki and the end of the age",
+      "date": { "earliest": -200, "latest": 1000, "basis": "historical", "label": "Mahabharata and Puranas" },
+      "retelling": "Time moves in four ages, from good to bad. We live in the last and worst age, the Kali Yuga. At its end, Kalki will appear, the last avatar of Vishnu in this cycle. He will end the evil age, and the best age will start again. This is not the end of everything: the ages turn again and again.",
+      "passages": [],
+      "elements": { "signs": "present | Loss of dharma", "figure": "present | Kalki", "judgment": "partial | He destroys the evil", "raising": "absent", "renewal": "present | The best age returns", "cycle": "present" },
+      "sourceIds": ["wiki-kalki"], "status": "source-checked"
+    },
+    {
+      "id": "end-maitreya", "traditionId": "buddhism", "title": "Maitreya, the next Buddha",
+      "date": { "earliest": -300, "latest": 300, "basis": "historical", "label": "from the last centuries BCE" },
+      "retelling": "All things change, and the teaching of the Buddha also will be forgotten. After a long time of decline, a future Buddha named Maitreya will be born on earth. He will reach full awakening and teach the pure Dharma again.",
+      "passages": [],
+      "elements": { "signs": "present | People forget the Dharma", "figure": "present | Maitreya", "judgment": "absent", "raising": "absent", "renewal": "present | The teaching returns", "cycle": "present | One Buddha follows another" },
+      "sourceIds": ["wiki-maitreya"], "status": "source-checked"
+    },
+    {
+      "id": "end-voluspa", "traditionId": "norse", "title": "Ragnarok",
+      "date": { "earliest": 950, "latest": 1270, "basis": "historical", "label": "Völuspá, written in the 13th century CE" },
+      "retelling": "Brothers fight and kill each other. The wolf breaks his chains. The gods fight their last battle, and most of them die. The sun turns black, the earth sinks into the sea, and fire reaches the sky. Then the seeress sees a green earth that rises again from the water. An eagle hunts fish, and the gods who live meet again and remember.",
+      "passages": [ { "text": "The sun turns black, | earth sinks in the sea", "locator": "Völuspá 57", "translation": "Henry Adams Bellows, 1923", "rights": "public-domain", "sourceId": "voluspa-bellows" }, { "text": "Now do I see | the earth anew Rise all green | from the waves again", "locator": "Völuspá 59", "translation": "Henry Adams Bellows, 1923", "rights": "public-domain", "sourceId": "voluspa-bellows" } ],
+      "elements": { "signs": "present | Winter, wolves, and war in families", "figure": "uncertain | A possible later Christian addition", "judgment": "absent", "raising": "partial | Some gods return", "renewal": "present | A green earth", "cycle": "uncertain" },
+      "sourceIds": ["voluspa-bellows", "wiki-ragnarok"], "status": "source-checked"
+    },
+    {
+      "id": "end-atum", "traditionId": "egyptian", "title": "Atum and Osiris at the end of time",
+      "date": { "earliest": -2100, "latest": -1500, "basis": "historical", "label": "Coffin Texts, c. 2100 BCE and later" },
+      "retelling": "The god Atum made the world when he came out of the first water. In an old text, he talks with Osiris about the end. After millions of years, Atum will destroy all that he made, and the world will become water again. Only he and Osiris will stay, in the form of snakes.",
+      "passages": [],
+      "elements": { "signs": "absent | Not in this passage", "figure": "present | Atum himself", "judgment": "absent | Not in this passage", "raising": "absent", "renewal": "uncertain", "cycle": "uncertain" },
+      "sourceIds": ["wiki-atum"], "status": "source-checked"
+    },
+    {
+      "id": "end-stoic", "traditionId": "greek", "title": "The great fire of the Stoics",
+      "date": { "earliest": -300, "latest": 200, "basis": "historical", "label": "Stoic philosophy, from c. 300 BCE" },
+      "retelling": "The Stoic philosophers say that the universe has no first beginning and no last end. But each world ends in a great fire. Then a new world comes, and after it another one. Our world is one step in an endless row.",
+      "passages": [],
+      "elements": { "signs": "absent", "figure": "absent", "judgment": "absent", "raising": "absent", "renewal": "present | A new universe", "cycle": "present | Without end" },
+      "note": "This is Greek philosophy. It is not a belief of all Greeks.",
+      "sourceIds": ["wiki-ekpyrosis"], "status": "source-checked"
+    },
+    {
+      "id": "end-jain", "traditionId": "jainism", "title": "The wheel of time",
+      "date": { "earliest": -300, "latest": 1000, "basis": "historical", "label": "Jain texts, ancient to medieval" },
+      "retelling": "For Jains, time is a wheel without start and end. One half goes down, and one half goes up. We live in the fifth of six ages on the way down. In the sixth age, there will be only sorrow, and people will be small and live for twenty years. Then the wheel turns, and life slowly becomes better. There is no great final event.",
+      "passages": [],
+      "elements": { "signs": "present | Sorrow grows, and lives become short", "figure": "partial | Twenty-four teachers in each half of the wheel", "judgment": "absent", "raising": "absent", "renewal": "present | Slowly, in the rising half", "cycle": "present | Without end" },
+      "sourceIds": ["wiki-jain-cosmology"], "status": "source-checked"
+    },
+    {
+      "id": "end-gnostic", "traditionId": "gnosticism", "title": "The rulers destroy each other",
+      "date": { "earliest": 250, "latest": 350, "basis": "historical", "label": "On the Origin of the World, late 3rd century CE" },
+      "retelling": "Before the end of the age, there will be a great shock. The false rulers of this world will fight against each other. Their heavens will fall, and the powers of chaos will fall with them. Light will cover the darkness. The perfect people will go back to the place from which they came. The others will also have a place, but they will not reach the highest one.",
+      "passages": [],
+      "elements": { "signs": "present | A great shock, and war among the rulers", "figure": "present | Jesus, the Word, comes before the end", "judgment": "present | The rulers are condemned", "raising": "absent", "renewal": "partial | Not a new world, but a return to the light", "cycle": "absent" },
+      "sourceIds": ["wiki-origin-world"], "status": "source-checked"
+    },
+    {
+      "id": "end-li-hong", "traditionId": "taoism", "title": "Li Hong saves the chosen people",
+      "date": { "earliest": -202, "latest": 1279, "basis": "historical", "label": "from the Han to the Song dynasty, with many prophecies in the 5th century CE" },
+      "retelling": "Some Taoist books expect a savior with the name Li Hong. He will appear at the end of a world cycle and save the chosen people. They will know him by signs, such as talismans, and by his practices and virtues.",
+      "passages": [],
+      "elements": { "signs": "partial | Signs of the savior", "figure": "present | Li Hong", "judgment": "partial | Only the chosen people are saved", "raising": "absent", "renewal": "uncertain", "cycle": "present | The end of a cycle" },
+      "note": "Our source for this version is short.",
+      "sourceIds": ["wiki-li-hong"], "status": "source-checked"
+    },
+    {
+      "id": "end-five-suns", "traditionId": "mesoamerican", "title": "The fifth sun",
+      "date": { "earliest": 1300, "latest": 1577, "basis": "historical", "label": "Aztec tradition, written in the 16th century CE" },
+      "retelling": "The Aztecs say that the world already ended four times. Jaguars ate the first people. Wind, a rain of fire, and a flood ended the next three worlds. We live under the fifth sun. If people stop their sacrifices, the sun will become dark. An earthquake will destroy the world, and star demons will come down.",
+      "passages": [],
+      "elements": { "signs": "partial | The gifts to the gods stop", "figure": "present | The star demons, who destroy", "judgment": "absent", "raising": "absent", "renewal": "partial | After the first four worlds, a new one came", "cycle": "present | Four worlds ended before" },
+      "sourceIds": ["wiki-five-suns"], "status": "source-checked"
+    }
+  ],
+  "coverage": { "mesopotamian": "not-researched", "canaanite": "not-researched", "sikhism": "not-researched", "confucianism": "not-researched" },
+  "coverageNotes": {},
+  "agree": "The end is seldom only destruction. Life becomes worse, families and morals break down, and then a renewal follows. In many traditions a figure comes to restore what is good.",
+  "disagree": "The main difference is the shape of time. For Zoroastrians, Jews, Christians, and Muslims, history goes to one final goal. For Hindus, Buddhists, Jains, Stoics, and Aztecs, worlds or ages come one after the other. There is another difference: in the Zoroastrian text, all people become pure at the end. The Qur'an and Revelation describe a judgment with different results for good and evil people.",
+  "reflection": ["Is time a line or a circle for you?", "Should the final justice punish evil people, or change them?"],
+  "sensitivity": null
+}

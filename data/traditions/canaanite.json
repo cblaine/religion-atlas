@@ -1,0 +1,17 @@
+{
+  "id": "canaanite", "status": "draft",
+  "summary": "The peoples of the ancient Levant honored El, the father of the gods, with Asherah, Baal, Anat, and others. This religion is important for two reasons: its own poems, and its close relation to the religion of early Israel.",
+  "origin": { "status": "source-checked",
+    "tradition": [ { "text": "The poems from Ugarit do not include a clear creation story. They tell how the storm god Baal defeated Yam, the Sea, received a palace, died at the hands of Mot, and lived again.", "sourceIds": ["wiki-baal-cycle"] } ],
+    "historians": [ { "text": "The religion existed in the first three millennia BCE. Egyptian and Mesopotamian practices influenced it. Most knowledge comes from tablets in Ugarit, dated around 1275 BCE, and from the Hebrew Bible, which criticizes it.", "sourceIds": ["wiki-canaanite"] } ] },
+  "events": [
+    { "year": -1275, "label": "Tablets of Ugarit", "text": "Scribes write myths, rituals, and lists of gods.", "sourceIds": ["wiki-canaanite"] },
+    { "year": -1100, "label": "Religion of Israel", "text": "The worship of Yahweh becomes a separate religion.", "sourceIds": ["wiki-origins-judaism"] } ],
+  "branches": [ { "name": "Ugaritic", "from": -1500, "to": -1180, "text": "The religion of the city of Ugarit." }, { "name": "Phoenician and Punic", "from": -1100, "to": 100, "text": "Sailors took the gods to Carthage and other colonies." } ],
+  "teachings": ["Rain and harvest depend on Baal.", "The Sea and Death are powers that even the gods must fight.", "Each kingdom has its own national god."],
+  "texts": ["Baal Cycle", "Legend of Keret", "Tale of Aqhat"],
+  "practices": ["Animal sacrifice", "Festivals of the seasons", "Honor for dead kings and ancestors"],
+  "places": ["Ugarit", "Mount Zaphon", "Tyre", "Carthage"],
+  "sensitivityNotes": [ { "type": "living-dispute", "title": "Did Canaanites sacrifice children?", "reason": "This subject describes violence against children, and scholars disagree about the evidence.", "text": "The Bible and some Greek and Roman writers say that Canaanites or Carthaginians sacrificed children. At Carthage, there are cemeteries with the burned bones of small children. Some archaeologists see proof of sacrifice. Others think that many of these children died from natural causes. We did not check a specialist source." } ],
+  "sourceIds": ["wiki-canaanite", "wiki-baal-cycle", "wiki-origins-judaism"]
+}

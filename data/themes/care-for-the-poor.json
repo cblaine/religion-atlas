@@ -1,0 +1,145 @@
+{
+  "id": "care-for-the-poor",
+  "type": "ethic",
+  "name": "Care for the poor and the stranger",
+  "summary": "Give food, clothes, and shelter to people who need them. This is one of the most common duties in all traditions.",
+  "status": "source-checked",
+  "uncheckedDates": ["poor-egypt", "poor-deuteronomy", "poor-gospel", "poor-rigveda", "poor-dhammapada", "poor-tao", "poor-odyssey", "poor-havamal", "poor-hammurabi", "poor-danel", "poor-ahuna-vairya", "poor-jain", "poor-mencius"],
+  "elements": [
+    { "id": "food", "name": "Food" },
+    { "id": "stranger", "name": "Stranger or guest" },
+    { "id": "duty", "name": "Clear command" },
+    { "id": "divine", "name": "Connection to the divine" },
+    { "id": "result", "name": "Result for the giver" }
+  ],
+  "versions": [
+    {
+      "id": "poor-egypt", "traditionId": "egyptian", "title": "Bread to the hungry",
+      "date": { "earliest": -1550, "latest": -50, "basis": "historical", "label": "Book of the Dead, from the mid-second millennium BCE" },
+      "retelling": "After death, an Egyptian comes before the judges and says what he did in life. He gave bread to the hungry, water to the thirsty, and clothes to the naked. He gave a boat to a person who had none. These words show what a good life was.",
+      "passages": [ { "text": "I have given bread to the hungry, water to the thirsty, raiment to the naked", "locator": "Book of the Dead, chapter 125", "translation": "E. A. Wallis Budge", "rights": "public-domain", "sourceId": "budge-book-dead" } ],
+      "elements": { "food": "present", "stranger": "partial | A person without a boat", "duty": "partial | A statement before the judges", "divine": "present | “I have propitiated the God”", "result": "present | A good judgment after death" },
+      "sourceIds": ["budge-book-dead"], "status": "source-checked"
+    },
+    {
+      "id": "poor-deuteronomy", "traditionId": "judaism", "title": "Open your hand",
+      "date": { "earliest": -700, "latest": -500, "basis": "historical", "label": "Deuteronomy, c. 7th-6th century BCE" },
+      "retelling": "The law says that every seventh year, debts end. It also warns against a clever bad thought: the seventh year is near, so I will not lend. Do not close your hand, says the text. The poor will always be in the land, and for this reason you must always give.",
+      "passages": [ { "text": "Thou shalt surely open thy hand unto thy poor and needy brother, in thy land.", "locator": "Deuteronomy 15:11", "translation": "Jewish Publication Society, 1917", "rights": "public-domain", "sourceId": "deuteronomy-15-jps1917" } ],
+      "elements": { "food": "partial | All that the person needs", "stranger": "absent | This passage speaks of a brother. Other laws include the stranger.", "duty": "present | A law", "divine": "present | God commands it", "result": "present | God blesses the work of the giver" },
+      "sourceIds": ["deuteronomy-15-jps1917"], "status": "source-checked"
+    },
+    {
+      "id": "poor-gospel", "traditionId": "christianity", "title": "I was hungry",
+      "date": { "earliest": 70, "latest": 100, "basis": "historical", "label": "Matthew 25, c. late 1st century CE" },
+      "retelling": "Jesus describes the final judgment. The king thanks the people who gave him food, water, clothes, and a home. They are surprised: when did we see you hungry? He answers that they did it for him when they did it for one of the least important people. Those who did not help are sent away.",
+      "passages": [ { "text": "for I was hungry, and you gave me food to eat. I was thirsty, and you gave me drink. I was a stranger, and you took me in.", "locator": "Matthew 25:35", "translation": "World English Bible", "rights": "public-domain", "sourceId": "matthew-25-web" } ],
+      "elements": { "food": "present", "stranger": "present", "duty": "present", "divine": "present | Christ is in the person who needs help", "result": "present | The final judgment" },
+      "sourceIds": ["matthew-25-web"], "status": "source-checked"
+    },
+    {
+      "id": "poor-quran", "traditionId": "islam", "title": "Small kindnesses",
+      "date": { "earliest": 610, "latest": 632, "basis": "historical", "label": "early 7th century CE" },
+      "retelling": "This short surah asks: who is the person who denies religion? The answer is not about belief. It is the one who pushes the orphan away and does not call people to feed the poor. Prayer without care is only a show.",
+      "passages": [ { "text": "That is he who repelleth the orphan,", "locator": "Qur'an 107:2", "translation": "Marmaduke Pickthall, 1930", "rights": "public-domain", "sourceId": "quran-107-pickthall" }, { "text": "And urgeth not the feeding of the needy.", "locator": "Qur'an 107:3", "translation": "Marmaduke Pickthall, 1930", "rights": "public-domain", "sourceId": "quran-107-pickthall" } ],
+      "elements": { "food": "present", "stranger": "absent | Not in this passage. It speaks of orphans.", "duty": "present", "divine": "present | Prayer without it is empty", "result": "present | A warning to those who refuse" },
+      "note": "The yearly gift for the poor, zakat, is one of the five pillars of Islam.",
+      "sourceIds": ["quran-107-pickthall"], "status": "source-checked"
+    },
+    {
+      "id": "poor-rigveda", "traditionId": "hinduism", "title": "The hymn to the giver",
+      "date": { "earliest": -1200, "latest": -900, "basis": "historical", "label": "Rigveda 10, late second millennium BCE" },
+      "retelling": "Hunger is not a sentence from the gods, says the poet, because the well-fed also die. Wealth is like the wheel of a cart. It comes now to one person and now to another. The person who eats alone carries his guilt alone.",
+      "passages": [ { "text": "Let the rich satisfy the poor implorer, and bend his eye upon a longer pathway.", "locator": "Rigveda 10.117.5", "translation": "Ralph T. H. Griffith, 1896", "rights": "public-domain", "sourceId": "rigveda-10-117" }, { "text": "All guilt is he who eats with no partaker.", "locator": "Rigveda 10.117.6", "translation": "Ralph T. H. Griffith, 1896", "rights": "public-domain", "sourceId": "rigveda-10-117" } ],
+      "elements": { "food": "present", "stranger": "present | The one who comes and asks", "duty": "present", "divine": "partial", "result": "present | Wealth and friends in future trouble" },
+      "sourceIds": ["rigveda-10-117"], "status": "source-checked"
+    },
+    {
+      "id": "poor-dhammapada", "traditionId": "buddhism", "title": "The joy of giving",
+      "date": { "earliest": -300, "latest": -50, "basis": "historical", "label": "Dhammapada, last centuries BCE" },
+      "retelling": "For Buddhists, generosity is a training of the mind. It makes the grip of greed weaker. The wise person is happy to give, even a little, and this joy leads to a good next life.",
+      "passages": [ { "text": "give, if thou art asked for little; by these three steps thou wilt go near the gods.", "locator": "Dhammapada 224", "translation": "F. Max Müller, 1881", "rights": "public-domain", "sourceId": "dhammapada-muller" } ],
+      "elements": { "food": "absent | Giving in general", "stranger": "present | Anyone who asks", "duty": "partial | Advice", "divine": "partial | “Near the gods”", "result": "present | A good next world" },
+      "sourceIds": ["dhammapada-muller"], "status": "source-checked"
+    },
+    {
+      "id": "poor-langar", "traditionId": "sikhism", "title": "The langar",
+      "date": { "earliest": 1500, "latest": 1600, "basis": "historical", "label": "from the 16th century CE" },
+      "retelling": "Each Sikh house of worship has a free kitchen, the langar. It serves meals to all people, with no question about religion, caste, gender, or money. Everyone sits on the floor and eats together. Volunteers cook and clean as selfless service. The meal is charity, but it also teaches equality: a king sits next to a beggar.",
+      "passages": [],
+      "elements": { "food": "present", "stranger": "present | All people", "duty": "present | A regular institution", "divine": "present | Service is devotion", "result": "partial | Service makes the giver humble" },
+      "sourceIds": ["wiki-langar"], "status": "source-checked"
+    },
+    {
+      "id": "poor-tao", "traditionId": "taoism", "title": "The bow of Heaven",
+      "date": { "earliest": -400, "latest": -200, "basis": "historical", "label": "Tao Te Ching, c. 4th-3rd century BCE" },
+      "retelling": "When an archer bends a bow, the high part goes down and the low part goes up. Heaven acts in the same way: it takes from those who have too much and gives to those who do not have enough. People do the opposite. Only a person of the Tao can give his extra wealth to the world.",
+      "passages": [ { "text": "It is the Way of Heaven to diminish superabundance, and to supplement deficiency. It is not so with the way of man.", "locator": "Tao Te Ching 77", "translation": "James Legge, 1891", "rights": "public-domain", "sourceId": "tao-te-ching-legge" } ],
+      "elements": { "food": "absent", "stranger": "absent", "duty": "partial | A model, not a law", "divine": "present | The Way of Heaven", "result": "absent | The wise person does not claim a reward" },
+      "sourceIds": ["tao-te-ching-legge"], "status": "source-checked"
+    },
+    {
+      "id": "poor-odyssey", "traditionId": "greek", "title": "Strangers come from Zeus",
+      "date": { "earliest": -750, "latest": -650, "basis": "historical", "label": "Odyssey, c. 8th-7th century BCE" },
+      "retelling": "Odysseus comes from the sea to an unknown land, naked and alone. The girls run away, but Princess Nausicaa stays. She tells them to give him food and a bath, because all strangers and beggars are under the care of Zeus. In the Odyssey, how people treat a guest shows if they are good or bad.",
+      "passages": [ { "text": "we must be kind to him, for strangers and foreigners in distress are under Jove’s protection", "locator": "Odyssey, book 6", "translation": "Samuel Butler, 1900 (“Jove” is Zeus)", "rights": "public-domain", "sourceId": "odyssey-butler" } ],
+      "elements": { "food": "present", "stranger": "present | The main point", "duty": "present", "divine": "present | Zeus protects them", "result": "partial" },
+      "sourceIds": ["odyssey-butler"], "status": "source-checked"
+    },
+    {
+      "id": "poor-havamal", "traditionId": "norse", "title": "Fire for the traveler",
+      "date": { "earliest": 900, "latest": 1270, "basis": "historical", "label": "Hávamál, written in the 13th century CE" },
+      "retelling": "A guest comes from the mountains with cold knees. The poem says what he needs: fire, food, dry clothes, water, a towel, and kind words. In a cold land, a closed door can kill.",
+      "passages": [ { "text": "Food and clothes | must the farer have, The man from the mountains come.", "locator": "Hávamál 3", "translation": "Henry Adams Bellows, 1923", "rights": "public-domain", "sourceId": "havamal-bellows" } ],
+      "elements": { "food": "present", "stranger": "present | The traveler", "duty": "present | Practical wisdom", "divine": "partial | A poem in the name of Odin", "result": "partial | Good name" },
+      "sourceIds": ["havamal-bellows"], "status": "source-checked"
+    },
+    {
+      "id": "poor-hammurabi", "traditionId": "mesopotamian", "title": "The king who protects the weak",
+      "date": { "earliest": -1755, "latest": -1750, "basis": "historical", "label": "Code of Hammurabi, c. 18th century BCE" },
+      "retelling": "King Hammurabi of Babylon writes that the gods gave him his rule so that the strong do not harm the weak. One law protects the young children of a widow. If she marries again, a judge writes down the property of her first husband. She must keep it for the children, and nobody can buy it. In this text, care for the weak is the work of a king and his judges.",
+      "passages": [ { "text": "to prevent the strong from oppressing the weak", "locator": "Code of Hammurabi, prologue, as quoted in the reference article", "translation": "Modern translation, short quotation", "rights": "short-quotation", "sourceId": "wiki-hammurabi" }, { "text": "They shall keep the house and rear the little ones.", "locator": "Code of Hammurabi, section 177", "translation": "C. H. W. Johns, 1903", "rights": "public-domain", "sourceId": "hammurabi-johns" } ],
+      "elements": { "food": "absent | Not in these passages", "stranger": "absent | Not in these passages", "duty": "present | A law of the king", "divine": "present | The gods chose the king for this", "result": "uncertain" },
+      "sourceIds": ["wiki-hammurabi", "hammurabi-johns"], "status": "source-checked"
+    },
+    {
+      "id": "poor-danel", "traditionId": "canaanite", "title": "Danel, the judge of widows and orphans",
+      "date": { "earliest": -1400, "latest": -1200, "basis": "historical", "label": "Ugarit, c. 14th-13th century BCE" },
+      "retelling": "A poem from Ugarit tells about Danel, a good ruler who has no son. One of the few things that we learn about his character is this: he gives justice to widows and orphans. The gods hear his prayers and promise him a son.",
+      "passages": [],
+      "elements": { "food": "absent | Not in this passage", "stranger": "absent | Not in this passage", "duty": "partial | A picture of a good ruler", "divine": "partial | The gods favor him", "result": "uncertain" },
+      "sourceIds": ["wiki-aqhat"], "status": "source-checked"
+    },
+    {
+      "id": "poor-ahuna-vairya", "traditionId": "zoroastrianism", "title": "The prayer for the poor",
+      "date": { "earliest": -1200, "latest": -600, "basis": "historical", "label": "Old Avestan. The date is debated. Arda Viraf: many centuries later." },
+      "retelling": "The most sacred Zoroastrian prayer ends with the poor. In an older translation, the person who helps the poor makes God king. The language is very old, and other translators say that God or a shepherd is there for the poor. In a later book, the priest Viraf sees the souls of generous people in heaven, above the other souls and full of light.",
+      "passages": [ { "text": "he who relieves the poor makes Ahura king", "locator": "Ahuna Vairya (Yasna 27.13)", "translation": "James Darmesteter, as quoted in the reference article", "rights": "public-domain", "sourceId": "wiki-ahuna-vairya" } ],
+      "elements": { "food": "absent | Not in this prayer", "stranger": "partial | Arda Viraf names guests and travelers", "duty": "partial | A prayer, not a law", "divine": "present | The rule of Ahura Mazda", "result": "present | A high place in heaven, in Arda Viraf" },
+      "note": "Translators do not agree about the meaning of this prayer.",
+      "sourceIds": ["wiki-ahuna-vairya", "viraf"], "status": "source-checked"
+    },
+    {
+      "id": "poor-jain", "traditionId": "jainism", "title": "Four kinds of gift",
+      "date": { "earliest": -300, "latest": 1000, "basis": "historical", "label": "Jain texts, ancient to medieval" },
+      "retelling": "Jain texts name four gifts: food, medicine, knowledge, and freedom from fear. The last one means that you protect a person who is in danger. A gift must come from compassion, and the giver must not want a profit. The most common gift today is the food that lay people give to monks and nuns, who do not cook.",
+      "passages": [],
+      "elements": { "food": "present | The first of four gifts", "stranger": "partial | Protection for a person in danger", "duty": "present | A virtue and a duty", "divine": "absent | Compassion is the reason", "result": "present | Good karma" },
+      "sourceIds": ["wiki-dana"], "status": "source-checked"
+    },
+    {
+      "id": "poor-mencius", "traditionId": "confucianism", "title": "The four who have nobody",
+      "date": { "earliest": -320, "latest": -250, "basis": "historical", "label": "Mencius, c. 4th-3rd century BCE" },
+      "retelling": "A king asks Mencius about good government. Mencius tells him about the old King Wen. Four groups have nobody to whom they can tell their needs: old men without wives, old women without husbands, old people without children, and orphans. King Wen thought of them first. The king says that these are excellent words. Mencius asks him: then why do you not do it?",
+      "passages": [ { "text": "these four classes are the most destitute of the people, and have none to whom they can tell their wants", "locator": "Mencius 1B.5", "translation": "James Legge, 1895", "rights": "public-domain", "sourceId": "mencius-legge" } ],
+      "elements": { "food": "absent | Not in this passage", "stranger": "absent | Not in this passage", "duty": "present | The first work of a good government", "divine": "absent | A human duty", "result": "uncertain" },
+      "sourceIds": ["mencius-legge"], "status": "source-checked"
+    }
+  ],
+  "coverage": { "mesoamerican": "not-researched", "gnosticism": "uncertain" },
+  "coverageNotes": { "gnosticism": "In the Gospel of Thomas, saying 14 warns that fasts, prayers, and gifts to the poor can harm the spirit. Saying 69 calls hungry people blessed. We did not check other texts." },
+  "agree": "Hungry people must receive food, and strangers must receive shelter. This rule appears in Egypt, Israel, India, Greece, and Scandinavia. In Babylon, Ugarit, and China, a good ruler protects widows and orphans. Often the texts say that worship without this care has no value, or that a god stands behind the poor person.",
+  "disagree": "The reasons are different. The gift can obey God's law, serve Christ himself, train the mind against greed, follow the balance of nature, or keep a good name. The reach is also different: Deuteronomy 15 speaks about a brother, but the langar is for everyone. For Hammurabi and Mencius, the duty belongs first to the king. And some traditions promise a reward, while the Tao Te Ching praises the person who does not claim one.",
+  "reflection": ["Is a gift still good if the giver wants a reward?", "Which of these texts would change your next week, if you took it seriously?"],
+  "sensitivity": null
+}

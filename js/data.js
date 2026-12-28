@@ -1,0 +1,91 @@
+// Loads the JSON files and connects the records.
+import { expandSources } from './sources.js';
+import { expandTheme } from './expand.js';
+
+const files = new Map();
+
+export async function load(path) {
+  if (!files.has(path)) {
+    const job = fetch(`data/${path}`).then((r) => {
+      if (!r.ok) throw new Error(`The file data/${path} did not load (HTTP ${r.status}).`);
+      return r.json();
+    });
+    job.catch(() => files.delete(path)); // Lets "Try again" send a new request.
+    files.set(path, job);
+  }
+  return files.get(path);
+}
+
+export const db = {
+  index: null, families: new Map(), traditions: new Map(), themes: new Map(),
+  versions: new Map(), links: [], linkById: new Map(), sources: new Map()
+};
+
+export async function loadCore() {
+  if (db.index) return db;
+  const [index, links, sources, sets] = await Promise.all(['index.json', 'links.json', 'sources.json', 'source-sets.json'].map(load));
+  const [single, grouped] = await Promise.all([index.themes.map((id) => `themes/${id}.json`), index.themeSets.map((id) => `theme-sets/${id}.json`)].map((list) => Promise.all(list.map(load))));
+  for (const f of index.families) db.families.set(f.id, f);
+  for (const t of index.traditions) db.traditions.set(t.id, t);
+  for (const s of expandSources(sources, sets)) db.sources.set(s.id, s);
+  const tier1 = index.traditions.filter((t) => t.tier === 1).map((t) => t.id);
+  const themes = new Map([...single, ...grouped.flat()].map((t) => [t.id, expandTheme(t, db.sources, tier1)]));
+  // The groups in the index control the order of the themes.
+  for (const th of index.themeGroups.flatMap((g) => g.themes.map((id) => themes.get(id)))) {
+    db.themes.set(th.id, th);
+    for (const v of th.versions) db.versions.set(v.id, v);
+  }
+  db.links = [...links, ...[...db.themes.values()].flatMap((t) => t.links)];
+  for (const l of db.links) db.linkById.set(l.id, l);
+  db.index = index;
+  return db;
+}
+
+export const detail = (id) => load(`traditions/${id}.json`);
+
+// The two ends of a link as traditions. Parallel links connect versions of a theme.
+export function ends(l) {
+  const t = (id) => (l.group === 'parallel' ? db.traditions.get(db.versions.get(id).traditionId) : db.traditions.get(id));
+  return [t(l.from), t(l.to)];
+}
+
+export const linksOf = (traditionId) => db.links.filter((l) => ends(l).some((t) => t.id === traditionId));
+export const versionsOf = (traditionId) => [...db.versions.values()].filter((v) => v.traditionId === traditionId);
+
+// Splits "present | note" into its two parts.
+export function element(value) {
+  const [state, ...note] = (value ?? 'not-researched').split('|');
+  return { state: state.trim(), note: note.join('|').trim() };
+}
+
+export const CONFIDENCE = {
+  strong: { name: 'Strong evidence', rank: 4, dash: null, text: 'Most specialists agree, and there is direct evidence.' },
+  probable: { name: 'Probable', rank: 3, dash: '11 5', text: 'Many specialists agree, but the evidence is indirect.' },
+  disputed: { name: 'Disputed', rank: 2, dash: '5 5', text: 'Specialists publish serious arguments for different causes.' },
+  speculative: { name: 'Speculative', rank: 1, dash: '1.5 5', text: 'Few specialists support it, the evidence is very weak, or we did not check it.' }
+};
+
+export const CAUSE = {
+  transmission: { name: 'Contact or text', color: '#b3321f', icon: '→', text: 'The idea moved by contact or by text.' },
+  'common-source': { name: 'Common source', color: '#1d6fa5', icon: '⋔', text: 'Both come from an older shared source.' },
+  independent: { name: 'Independent', color: '#b07a10', icon: '∥', text: 'Each culture developed it separately.' },
+  unknown: { name: 'Unknown cause', color: '#5f584d', icon: '?', text: 'The evidence does not support a decision.' }
+};
+
+export const LINEAGE = {
+  branch: { name: 'Branch', text: 'One tradition separates from another.' },
+  emergence: { name: 'Emergence', text: 'A new tradition starts in the context of an older one.' },
+  influence: { name: 'Influence', text: 'One tradition changes another, and both continue.' },
+  merge: { name: 'Merge', text: 'Traditions combine and make a new form.' }
+};
+
+export const STATE = {
+  present: 'Present', partial: 'Partial', absent: 'Not found', uncertain: 'Uncertain', 'not-researched': 'Not researched'
+};
+
+export const THEME_TYPE = { story: 'Story', ethic: 'Ethics', structure: 'Structure', practice: 'Practice' };
+
+export const FAMILY_COLOR = {
+  european: '#3563ad', 'near-east': '#b57a10', abrahamic: '#8e2438', iranian: '#00937c', 'south-asian': '#d9661f',
+  'east-asian': '#356b1c', americas: '#a65fc0', african: '#8f4f10', oceanian: '#1f86c0'
+};

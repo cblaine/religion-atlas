@@ -1,0 +1,18 @@
+{
+  "id": "norse", "status": "draft",
+  "summary": "The peoples of Scandinavia honored gods such as Odin, Thor, and Freyja, and also ancestors and land spirits. Religion was a part of daily custom and had no fixed creed. Most of the stories that we know were written down after the conversion to Christianity.",
+  "origin": { "status": "source-checked",
+    "tradition": [ { "text": "In the beginning there was only an empty gap. The sons of Bur lifted up the land and made Midgard, the world of people.", "sourceIds": ["voluspa-bellows"] } ],
+    "historians": [ { "text": "Norse religion is a branch of Germanic religion. It developed during the Proto-Norse period. Christianity replaced it by the 12th century.", "sourceIds": ["wiki-norse"] }, { "text": "The myths lived in oral culture for at least two centuries after the conversion. They were written down in the 13th century.", "sourceIds": ["wiki-norse"] } ] },
+  "events": [
+    { "year": 1000, "label": "Iceland converts", "text": "The Icelandic assembly accepts Christianity.", "sourceIds": [] },
+    { "year": 1070, "label": "Temple at Uppsala", "text": "Adam of Bremen describes a great pagan temple in Sweden.", "sourceIds": ["wiki-norse"] },
+    { "year": 1220, "label": "Prose Edda", "text": "Snorri Sturluson writes down the myths in Iceland.", "sourceIds": [] } ],
+  "branches": [ { "name": "Continental Germanic religion", "from": 200, "to": 800, "text": "Related traditions in Germany and England." }, { "name": "Heathenry", "from": 1970, "to": 2026, "text": "A modern religious movement that uses the old sources." } ],
+  "teachings": ["Fate rules people and also the gods.", "A good name lives after death.", "Friendship, courage, and hospitality are important."],
+  "texts": ["Poetic Edda", "Prose Edda", "Sagas"],
+  "practices": ["Blót: sacrifice and a shared meal", "Worship at home, in halls, and in nature", "Rich graves, sometimes with ships"],
+  "places": ["Uppsala", "Thingvellir, Iceland", "Lejre, Denmark"],
+  "sensitivityNotes": [ { "type": "living-dispute", "title": "Misuse of Norse symbols", "reason": "This note is about racist groups.", "text": "Some racist groups use Norse symbols, such as runes. Many modern Heathens and scholars strongly reject this use. A symbol alone does not show what a person believes." } ],
+  "sourceIds": ["wiki-norse", "voluspa-bellows", "prose-edda-brodeur", "havamal-bellows", "wiki-ragnarok"]
+}

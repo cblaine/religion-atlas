@@ -1,0 +1,144 @@
+{
+  "books": [
+    { "book": "Genesis", "part": "Hebrew Bible", "stories": [
+      { "ref": "1", "name": "God creates heaven and earth", "themes": ["creation", "heaven-and-earth-apart"] },
+      { "ref": "2:7", "name": "The first man from dust", "themes": ["people-from-clay"] },
+      { "ref": "2-3", "name": "The garden of Eden", "themes": ["first-garden", "tree-of-life"] },
+      { "ref": "4", "name": "Cain and Abel", "themes": ["rival-brothers"] },
+      { "ref": "5", "name": "The long lives from Adam to Noah, and Enoch", "themes": ["long-lived-ancestors", "ascent-to-heaven"] },
+      { "ref": "6:1-4", "name": "The sons of God and the Nephilim", "themes": ["sons-of-god-and-giants"] },
+      { "ref": "6-9", "name": "Noah and the flood", "themes": ["great-flood", "god-who-helps"] },
+      { "ref": "11:1-9", "name": "The tower of Babel", "themes": ["confusion-of-languages", "pyramids"] },
+      { "ref": "18", "name": "Abraham and the three visitors", "themes": ["strangers-at-the-door"] },
+      { "ref": "19", "name": "Sodom, and the wife of Lot", "themes": ["strangers-at-the-door", "do-not-look-back"] },
+      { "ref": "22", "name": "The binding of Isaac", "themes": ["sacrifice-of-a-child"] },
+      { "ref": "39", "name": "Joseph and the wife of Potiphar", "themes": ["false-accusation"] },
+      { "ref": "41", "name": "The dreams of Pharaoh", "themes": ["seven-years-of-hunger"] }
+    ] },
+    { "book": "Exodus", "part": "Hebrew Bible", "stories": [
+      { "ref": "2", "name": "Moses in the basket", "themes": ["child-in-danger"] },
+      { "ref": "7-12", "name": "The ten plagues, and Passover", "themes": ["plagues", "sacrifice-and-meal"] },
+      { "ref": "14", "name": "The sea opens", "themes": ["waters-part"] },
+      { "ref": "19", "name": "God on Mount Sinai", "themes": ["holy-mountain"] },
+      { "ref": "20-23", "name": "The Ten Commandments and the laws of the covenant", "themes": ["law-from-a-god", "control-of-desire"] }
+    ] },
+    { "book": "Leviticus", "part": "Hebrew Bible", "stories": [
+      { "ref": "15", "name": "Washing and purity", "themes": ["ritual-washing"] },
+      { "ref": "16", "name": "The Day of Atonement", "themes": ["scapegoat", "fasting"] },
+      { "ref": "19", "name": "Love your neighbor, and no revenge", "themes": ["golden-rule", "peace-not-revenge", "care-for-the-poor"] }
+    ] },
+    { "book": "Numbers", "part": "Hebrew Bible", "stories": [
+      { "ref": "22-24", "name": "Balaam and his donkey", "themes": ["animal-that-speaks"] }
+    ] },
+    { "book": "Deuteronomy", "part": "Hebrew Bible", "stories": [
+      { "ref": "15", "name": "Open your hand to the poor", "themes": ["care-for-the-poor"] },
+      { "ref": "16", "name": "Three journeys each year", "themes": ["pilgrimage"] },
+      { "ref": "32:8-9", "name": "The Most High divides the nations", "themes": ["gods-divide-the-world", "divine-council"] }
+    ] },
+    { "book": "Joshua", "part": "Hebrew Bible", "stories": [
+      { "ref": "3-4", "name": "The river Jordan opens", "themes": ["waters-part"] },
+      { "ref": "10", "name": "The sun stands still", "themes": ["sun-stands-still"] }
+    ] },
+    { "book": "Judges", "part": "Hebrew Bible", "stories": [
+      { "ref": "11", "name": "The daughter of Jephthah", "themes": ["sacrifice-of-a-child"] },
+      { "ref": "13-16", "name": "Samson and Delilah", "themes": ["strong-hero"] },
+      { "ref": "19", "name": "The guest at Gibeah", "themes": ["strangers-at-the-door"], "text": "This story of violence against a guest is very similar to Genesis 19.", "sourceIds": ["wiki-sodom"] }
+    ] },
+    { "book": "1 Samuel", "part": "Hebrew Bible", "stories": [
+      { "ref": "17", "name": "David and Goliath", "themes": ["giant-slain"] },
+      { "ref": "28", "name": "The woman of Endor calls the dead Samuel", "themes": ["underworld"], "text": "In the Odyssey, Odysseus also calls the dead to ask about the future." }
+    ] },
+    { "book": "1 Kings", "part": "Hebrew Bible", "stories": [
+      { "ref": "3", "name": "The judgment of Solomon", "themes": ["wise-judge"] },
+      { "ref": "6-8", "name": "The temple of Solomon", "themes": ["temple-inner-room", "prayer-and-direction"] },
+      { "ref": "17", "name": "Elijah, the widow, and her son", "themes": ["wonders-of-water-and-food", "raising-the-dead"] }
+    ] },
+    { "book": "2 Kings", "part": "Hebrew Bible", "stories": [
+      { "ref": "2", "name": "Elijah goes up to heaven", "themes": ["ascent-to-heaven", "waters-part"] },
+      { "ref": "4", "name": "Elisha: oil, bread, and a boy who lives again", "themes": ["raising-the-dead", "wonders-of-water-and-food"] }
+    ] },
+    { "book": "Esther", "part": "Hebrew Bible", "stories": [
+      { "ref": "1-10", "name": "Esther saves her people", "text": "Some scholars compare the names Esther and Mordecai with the gods Ishtar and Marduk. Others point to real Persian officials with the name Marduka. The atlas has no theme for this story.", "sourceIds": ["wiki-purim"] }
+    ] },
+    { "book": "Job", "part": "Hebrew Bible", "stories": [
+      { "ref": "1-2", "name": "The Accuser in the council of God", "themes": ["divine-council"] },
+      { "ref": "1-42", "name": "The good man who suffers", "themes": ["righteous-sufferer"] },
+      { "ref": "40-41", "name": "Leviathan", "themes": ["dragon-of-the-sea"] }
+    ] },
+    { "book": "Psalms", "part": "Hebrew Bible", "stories": [
+      { "ref": "23", "name": "The Lord is my shepherd", "themes": ["good-shepherd"] },
+      { "ref": "48", "name": "Zion and the mountain of the north", "themes": ["holy-mountain"] },
+      { "ref": "74", "name": "God breaks the heads of Leviathan", "themes": ["dragon-of-the-sea"] },
+      { "ref": "82", "name": "God judges the gods", "themes": ["divine-council"] },
+      { "ref": "104", "name": "A hymn to the maker of light", "themes": ["hymn-to-the-sun"] }
+    ] },
+    { "book": "Proverbs", "part": "Hebrew Bible", "stories": [
+      { "ref": "22:17-23:11", "name": "The words of the wise", "themes": ["wisdom-sayings"] },
+      { "ref": "3:18", "name": "Wisdom is a tree of life", "themes": ["tree-of-life"] }
+    ] },
+    { "book": "Ecclesiastes", "part": "Hebrew Bible", "stories": [
+      { "ref": "9", "name": "Eat your bread with joy", "themes": ["enjoy-your-days"] }
+    ] },
+    { "book": "Song of Songs", "part": "Hebrew Bible", "stories": [
+      { "ref": "1-8", "name": "Songs of two lovers", "themes": ["love-songs"] }
+    ] },
+    { "book": "Isaiah", "part": "Hebrew Bible", "stories": [
+      { "ref": "2", "name": "Swords into plowshares", "themes": ["peace-not-revenge", "holy-mountain"] },
+      { "ref": "14", "name": "The fall of the day-star", "themes": ["fallen-star"] },
+      { "ref": "27", "name": "The end of Leviathan", "themes": ["dragon-of-the-sea"] },
+      { "ref": "58", "name": "The true fast", "themes": ["fasting", "care-for-the-poor"] }
+    ] },
+    { "book": "Ezekiel", "part": "Hebrew Bible", "stories": [
+      { "ref": "8:14", "name": "Women weep for Tammuz", "themes": ["death-and-return"] }
+    ] },
+    { "book": "Daniel", "part": "Hebrew Bible", "stories": [
+      { "ref": "2", "name": "The statue of four metals", "themes": ["ages-of-metal"] },
+      { "ref": "5", "name": "The writing on the wall", "themes": ["judgment-of-the-soul"] },
+      { "ref": "12", "name": "The dead wake up", "themes": ["end-of-the-world", "judgment-of-the-soul"] }
+    ] },
+    { "book": "Jonah", "part": "Hebrew Bible", "stories": [
+      { "ref": "1-4", "name": "Jonah and the great fish", "themes": ["swallowed-by-a-fish"] }
+    ] },
+    { "book": "Matthew", "part": "New Testament", "stories": [
+      { "ref": "1:18-25", "name": "The birth of Jesus", "themes": ["miraculous-birth"] },
+      { "ref": "2", "name": "Herod and the flight to Egypt", "themes": ["child-in-danger"] },
+      { "ref": "4:1-11", "name": "The temptation in the desert", "themes": ["temptation-of-the-holy-one"] },
+      { "ref": "5-7", "name": "The Sermon on the Mount", "themes": ["golden-rule", "peace-not-revenge", "control-of-desire", "truth-and-honesty"] },
+      { "ref": "6:9-13", "name": "The Lord's Prayer", "themes": ["prayer-and-direction"] },
+      { "ref": "14:13-33", "name": "Bread for five thousand, and the walk on the lake", "themes": ["wonders-of-water-and-food"] },
+      { "ref": "24-25", "name": "The last days, and the judgment of the nations", "themes": ["end-of-the-world", "care-for-the-poor"] }
+    ] },
+    { "book": "Mark", "part": "New Testament", "stories": [
+      { "ref": "1:4-11", "name": "The baptism of Jesus", "themes": ["ritual-washing"] },
+      { "ref": "16", "name": "The empty grave", "themes": ["death-and-return"] }
+    ] },
+    { "book": "Luke", "part": "New Testament", "stories": [
+      { "ref": "1:26-38", "name": "The angel comes to Mary", "themes": ["miraculous-birth"] },
+      { "ref": "10:18", "name": "Satan falls like lightning", "themes": ["fallen-star"] },
+      { "ref": "15:11-32", "name": "The lost son", "themes": ["lost-son"] }
+    ] },
+    { "book": "John", "part": "New Testament", "stories": [
+      { "ref": "1:1-18", "name": "In the beginning was the Word", "themes": ["creation"] },
+      { "ref": "2:1-11", "name": "Water becomes wine", "themes": ["wonders-of-water-and-food"] },
+      { "ref": "10:1-18", "name": "The good shepherd", "themes": ["good-shepherd"] },
+      { "ref": "11", "name": "Lazarus", "themes": ["raising-the-dead"] }
+    ] },
+    { "book": "Acts", "part": "New Testament", "stories": [
+      { "ref": "1:1-11", "name": "Jesus goes up to heaven", "themes": ["ascent-to-heaven"] },
+      { "ref": "2", "name": "Pentecost", "themes": ["confusion-of-languages"] },
+      { "ref": "14:8-18", "name": "People think that Paul and Barnabas are gods", "themes": ["strangers-at-the-door"], "text": "The people of Lystra call them Zeus and Hermes. These are the same two gods as in the story of Baucis and Philemon, and the area is near." }
+    ] },
+    { "book": "Letters", "part": "New Testament", "stories": [
+      { "ref": "1 Corinthians 11", "name": "The Lord's Supper", "themes": ["sacrifice-and-meal"] },
+      { "ref": "1 Corinthians 15", "name": "Christ rose from the dead", "themes": ["death-and-return"] },
+      { "ref": "Hebrews 13", "name": "Outside the gate", "themes": ["scapegoat"] },
+      { "ref": "James 5:12", "name": "Yes is yes", "themes": ["truth-and-honesty"] },
+      { "ref": "1 Peter 3:18-20", "name": "Christ preaches to the spirits in prison", "themes": ["underworld"] }
+    ] },
+    { "book": "Revelation", "part": "New Testament", "stories": [
+      { "ref": "12", "name": "Michael and the dragon", "themes": ["dragon-of-the-sea", "fallen-star"] },
+      { "ref": "20", "name": "The books are opened", "themes": ["judgment-of-the-soul"] },
+      { "ref": "21-22", "name": "The new city and the tree of life", "themes": ["end-of-the-world", "tree-of-life"] }
+    ] }
+  ]
+}

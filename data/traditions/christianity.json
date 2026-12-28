@@ -1,0 +1,18 @@
+{
+  "id": "christianity", "status": "draft",
+  "summary": "Christians believe that God came to people in Jesus of Nazareth, who died and rose again. It started as a small Jewish movement and is now the largest religion in the world. It has many churches with different teachings and forms.",
+  "origin": { "status": "source-checked",
+    "tradition": [ { "text": "On the day of Pentecost, Peter told the people in Jerusalem that God raised Jesus from the dead. He said that he and the others saw this themselves. Many people were baptized, shared their goods, and prayed together.", "sourceIds": ["acts-2-web"] } ],
+    "historians": [ { "text": "The first Christians were a Jewish group in the time of the Second Temple. They expected the end of the age and saw Jesus as the Messiah. The ministry of Jesus started c. 27-29 CE.", "sourceIds": ["wiki-christianity-1c"] } ] },
+  "events": [
+    { "year": 30, "label": "Death of Jesus", "text": "Jesus is crucified in Jerusalem under Pontius Pilate, c. 30-33 CE.", "sourceIds": [] },
+    { "year": 325, "label": "Council of Nicaea", "text": "Bishops agree on a statement about Christ and God.", "sourceIds": [] },
+    { "year": 1054, "label": "East and West separate", "text": "The traditional date for the break between Orthodox and Catholic churches.", "sourceIds": [] },
+    { "year": 1517, "label": "Reformation", "text": "Martin Luther criticizes church practice, and Protestant churches start.", "sourceIds": [] } ],
+  "branches": [ { "name": "Church of the East", "from": 431, "to": 2026, "text": "Went along the Silk Road as far as China." }, { "name": "Oriental Orthodox", "from": 451, "to": 2026, "text": "Coptic, Ethiopian, Armenian, and other churches." }, { "name": "Eastern Orthodox", "from": 1054, "to": 2026, "text": "Greek, Russian, and other churches." }, { "name": "Roman Catholic", "from": 1054, "to": 2026, "text": "Churches in union with the Pope." }, { "name": "Protestant", "from": 1517, "to": 2026, "text": "Lutheran, Reformed, Anglican, Baptist, and many others." } ],
+  "teachings": ["God is love.", "Jesus died and rose to reconcile people with God.", "Most churches teach the Trinity: one God in three persons."],
+  "texts": ["Bible: Old Testament and New Testament", "Creeds", "Writings of the church teachers"],
+  "practices": ["Baptism", "Communion (Eucharist)", "Christmas and Easter"],
+  "places": ["Jerusalem", "Bethlehem", "Rome", "Constantinople (Istanbul)"],
+  "sourceIds": ["wiki-christianity-1c", "acts-2-web", "matthew-7-web", "matthew-25-web", "john-1-web", "revelation-21-web"]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "egyptian", "status": "draft",
+  "summary": "For more than three thousand years, Egyptians honored many gods and one principle: maat, the right order of the world. The king kept this order for the gods. Great care for the dead prepared them for a new life.",
+  "origin": { "status": "source-checked",
+    "tradition": [ { "text": "One creation story says that at first there was only the ocean Nu. The creator lifted himself out of it, thought of all things in his heart, and spoke their names. Then they existed.", "sourceIds": ["budge-gods"] } ],
+    "historians": [ { "text": "Careful graves from the time before the first kings show that people possibly believed in a life after death. The religion lost its center after the Roman conquest in 30 BCE. It ended completely in the 530s CE.", "sourceIds": ["wiki-egyptian"] } ] },
+  "events": [
+    { "year": -2650, "label": "Pyramid of Djoser", "text": "The first great stone monument in Egypt is a tomb for a king.", "sourceIds": ["wiki-djoser"] },
+    { "year": -2350, "label": "Pyramid Texts", "text": "Spells on the walls of tombs mention the myth of Osiris for the first time.", "sourceIds": ["wiki-osiris"] },
+    { "year": -1350, "label": "Akhenaten", "text": "A king gives almost all honor to one god, the sun disk Aten. After his death, the old religion returns.", "sourceIds": [] },
+    { "year": 535, "label": "The last temple", "text": "The last places of the old worship close.", "sourceIds": ["wiki-egyptian"] } ],
+  "branches": [ { "name": "Cult of Osiris", "from": -2400, "to": 400, "text": "Hope for life after death, first for kings and then for more people." }, { "name": "Atenism", "from": -1350, "to": -1330, "text": "A short period with one supreme sun god." }, { "name": "Cult of Isis", "from": -300, "to": 535, "text": "The worship of Isis goes to Greece and Rome." } ],
+  "teachings": ["Maat is truth, justice, and order. Each person must live by it.", "After death, the heart is judged.", "A god can have many names and forms."],
+  "texts": ["Pyramid Texts", "Coffin Texts", "Book of the Dead"],
+  "practices": ["Mummification", "Daily care for the statues in temples", "Festivals with holy boats"],
+  "places": ["Heliopolis", "Karnak", "Abydos", "Philae"],
+  "sensitivityNotes": [ { "type": "human-remains", "title": "Mummies in museums", "reason": "This note is about the display of dead human bodies.", "text": "Egyptians preserved the body because the dead person needed it. Today, many museums show mummies. Some people say that this teaches respect for the past. Others say that it offends the wishes of the dead. This site shows no images of human remains now." } ],
+  "sourceIds": ["wiki-egyptian", "budge-gods", "budge-book-dead", "wiki-osiris", "wiki-djoser", "unesco-memphis"]
+}

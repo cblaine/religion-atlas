@@ -1,0 +1,17 @@
+{
+  "id": "zoroastrianism", "status": "draft",
+  "summary": "The prophet Zarathustra taught people to serve Ahura Mazda, the Wise Lord, and to choose truth against the lie. It was the main religion of great Persian empires. Today it is a small community, mostly in Iran, in India, and in the diaspora.",
+  "origin": { "status": "source-checked",
+    "tradition": [ { "text": "Ahura Mazda gave his teaching to the prophet Zarathustra. The Gathas, the oldest hymns, describe a moral path in a world of conflict between good and evil.", "sourceIds": ["pluralism-zoro"] }, { "text": "Later Zoroastrian tradition put the prophet 258 years before Alexander, thus in the 6th century BCE.", "sourceIds": ["iranica-zoroaster"] } ],
+    "historians": [ { "text": "Nobody knows with certainty when and where Zarathustra lived. If there is a consensus, it is c. 1000 BCE, with a difference of a century or more. Serious scholars proposed dates from c. 1750 BCE to the 6th century BCE.", "sourceIds": ["iranica-zoroaster"] } ] },
+  "events": [
+    { "year": -1000, "label": "Zarathustra", "text": "The most common date for the prophet, but very uncertain.", "sourceIds": ["iranica-zoroaster"] },
+    { "year": 224, "label": "Sasanian Empire", "text": "The religion becomes strong as the faith of the Persian state.", "sourceIds": [] },
+    { "year": 651, "label": "Islamic conquest", "text": "Persia comes under Muslim rule. In the next centuries, some Zoroastrians move to India.", "sourceIds": [] } ],
+  "branches": [ { "name": "Iranian Zoroastrians", "from": 651, "to": 2026, "text": "Communities that stayed in Iran." }, { "name": "Parsis", "from": 800, "to": 2026, "text": "Communities that moved to India." } ],
+  "teachings": ["Good thoughts, good words, good deeds.", "Each person is free to choose between truth and the lie.", "At the end, evil will be destroyed and the world renewed."],
+  "texts": ["Avesta, with the Gathas", "Bundahishn", "Dadistan-i Dinik"],
+  "practices": ["Prayer before a fire or light", "The initiation with holy shirt and cord", "The New Year feast, Nowruz"],
+  "places": ["Yazd, Iran", "Udvada, India", "Mumbai, India"],
+  "sourceIds": ["iranica-zoroaster", "pluralism-zoro", "bundahis-1", "bundahis-30", "wiki-frashokereti", "vendidad-2"]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "taoism", "status": "draft",
+  "summary": "Taoists try to live in harmony with the Tao, the Way behind all things. They value simple life, natural action without force, and long life. Taoism includes both deep philosophical texts and a rich religion with gods, priests, and rituals.",
+  "origin": { "status": "source-checked",
+    "tradition": [ { "text": "The wise man Laozi is the author of the Tao Te Ching. Later, in 142 CE, Laozi came as a god and gave a revelation to Zhang Daoling, the first of the Celestial Masters.", "sourceIds": ["iep-daoism"] } ],
+    "historians": [ { "text": "The two main early texts, the Daodejing and the Zhuangzi, come from the 4th-3rd centuries BCE. They developed from earlier groups of teachers and students, not from one author.", "sourceIds": ["iep-daoism"] }, { "text": "Older Western books separated a pure “philosophy” from a later “religion”. Newer scholars see more continuity between them.", "sourceIds": ["iep-daoism"] } ] },
+  "events": [
+    { "year": -300, "label": "Tao Te Ching", "text": "The short classic about the Way takes its form.", "sourceIds": ["iep-daoism"] },
+    { "year": 142, "label": "Celestial Masters", "text": "Zhang Daoling starts the first large organized Taoist community.", "sourceIds": ["iep-daoism"] },
+    { "year": 1170, "label": "Complete Perfection", "text": "The Quanzhen school combines Taoist, Buddhist, and Confucian ideas.", "sourceIds": [] } ],
+  "branches": [ { "name": "Celestial Masters (Zhengyi)", "from": 142, "to": 2026, "text": "Priests who can marry and who lead community rituals." }, { "name": "Highest Clarity (Shangqing)", "from": 370, "to": 1300, "text": "Meditation and visions." }, { "name": "Complete Perfection (Quanzhen)", "from": 1170, "to": 2026, "text": "Monks and nuns, with inner cultivation." } ],
+  "teachings": ["The Tao that can be told is not the eternal Tao.", "Wu wei: act without force.", "Yin and yang belong together."],
+  "texts": ["Tao Te Ching", "Zhuangzi", "Taoist Canon"],
+  "practices": ["Meditation and breathing", "Rituals for the community and the dead", "Inner alchemy"],
+  "places": ["Mount Wudang", "Mount Longhu", "White Cloud Temple, Beijing"],
+  "sourceIds": ["iep-daoism", "sep-daoism", "tao-te-ching-legge", "thai-shang-legge", "wiki-chinese-buddhism"]
+}

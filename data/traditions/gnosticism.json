@@ -1,0 +1,27 @@
+{
+  "id": "gnosticism", "status": "draft",
+  "summary": "Gnosticism is a modern name for several groups in the Roman world, most of them near early Christianity. They taught that a lower, ignorant power made this world. The true God is far above it. A spark of his light is in people, and secret knowledge (gnosis) wakes it.",
+  "origin": { "status": "source-checked",
+    "tradition": [ { "text": "The Secret Book of John says that Jesus came back after his death and gave John secret knowledge. A divine being, Sophia, wanted to create alone. Her child was Yaldabaoth, who made this world and said that he was the only God.", "sourceIds": ["gnosis-apocryphon-john", "wiki-apocryphon-john"] } ],
+    "historians": [ { "text": "The origins are obscure and disputed. The systems were fully developed by the middle of the 2nd century. Middle Platonism had a strong influence, and recent research points to roots in Judaism.", "sourceIds": ["wiki-gnosticism"] }, { "text": "No single religion had this name. Scholars such as Michael Allen Williams think that the term “Gnosticism” is misleading and needs a replacement. It was first used in the 17th century.", "sourceIds": ["wiki-gnosticism"] } ] },
+  "figures": [
+    { "name": "The invisible Spirit", "text": "The highest God, beyond all words and beyond this world. Some texts call him the Father or the Monad.", "sourceIds": ["gnosis-apocryphon-john", "wiki-gnosticism"] },
+    { "name": "Sophia", "text": "Her name means Wisdom. She creates without her partner, and the result is Yaldabaoth. She is sorry, and she helps people.", "sourceIds": ["gnosis-apocryphon-john", "gnosis-archons"] },
+    { "name": "Yaldabaoth", "text": "The maker of this world, also called Saklas and Samael. He has the form of a snake with the face of a lion. The texts identify him with the God of Genesis.", "sourceIds": ["gnosis-apocryphon-john", "wiki-yaldabaoth"] },
+    { "name": "The archons", "text": "The rulers who serve Yaldabaoth. They guard the heavens and hold souls in this world.", "sourceIds": ["gnosis-apocryphon-john", "gnosis-archons"] },
+    { "name": "Christ", "text": "In Christian Gnostic texts, he comes from the light above to bring knowledge. Some groups said that he had no real human body.", "sourceIds": ["gnosis-apocryphon-john", "wiki-gnosticism"] },
+    { "name": "Seth and Norea", "text": "Children of Eve. Some groups saw themselves as the family of Seth. Norea resists the rulers and calls to the true God.", "sourceIds": ["gnosis-archons", "wiki-sethianism"] }
+  ],
+  "events": [
+    { "year": 138, "label": "Valentinus in Rome", "text": "The teacher Valentinus comes to Rome between 136 and 140. For some time, he is a respected member of the church there.", "sourceIds": ["wiki-valentinianism"] },
+    { "year": 180, "label": "Irenaeus writes against the Gnostics", "text": "The bishop Irenaeus describes and rejects their teachings. For centuries, such opponents were the main source about them.", "sourceIds": ["wiki-apocryphon-john", "wiki-valentinianism"] },
+    { "year": 367, "label": "A letter about forbidden books", "text": "Bishop Athanasius condemns the use of books that are not in the Bible. Possibly for this reason, someone buries a collection near Nag Hammadi.", "sourceIds": ["wiki-nag-hammadi"] },
+    { "year": 1945, "label": "The discovery at Nag Hammadi", "text": "An Egyptian farmer finds a closed jar with papyrus books. They contain 52 texts, most of them Gnostic. Now the Gnostics speak for themselves.", "sourceIds": ["wiki-nag-hammadi"] } ],
+  "branches": [ { "name": "Sethians", "from": 150, "to": 400, "text": "They see Seth, the third son of Adam, as their spiritual father." }, { "name": "Valentinians", "from": 140, "to": 400, "text": "They followed Valentinus and stayed near the church." }, { "name": "Modern Gnostic churches", "from": 1950, "to": 2026, "text": "Small groups that started or started again after the discovery at Nag Hammadi." } ],
+  "teachings": ["The true God did not make this world directly.", "A divine spark is in people, but they do not remember it.", "Knowledge of your origin sets you free.", "The groups did not agree: some saw the world as evil, and others saw it only as imperfect."],
+  "texts": ["The Secret Book of John", "The Reality of the Rulers", "The Gospel of Truth", "The Gospel of Thomas (scholars disagree if it is Gnostic)", "The Hymn of the Pearl"],
+  "practices": ["Baptism, often in several steps", "Secret names and words for the soul on its way up", "Fasting and a simple life in many groups"],
+  "places": ["Alexandria, Egypt", "Rome", "Nag Hammadi, Egypt", "Edessa, Syria"],
+  "sensitivityNotes": [ { "type": "living-dispute", "reason": "Some texts attack the God of the Hebrew Bible.", "title": "Gnostic texts and Judaism", "text": "Gnostic writers often made the God of Genesis into an ignorant or evil power. The scholar Gershom Scholem called this “the greatest case of metaphysical anti-Semitism”. Others prefer the word “anti-Judaism”. At the same time, research shows a strong Jewish influence on these texts. For Jews, Christians, and Muslims, the maker of the world is the one good God." } ],
+  "sourceIds": ["wiki-gnosticism", "wiki-nag-hammadi", "wiki-yaldabaoth", "wiki-valentinianism", "wiki-sethianism", "wiki-apocryphon-john", "gnosis-apocryphon-john", "gnosis-archons"]
+}

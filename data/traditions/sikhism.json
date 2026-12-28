@@ -1,0 +1,18 @@
+{
+  "id": "sikhism", "status": "draft",
+  "summary": "Sikhs follow the teaching of ten Gurus and their holy book, the Guru Granth Sahib. They remember the one God, work honestly, and share with others. Equality of all people is a central value.",
+  "origin": { "status": "source-checked",
+    "tradition": [ { "text": "Guru Nanak received a divine revelation. He left his home with Mardana, a Muslim musician, to bring the message to people everywhere.", "sourceIds": ["pluralism-sikh"] } ],
+    "historians": [ { "text": "Guru Nanak lived 1469-1539 in the Punjab. Western scholars usually see the origin of Sikhism in the Hindu Bhakti movement, with some Sufi influence.", "sourceIds": ["wiki-sikhism"] }, { "text": "Some Sikh scholars disagree. They say that Sikhism went beyond the environment in which it started.", "sourceIds": ["wiki-sikhism"] } ] },
+  "events": [
+    { "year": 1469, "label": "Birth of Guru Nanak", "text": "Guru Nanak is born in Talwandi, now in Pakistan.", "sourceIds": ["pluralism-sikh"] },
+    { "year": 1604, "label": "The holy book", "text": "Guru Arjan completes the first edition of the scripture.", "sourceIds": [] },
+    { "year": 1699, "label": "The Khalsa", "text": "Guru Gobind Singh starts the Khalsa and gives Sikhs five signs of identity.", "sourceIds": ["pluralism-sikh"] },
+    { "year": 1708, "label": "The book becomes the Guru", "text": "After the tenth Guru, the scripture itself is the Guru.", "sourceIds": ["wiki-sikhism"] } ],
+  "branches": [ { "name": "Khalsa", "from": 1699, "to": 2026, "text": "The community of initiated Sikhs." }, { "name": "Udasi", "from": 1520, "to": 2026, "text": "An ascetic tradition that goes back to a son of Guru Nanak." }, { "name": "Namdhari", "from": 1857, "to": 2026, "text": "A reform movement with a living guru." } ],
+  "teachings": ["There is one God for all people.", "Remember God's name, work honestly, and share.", "All people are equal: women and men, and all castes."],
+  "texts": ["Guru Granth Sahib", "Dasam Granth"],
+  "practices": ["Langar, a free meal for all", "Singing of hymns (kirtan)", "The five signs of the Khalsa"],
+  "places": ["Golden Temple, Amritsar", "Nankana Sahib", "Anandpur Sahib"],
+  "sourceIds": ["pluralism-sikh", "wiki-sikhism", "wiki-langar"]
+}

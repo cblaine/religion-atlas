@@ -1,0 +1,199 @@
+{
+  "id": "great-flood",
+  "type": "story",
+  "name": "The great flood",
+  "summary": "A flood destroys almost all people. A few survive, often in a boat, and life starts again.",
+  "status": "source-checked",
+  "uncheckedDates": ["flood-christian", "flood-manu", "flood-deucalion", "flood-yima", "flood-yu", "flood-jataka"],
+  "elements": [
+    { "id": "cause", "name": "Cause" },
+    { "id": "warning", "name": "Warning" },
+    { "id": "hero", "name": "Survivor" },
+    { "id": "vessel", "name": "Vessel" },
+    { "id": "animals", "name": "Animals or seeds" },
+    { "id": "birds", "name": "Birds sent out" },
+    { "id": "landing", "name": "Mountain landing" },
+    { "id": "sacrifice", "name": "Sacrifice" },
+    { "id": "promise", "name": "Promise or blessing" }
+  ],
+  "versions": [
+    {
+      "id": "flood-gilgamesh", "traditionId": "mesopotamian", "title": "Uta-napishtim and Atrahasis",
+      "date": { "earliest": -1700, "latest": -1000, "basis": "historical", "label": "Atrahasis: 18th century BCE. Gilgamesh XI: later." },
+      "retelling": "The great gods decide in secret to send a flood. The god Ea wants to save one man, but he cannot tell the secret openly. He speaks to the wall of a reed hut, and the man Uta-napishtim hears him. The man pulls down his house and builds a great vessel. He puts his family, craftsmen, animals, and the seed of all life in it. The storm is so terrible that the gods themselves are afraid, and they weep. On the seventh day the sea is calm, and the vessel holds fast on Mount Nisir. The man sends out a dove, a swallow, and a raven. The raven does not return. He makes an offering, and the hungry gods come to the smell. The god Enlil is angry that a man survived, but Ea tells him to punish only the guilty. Enlil then gives eternal life to the man and his wife.",
+      "passages": [
+        { "text": "O Reed-hut, O Reed-hut! Wall, wall! Hearken, O Reed-hut, consider, O Wall!", "locator": "Gilgamesh XI, lines 20-22", "translation": "R. Campbell Thompson, 1928", "rights": "public-domain", "sourceId": "gilgamesh-thompson" },
+        { "text": "the gods smelt the savour, the gods the sweet savour Smelt; (aye,) the gods did assemble like flies o’er him making the off’ring.", "locator": "Gilgamesh XI, lines 160-161", "translation": "R. Campbell Thompson, 1928", "rights": "public-domain", "sourceId": "gilgamesh-thompson" }
+      ],
+      "elements": {
+        "cause": "present | In Atrahasis, human noise disturbs the gods. In Gilgamesh XI, the gods give no clear reason.",
+        "warning": "present | Ea speaks to a reed hut",
+        "hero": "present | Uta-napishtim, or Atrahasis, with his family",
+        "vessel": "present | A great vessel, sealed with pitch and bitumen",
+        "animals": "present | Cattle, wild animals, and the seed of all life",
+        "birds": "present | A dove, a swallow, and a raven",
+        "landing": "present | Mount Nisir",
+        "sacrifice": "present | The gods smell the offering",
+        "promise": "present | Eternal life for the survivors only"
+      },
+      "note": "Tablet copies of Atrahasis date to the reign of Ammi-saduqa (1646-1626 BCE). An older Sumerian version, the Eridu Genesis, has the hero Ziusudra.",
+      "image": { "file": "flood-tablet.jpg", "alt": "A broken clay tablet with rows of small wedge-shaped signs", "caption": "The Flood Tablet: Gilgamesh, tablet XI, from the library of Ashurbanipal. British Museum.", "credit": "Wikimedia Commons, file “British Museum Flood Tablet.jpg”", "license": "CC0", "url": "https://commons.wikimedia.org/wiki/File:British_Museum_Flood_Tablet.jpg" },
+      "sourceIds": ["gilgamesh-thompson", "wiki-atrahasis", "eridu-wiki"], "status": "source-checked"
+    },
+    {
+      "id": "flood-ugarit", "traditionId": "canaanite", "title": "Flood tablets at Ugarit",
+      "date": { "earliest": -1400, "latest": -1200, "basis": "historical", "label": "c. 13th century BCE" },
+      "retelling": "No complete Canaanite flood story is known. But scribes in the city of Ugarit had copies of the Mesopotamian story. One broken tablet tells about a flood in the first person, in the voice of the survivor. Another fragment possibly describes instructions and the release of a bird. These tablets show that the story was known on the coast near Israel centuries before the final form of Genesis.",
+      "passages": [],
+      "elements": { "cause": "uncertain", "warning": "uncertain", "hero": "partial | A survivor speaks in the first person", "vessel": "uncertain", "animals": "uncertain", "birds": "partial | One fragment possibly describes a bird", "landing": "uncertain", "sacrifice": "uncertain", "promise": "uncertain" },
+      "note": "These texts are Mesopotamian in origin. They are evidence for the path of the story, not for a separate Canaanite belief.",
+      "sourceIds": ["wiki-genesis-flood", "wiki-atrahasis"], "status": "source-checked"
+    },
+    {
+      "id": "flood-genesis", "traditionId": "judaism", "title": "Noah",
+      "date": { "earliest": -900, "latest": -400, "basis": "historical", "label": "Composed c. 5th century BCE, from older sources" },
+      "retelling": "The earth is full of violence. God is sorry that he made people, and he decides to end all life with a flood. But Noah is a righteous man. God tells him to build an ark and gives him its exact measurements. Noah takes his family and pairs of all animals into the ark. The waters cover the mountains. After many months, the ark rests on the mountains of Ararat. Noah sends out a raven and then a dove. The dove returns with an olive leaf, and then it does not return. Noah builds an altar and makes an offering. God promises that a flood will never again destroy the earth, and he puts the rainbow in the clouds as the sign of this promise.",
+      "passages": [
+        { "text": "for the earth is filled with violence through them; and, behold, I will destroy them with the earth.", "locator": "Genesis 6:13", "translation": "Jewish Publication Society, 1917", "rights": "public-domain", "sourceId": "genesis-6-9-jps1917" },
+        { "text": "But the dove found no rest for the sole of her foot, and she returned unto him to the ark", "locator": "Genesis 8:9", "translation": "Jewish Publication Society, 1917", "rights": "public-domain", "sourceId": "genesis-6-9-jps1917" },
+        { "text": "I have set My bow in the cloud, and it shall be for a token of a covenant between Me and the earth.", "locator": "Genesis 9:13", "translation": "Jewish Publication Society, 1917", "rights": "public-domain", "sourceId": "genesis-6-9-jps1917" }
+      ],
+      "elements": {
+        "cause": "present | Human violence and corruption",
+        "warning": "present | God speaks to Noah directly",
+        "hero": "present | Noah and his family",
+        "vessel": "present | An ark of gopher wood, sealed with pitch",
+        "animals": "present | Pairs of all animals",
+        "birds": "present | A raven, then a dove",
+        "landing": "present | The mountains of Ararat",
+        "sacrifice": "present | God smells the sweet savour",
+        "promise": "present | A covenant with all living things"
+      },
+      "image": { "file": "noahs-ark-hicks.jpg", "alt": "A painting of pairs of animals that walk in a line into a large wooden ark", "caption": "Edward Hicks, Noah's Ark, 1846. Philadelphia Museum of Art.", "credit": "Wikimedia Commons", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:1846_Noah%27s_Ark_oil_on_canvas_66_x_76.2_cm_Philadelphia_Museum_of_Art.jpg" },
+      "sourceIds": ["genesis-6-9-jps1917", "wiki-genesis-flood", "livius-flood"], "status": "source-checked"
+    },
+    {
+      "id": "flood-christian", "traditionId": "christianity", "title": "The days of Noah",
+      "date": { "earliest": 60, "latest": 110, "basis": "historical", "label": "c. late 1st century CE" },
+      "retelling": "Christians share the story of Noah in Genesis. The New Testament gives it new meanings. In the Gospel of Matthew, Jesus compares his future return to the days of Noah: people ate, drank, and married, and they did not know until the flood came. The First Letter of Peter compares the flood to baptism, because eight people were saved through water.",
+      "passages": [
+        { "text": "As the days of Noah were, so will be the coming of the Son of Man.", "locator": "Matthew 24:37", "translation": "World English Bible", "rights": "public-domain", "sourceId": "matthew-24-web" },
+        { "text": "In it, few, that is, eight souls, were saved through water.", "locator": "1 Peter 3:20", "translation": "World English Bible", "rights": "public-domain", "sourceId": "1peter-3-web" }
+      ],
+      "elements": { "cause": "present | Disobedience", "warning": "present | God waited patiently while Noah built the ship", "hero": "present | Noah and seven others", "vessel": "present | The ship", "animals": "present | From Genesis", "birds": "present | From Genesis", "landing": "present | From Genesis", "sacrifice": "present | From Genesis", "promise": "partial | The flood becomes a symbol of baptism and judgment" },
+      "sourceIds": ["matthew-24-web", "1peter-3-web", "genesis-6-9-jps1917"], "status": "source-checked"
+    },
+    {
+      "id": "flood-gnostic", "traditionId": "gnosticism", "title": "Noah and the cloud of light",
+      "date": { "earliest": 120, "latest": 300, "basis": "historical", "label": "2nd-3rd century CE" },
+      "retelling": "The chief ruler of this world is sorry that people exist, and he plans a flood. But a light from above warns Noah, and Noah tells all people. Those who are strangers to him do not listen. The Secret Book of John says that Moses told it incorrectly: they did not hide in an ark, but in a cloud of light. Another text, The Reality of the Rulers, keeps the ark. In it, Norea, a daughter of Eve, wants to come on board. Noah refuses, and she burns the ark with her breath. He must build it a second time.",
+      "passages": [
+        { "text": "They went into a place and hid themselves in a luminous cloud.", "locator": "The Secret Book of John", "translation": "Frederik Wisse", "rights": "short-quotation", "sourceId": "gnosis-apocryphon-john" },
+        { "text": "she blew upon the ark and caused it to be consumed by fire", "locator": "The Reality of the Rulers", "translation": "Bentley Layton", "rights": "short-quotation", "sourceId": "gnosis-archons" }
+      ],
+      "elements": { "cause": "present | The false ruler wants to destroy people", "warning": "present | The light from above warns Noah", "hero": "present | Noah and many others", "vessel": "partial | A cloud of light in one text, an ark in another", "animals": "partial | Only in The Reality of the Rulers", "birds": "absent | Not in these texts", "landing": "partial | Mount Sir, only in The Reality of the Rulers", "sacrifice": "absent | Not in these texts", "promise": "absent | Not in these texts" },
+      "sourceIds": ["gnosis-apocryphon-john", "gnosis-archons", "wiki-hypostasis-archons", "wiki-apocryphon-john"], "status": "source-checked"
+    },
+    {
+      "id": "flood-quran", "traditionId": "islam", "title": "Nuh",
+      "date": { "earliest": 610, "latest": 632, "basis": "historical", "label": "early 7th century CE" },
+      "retelling": "Nuh is a prophet. Night and day he calls his people to serve God alone, but they put their fingers in their ears. God tells him to build a ship, and the leaders laugh at him as he works. When water comes out of the oven, Nuh takes pairs of animals, his household, and the few believers on board. The ship sails between waves like mountains. Nuh calls to his son, who stands apart. The son says that a mountain will save him, but a wave comes between them, and he drowns. The earth swallows its water, and the ship rests on al-Judi. Nuh asks God about his son. God answers that the son was not truly of his family, because his conduct was evil.",
+      "passages": [
+        { "text": "And it sailed with them amid waves like mountains, and Noah cried unto his son - and he was standing aloof - O my son! Come ride with us, and be not with the disbelievers.", "locator": "Qur'an 11:42", "translation": "Marmaduke Pickthall, 1930", "rights": "public-domain", "sourceId": "quran-11-pickthall" },
+        { "text": "O earth! Swallow thy water and, O sky! be cleared of clouds!", "locator": "Qur'an 11:44", "translation": "Marmaduke Pickthall, 1930", "rights": "public-domain", "sourceId": "quran-11-pickthall" }
+      ],
+      "elements": { "cause": "present | The people reject God's prophet", "warning": "present | Nuh warns his people, not only his family", "hero": "present | Nuh and the believers. One son drowns.", "vessel": "present | The ship", "animals": "present | Two of every kind", "birds": "absent | Not in this passage", "landing": "present | Al-Judi", "sacrifice": "absent | Not in this passage", "promise": "partial | Peace and blessings on Nuh and some nations after him" },
+      "sourceIds": ["quran-11-pickthall"], "status": "source-checked"
+    },
+    {
+      "id": "flood-manu", "traditionId": "hinduism", "title": "Manu and the fish",
+      "date": { "earliest": -900, "latest": -500, "basis": "historical", "label": "Shatapatha Brahmana, first millennium BCE" },
+      "retelling": "Manu washes his hands, and a small fish comes into them. The fish asks for protection and promises to save him from a flood. Manu keeps it in a jar, then in a pit, and then he takes it to the sea, because it grows very large. In the year that the fish names, the flood comes. Manu enters his ship and ties it to the horn of the fish. The fish pulls him to the northern mountain. He ties the ship to a tree and goes down as the water goes down. The flood carries away all other creatures, and Manu is alone. He makes an offering in the water. A woman comes from it, and through her he starts the human race again.",
+      "passages": [
+        { "text": "A flood will carry away all these creatures", "locator": "Shatapatha Brahmana 1.8.1.2", "translation": "Julius Eggeling, 1882", "rights": "public-domain", "sourceId": "shatapatha-eggeling" },
+        { "text": "The fish then swam up to him, and to its horn he tied the rope of the ship", "locator": "Shatapatha Brahmana 1.8.1.5", "translation": "Julius Eggeling, 1882", "rights": "public-domain", "sourceId": "shatapatha-eggeling" }
+      ],
+      "elements": { "cause": "absent | The text gives no reason", "warning": "present | The fish warns him", "hero": "present | Manu, alone", "vessel": "present | A ship", "animals": "absent | Not in this version", "birds": "absent", "landing": "present | The northern mountain", "sacrifice": "present | The offering makes a daughter", "promise": "partial | A new human race" },
+      "note": "Later texts call the fish an avatar of the god Vishnu (Matsya). Some of them add seeds and seven sages.",
+      "image": { "file": "matsya-manu.jpg", "alt": "A painting of a red boat with a king and seven sages. A large horned fish pulls the boat.", "caption": "The fish Matsya pulls the boat of Manu and the seven sages.", "credit": "Unknown artist, Wikimedia Commons", "license": "Public domain", "url": "https://commons.wikimedia.org/wiki/File:Matsya_and_Manu.jpg" },
+      "sourceIds": ["shatapatha-eggeling", "wiki-matsya"], "status": "source-checked"
+    },
+    {
+      "id": "flood-deucalion", "traditionId": "greek", "title": "Deucalion and Pyrrha",
+      "date": { "earliest": -500, "latest": 200, "basis": "historical", "label": "Known from the 5th century BCE. This text: 1st or 2nd century CE." },
+      "retelling": "Zeus decides to destroy the people of the Bronze Age. Prometheus tells his son Deucalion to build a chest and fill it with food. Deucalion and his wife Pyrrha enter it, and heavy rain floods the greater part of Greece. Only a few other people live, on the high mountains. The chest floats for nine days and nights and comes to Mount Parnassus. Deucalion makes an offering to Zeus, and Zeus lets him choose a gift. He chooses people. The two survivors throw stones over their heads. The stones of Deucalion become men, and the stones of Pyrrha become women.",
+      "passages": [
+        { "text": "But Deucalion, floating in the chest over the sea for nine days and as many nights, drifted to Parnassus, and there, when the rain ceased, he landed and sacrificed to Zeus, the god of Escape.", "locator": "Apollodorus, Library 1.7.2", "translation": "J. G. Frazer, 1921", "rights": "public-domain", "sourceId": "apollodorus-frazer" }
+      ],
+      "elements": { "cause": "partial | Zeus wants to destroy the men of the Bronze Age", "warning": "present | Prometheus gives advice", "hero": "present | Deucalion and Pyrrha", "vessel": "present | A chest", "animals": "partial | Not here. Lucian adds them later.", "birds": "partial | Not here. Plutarch adds pigeons later.", "landing": "present | Mount Parnassus", "sacrifice": "present | To Zeus, god of Escape", "promise": "partial | Zeus gives new people from stones" },
+      "sourceIds": ["apollodorus-frazer", "wiki-deucalion"], "status": "source-checked"
+    },
+    {
+      "id": "flood-yima", "traditionId": "zoroastrianism", "title": "Yima and the deadly winter",
+      "date": { "earliest": -1000, "latest": -300, "basis": "historical", "label": "Avestan text, difficult to date" },
+      "retelling": "King Yima rules a perfect world without death. The world becomes too full, and he makes the earth larger three times. Then Ahura Mazda warns him that terrible winters will come, with deadly frost and deep snow. He tells Yima to build a great enclosure, the Vara. Yima brings the seeds of the best people, animals, plants, and fires into it. He seals it with a golden ring. The people in the Vara live a happy life with their own lights.",
+      "passages": [
+        { "text": "upon the material world the evil winters are about to fall, that shall bring the fierce, deadly frost", "locator": "Vendidad 2.22", "translation": "James Darmesteter, 1880", "rights": "public-domain", "sourceId": "vendidad-2" }
+      ],
+      "elements": { "cause": "absent | The text gives no human fault", "warning": "present | Ahura Mazda warns Yima", "hero": "present | Yima", "vessel": "partial | A sealed enclosure, not a boat", "animals": "present | Seeds of people, animals, plants, and fires", "birds": "partial | Birds live in the Vara. Nobody sends them out.", "landing": "absent", "sacrifice": "absent", "promise": "partial | A happy life in the Vara" },
+      "note": "This is a winter, not a flood. The scholar Norbert Oettinger argues that it was originally a flood story. This is one theory, not a consensus.",
+      "sourceIds": ["vendidad-2", "wiki-flood"], "status": "source-checked"
+    },
+    {
+      "id": "flood-bergelmir", "traditionId": "norse", "title": "Bergelmir and the blood of Ymir",
+      "date": { "earliest": 1200, "latest": 1241, "basis": "historical", "label": "Prose Edda, early 13th century CE, from older material" },
+      "retelling": "Before the world exists, there is the giant Ymir. Odin and his brothers kill him. So much blood flows from his wounds that it drowns all the frost giants. Only Bergelmir escapes, with his wife and his household, on his vessel. The new giants come from them. Then the gods make the world from the body of Ymir: the sea from his blood, the land from his flesh, and the sky from his skull.",
+      "passages": [
+        { "text": "there gushed forth so much blood out of his wounds that with it they drowned all the race of the Rime-Giants, save that one, whom giants call Bergelmir", "locator": "Gylfaginning 7", "translation": "Arthur G. Brodeur, 1916", "rights": "public-domain", "sourceId": "prose-edda-brodeur" }
+      ],
+      "elements": { "cause": "partial | The gods kill a giant", "warning": "absent", "hero": "partial | A giant and his household, not humans", "vessel": "present | The translator says “ship”. His note says that the word literally means “mill-bench or mortar”.", "animals": "absent", "birds": "absent", "landing": "absent", "sacrifice": "absent", "promise": "absent" },
+      "note": "The author, Snorri Sturluson, was a Christian who wrote after the conversion of Iceland. It is possible that he knew the story of Noah.",
+      "sourceIds": ["prose-edda-brodeur"], "status": "source-checked"
+    },
+    {
+      "id": "flood-popol-vuh", "traditionId": "mesoamerican", "title": "The people of wood",
+      "date": { "earliest": 1550, "latest": 1701, "basis": "historical", "label": "Written c. 1550. Oldest copy c. 1701. The tradition is older." },
+      "retelling": "The creators want people who can speak and remember them. They make people from wood. These people walk and have children, but they have no hearts and no minds, and they forget their makers. The Heart of Heaven sends a great flood. A heavy resin falls from the sky, and terrible creatures attack. Even the pots, the grinding stones, and the dogs rise up and punish them for past cruelty. The wooden people try to climb the roofs and the trees, but they fall. The monkeys are what remains of them. After this, the gods make true people from corn.",
+      "passages": [],
+      "paraphraseNote": "The English translation that we checked (Goetz and Morley, 1950) can have copyright. For this reason, we give no quotation. Follow the source link to read it.",
+      "elements": { "cause": "present | The people forget their makers", "warning": "absent", "hero": "absent | Nobody is saved. Monkeys are the remains.", "vessel": "absent", "animals": "partial | Animals attack the people", "birds": "absent", "landing": "absent", "sacrifice": "absent", "promise": "partial | A better creation comes later" },
+      "note": "This text was written after the Spanish conquest. In Mesoamerican stories, the flood is one of several destructions of the world. Many modern versions contain clear Christian elements.",
+      "sourceIds": ["popol-vuh-1-3", "wiki-popol-vuh", "wiki-meso-flood"], "status": "source-checked"
+    },
+    {
+      "id": "flood-yu", "traditionId": "confucianism", "title": "Yu controls the waters",
+      "date": { "earliest": -800, "latest": -200, "basis": "historical", "label": "Shujing, first millennium BCE" },
+      "retelling": "Great waters cover the hills, and the people are lost. Gun tries to stop the water with walls, and he fails after nine years. His son Yu uses a different method. He travels everywhere, opens passages for the rivers, and makes the channels deeper, so that the water flows to the sea. He also shows the people how to find food and grow grain. His hard work makes him a model ruler.",
+      "passages": [
+        { "text": "The inundating waters seemed to assail the heavens, and in their vast extent embraced the hills and overtopped the great mounds", "locator": "Shujing, Yi and Ji", "translation": "James Legge, 1879", "rights": "public-domain", "sourceId": "shu-yi-ki" }
+      ],
+      "elements": { "cause": "absent | A natural disaster in this text", "warning": "absent", "hero": "partial | Yu is an engineer and ruler, not a survivor", "vessel": "absent", "animals": "absent", "birds": "absent", "landing": "absent", "sacrifice": "absent", "promise": "partial | Order returns through good government" },
+      "note": "The story is older than Confucianism, but the Shujing is one of its classic texts.",
+      "sourceIds": ["shu-yi-ki", "wiki-gunyu"], "status": "source-checked"
+    },
+    {
+      "id": "flood-jataka", "traditionId": "buddhism", "title": "The two carpenters",
+      "date": { "earliest": -300, "latest": 500, "basis": "historical", "label": "Jataka 466: old verses with later prose" },
+      "retelling": "A thousand families of carpenters owe money, so they leave in a ship. They find a rich island where food grows wild. After a time they become drunk and make the island dirty, and its gods are angry. The gods decide to clean the island with a great wave. A kind god warns the people. A cruel god tells them that there is no danger. The wise carpenter says: build a ship, and use it if the warning is true. The foolish carpenter laughs. The wave comes, first to the knee and then as high as seven palm trees. The five hundred families in the ship live. The other five hundred drown. The Buddha says that he was the wise carpenter in a past life.",
+      "passages": [
+        { "text": "Let us build a ship, and then if the words of the first be true, into that ship we will climb and depart", "locator": "Jataka 466", "translation": "W. H. D. Rouse, 1901", "rights": "public-domain", "sourceId": "jataka-466" }
+      ],
+      "elements": { "cause": "present | People make the island dirty", "warning": "present | One true and one false warning", "hero": "present | The wise carpenter and 500 families", "vessel": "present | A ship", "animals": "absent", "birds": "absent", "landing": "absent", "sacrifice": "absent", "promise": "absent" },
+      "note": "The flood covers one island, not the world. The lesson is about foresight and greed, not about divine judgment on humanity.",
+      "sourceIds": ["jataka-466"], "status": "source-checked"
+    }
+  ],
+  "coverage": { "egyptian": "uncertain", "jainism": "not-researched", "sikhism": "not-researched", "taoism": "not-researched" },
+  "coverageNotes": { "egyptian": "No close equivalent is known to us, but we did not confirm this in a specialist source." },
+  "path": [
+    { "date": "c. 1600 BCE", "text": "Scribes write Sumerian and Akkadian flood stories in Mesopotamia.", "confidence": "strong", "versionId": "flood-gilgamesh", "sourceIds": ["eridu-wiki", "wiki-atrahasis"] },
+    { "date": "c. 13th century BCE", "text": "Copies of the Mesopotamian story are in Ugarit, on the coast of Syria.", "confidence": "strong", "versionId": "flood-ugarit", "sourceIds": ["wiki-genesis-flood", "wiki-atrahasis"] },
+    { "date": "first millennium BCE", "text": "The writers of Genesis use the story and change its meaning.", "confidence": "strong", "versionId": "flood-genesis", "sourceIds": ["wiki-genesis-flood", "livius-flood"] },
+    { "date": "1st century CE", "text": "The first Christians receive Genesis as scripture and connect the flood with baptism.", "confidence": "strong", "versionId": "flood-christian", "sourceIds": ["1peter-3-web"] },
+    { "date": "7th century CE", "text": "The Qur'an tells the story of Nuh. Historians think that biblical stories were known in Arabia by word of mouth.", "confidence": "probable", "versionId": "flood-quran", "sourceIds": ["wiki-bible-quran", "quran-11-pickthall"] }
+  ],
+  "agree": "In most versions, a divine being warns one person, a vessel saves a few, and human life starts again. The Mesopotamian and biblical versions share many exact details: the pitch, the birds, the mountain, and the smell of the offering.",
+  "disagree": "The reason for the flood is very different. The Mesopotamian gods act for reasons that are not moral, and they regret it. In Genesis and the Qur'an, one just God judges human evil. Gnostic texts turn this around: a false ruler sends the flood, and the true God saves people. The Manu text gives no reason. The Chinese story has no chosen survivor: a good ruler solves the problem with hard work. In the Popol Vuh, no one is saved. The Zoroastrian story has a winter, not a flood.",
+  "reflection": ["Does the meaning of a story change if it came from an older story of another people?", "Which version says something true about how you see justice: the gods who regret, the God who judges, or the ruler who works?", "Why do you think that so many people tell a story about a new start after a disaster?"],
+  "sensitivity": null
+}

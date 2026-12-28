@@ -1,0 +1,26 @@
+{
+  "id": "mesopotamian", "status": "draft",
+  "summary": "This is the religion of Enki and Enlil. The peoples of Sumer, Akkad, Babylon, and Assyria honored many gods for more than three thousand years. Each city had its own chief god and a temple for that god. Their myths are among the oldest written stories in the world.",
+  "figures": [
+    { "name": "An (Anu)", "text": "The god of the sky and the father of the great gods.", "sourceIds": ["wiki-anunnaki", "wiki-enki"] },
+    { "name": "Enlil (Ellil)", "text": "The god of wind and storms, and for a long time the chief of the gods. His temple was the Ekur in Nippur. He separated heaven from earth. He also sent the flood, because people were too noisy.", "sourceIds": ["wiki-enlil"] },
+    { "name": "Enki (Ea)", "text": "The god of wisdom, crafts, magic, and the sweet water under the earth. His city was Eridu. He warned one man about the flood. One text calls Enlil his older brother.", "sourceIds": ["wiki-enki", "wiki-atrahasis"] },
+    { "name": "Ninhursag (Nintur, Mami)", "text": "The mother goddess. She takes part in the creation of people.", "sourceIds": ["wiki-atrahasis", "wiki-anunnaki"] },
+    { "name": "Marduk", "text": "The god of Babylon and a son of Enki. Later he took the place of Enlil as the chief god.", "sourceIds": ["wiki-enlil", "wiki-enki"] },
+    { "name": "The Anunnaki", "text": "A group of great gods, the children of An. They decide what happens to people. In 1976, the writer Zecharia Sitchin claimed that they were visitors from another planet. Historians reject this claim, because he translated the Sumerian texts incorrectly.", "sourceIds": ["wiki-anunnaki"] }
+  ],
+  "origin": { "status": "source-checked",
+    "tradition": [ { "text": "The poem Enuma Elish says that the gods were born from two waters that mixed. Marduk won a war against Tiamat, made the world from her body, and became king of the gods in Babylon.", "sourceIds": ["enuma-elish-king"] } ],
+    "historians": [ { "text": "The first clear evidence is from the mid-4th millennium BCE, at the time of the first writing. It shows worship of the forces of nature. In the third millennium, the gods received human forms and special functions.", "sourceIds": ["wiki-mesopotamian"] } ] },
+  "events": [
+    { "year": -3300, "label": "First written evidence", "text": "Writing starts, and the first records of worship appear.", "sourceIds": ["wiki-mesopotamian"] },
+    { "year": -2100, "label": "Ziggurat of Ur", "text": "King Ur-Nammu builds a ziggurat for the moon god Nanna.", "sourceIds": ["wiki-ziggurat"] },
+    { "year": -1640, "label": "Atrahasis", "text": "Scribes copy the story of the flood on tablets.", "sourceIds": ["wiki-atrahasis"] } ],
+  "branches": [ { "name": "Sumerian", "from": -3300, "to": -2000, "text": "City gods such as Enlil, Enki, and Inanna." }, { "name": "Babylonian", "from": -1900, "to": 100, "text": "Marduk becomes the chief god." }, { "name": "Assyrian", "from": -1900, "to": -600, "text": "Ashur is the god of the state." } ],
+  "teachings": ["People exist to serve and feed the gods.", "The gods show the future through signs in the sky and in nature.", "After death, all people go to a dark land below."],
+  "sensitivityNotes": [ { "type": "sexual-content", "reason": "This note describes a story about sexual force.", "title": "Enlil and Ninlil", "text": "In a Sumerian poem, Enlil wants the young goddess Ninlil. She refuses, but he has sex with her. The other gods arrest him and send him out of the city. She follows him to the underworld, and she gives birth to the moon god and to other gods. The poem ends with praise of Enlil. Modern readers disagree about how to understand it." } ],
+  "texts": ["Enuma Elish", "Epic of Gilgamesh", "Atrahasis", "Enki and Ninhursanga", "Enlil and Ninlil", "Descent of Ishtar"],
+  "practices": ["Daily meals for the statues of the gods", "The New Year festival", "Signs, omens, and prayers of protection"],
+  "places": ["Ur", "Nippur", "Babylon", "Uruk"],
+  "sourceIds": ["wiki-mesopotamian", "enuma-elish-king", "wiki-ziggurat", "wiki-atrahasis", "gilgamesh-thompson", "wiki-enki", "wiki-enlil", "wiki-anunnaki", "etcsl-enlil-ninlil"]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "mesoamerican", "status": "draft",
+  "summary": "The Maya, the Aztecs (Mexica), and their neighbors were different peoples with related traditions. They shared sacred calendars, a corn-centered view of life, ball courts, and temples on pyramids. Traditional Maya religion is still alive, often in close relation with Catholicism.",
+  "origin": { "status": "source-checked",
+    "tradition": [ { "text": "Maya: the Popol Vuh says that the makers and the Heart of Heaven talked together over a calm sea and said “Earth!”. After several failed attempts, they made people from corn.", "sourceIds": ["popol-vuh-1-1", "popol-vuh-1-3"] }, { "text": "Aztec: a later name for the ruined city of Teotihuacan means the place where the gods were created.", "sourceIds": ["unesco-teotihuacan"] } ],
+    "historians": [ { "text": "Traditional Maya religion has existed as a separate tradition for more than two and a half thousand years.", "sourceIds": ["wiki-maya"] }, { "text": "After the Spanish conquest, the Aztecs were forced to become Catholic. The two religions mixed, for example in the Day of the Dead.", "sourceIds": ["wiki-aztec"] } ] },
+  "events": [
+    { "year": 200, "label": "Teotihuacan", "text": "A very large city grows, with the Pyramids of the Sun and the Moon.", "sourceIds": ["unesco-teotihuacan"] },
+    { "year": 1521, "label": "Spanish conquest", "text": "Spain destroys the Aztec capital. Missionaries fight the old religion.", "sourceIds": ["wiki-aztec"] },
+    { "year": 1550, "label": "Popol Vuh", "text": "K'iche' Maya authors write their story in Latin letters.", "sourceIds": ["wiki-popol-vuh"] } ],
+  "branches": [ { "name": "Maya", "from": -500, "to": 2026, "text": "City kings, the long calendar, and living communities today." }, { "name": "Teotihuacan", "from": 1, "to": 650, "text": "The religion of the great city in central Mexico." }, { "name": "Aztec (Mexica)", "from": 1325, "to": 1521, "text": "The religion of the Aztec Empire." } ],
+  "teachings": ["The world was made and destroyed several times.", "People and gods need each other.", "Time is holy, and each day has its own power."],
+  "texts": ["Popol Vuh (K'iche' Maya)", "Dresden Codex (Maya)", "Florentine Codex (Aztec, from the colonial period)"],
+  "practices": ["Offerings of food, incense, and blood", "The ritual ball game", "Ceremonies in caves and on mountains"],
+  "places": ["Teotihuacan", "Chichen Itza", "Tikal", "Tenochtitlan (Mexico City)"],
+  "sensitivityNotes": [ { "type": "violence", "title": "Human sacrifice", "reason": "This note is about ritual killing. Some descendants object when people reduce their culture to this subject.", "text": "Archaeology and texts show that human sacrifice took place in Mesoamerica, among other peoples of the world. For the Aztecs, it repaid a debt to the gods, who gave their own blood for the world. The numbers in Spanish reports are uncertain, and the conquerors had reasons to exaggerate. We did not check a specialist source." } ],
+  "sourceIds": ["wiki-maya", "wiki-aztec", "wiki-popol-vuh", "popol-vuh-1-1", "popol-vuh-1-3", "unesco-teotihuacan"]
+}

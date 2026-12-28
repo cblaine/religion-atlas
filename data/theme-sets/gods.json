@@ -1,0 +1,98 @@
+[
+{
+  "id": "god-who-helps", "checkedDates": ["help-enki", "help-sophia"], "type": "story", "name": "The god who helps people against a stronger god", "status": "source-checked",
+  "summary": "A powerful god wants to stop or destroy people. Another god gives them a secret, a tool, or a warning.",
+  "elements": ["The power against people", "The helper", "The help", "The result"],
+  "versions": [
+    { "id": "help-enki", "traditionId": "mesopotamian", "title": "Enki and Enlil", "date": [-1800, -1600, "Atrahasis, c. 18th century BCE"],
+      "retelling": "People become many, and their noise disturbs the god Enlil. He sends a deadly sickness and later takes away food. Each time, the wise god Enki tells his priest Atrahasis how to stop it. Enlil is angry. He decides on a flood, and Enki must swear not to speak to people. So Enki speaks to the wall of a reed hut, and Atrahasis hears him. One family lives. At the end, the gods make peace, but life becomes shorter and some women have no children.",
+      "passages": [["visit his sin on the sinner Visit his guilt on the guilty", "Ea (Enki) to Enlil, Gilgamesh XI", "gilgamesh-thompson"]],
+      "elements": ["+ Enlil, the chief god", "+ Enki (in Akkadian: Ea)", "+ Secret advice, and a warning through a wall", "+ People live, but with limits"], "note": "Enlil is not evil in Mesopotamian religion. He is also the god who makes grain grow and gives kings their power. In one version of the flood, he gives the survivor eternal life.", "sourceIds": ["wiki-atrahasis", "gilgamesh-thompson", "wiki-enlil", "wiki-enki"] },
+    { "id": "help-prometheus", "traditionId": "greek", "title": "Prometheus and Zeus", "date": [-750, -650, "Hesiod, c. 700 BCE"],
+      "retelling": "Prometheus deceives Zeus, and Zeus hides fire from people. Prometheus steals it and carries it to them in a hollow plant stalk. Zeus punishes both sides. He sends Pandora to the people. He ties Prometheus with chains, and an eagle eats his liver each day. Much later, Heracles kills the eagle.",
+      "passages": [["the noble son of Iapetus stole again for men from Zeus the counsellor in a hollow fennel-stalk", "Works and Days, lines 50-52", "works-days"]],
+      "elements": ["+ Zeus, the king of the gods", "+ Prometheus, a Titan", "+ Fire", "+ The helper and the people are punished"], "note": "In another Greek text, Prometheus also tells his son Deucalion to build a chest before the flood of Zeus.", "sourceIds": ["works-days", "theogony", "apollodorus-frazer", "wiki-prometheus"] },
+    { "id": "help-noah", "traditionId": "judaism", "title": "One God who judges and saves", "date": [-900, -400, "Genesis 6-9, first millennium BCE"],
+      "retelling": "In Genesis, there is only one God. He sees the violence of people, and he is sorry that he made them. He sends the flood, but he also warns Noah and saves him. No second god is necessary. The conflict is inside God: between justice and care.",
+      "passages": [["for the earth is filled with violence through them; and, behold, I will destroy them with the earth.", "Genesis 6:13", "genesis-6-9-jps1917"]],
+      "elements": ["+ God, because of human violence", "- The same God", "+ A warning and the plan of an ark", "+ A promise: no second flood"], "sourceIds": ["genesis-6-9-jps1917", "wiki-genesis-flood"] },
+    { "id": "help-sophia", "traditionId": "gnosticism", "title": "Sophia against Yaldabaoth", "date": [120, 185, "2nd century CE"],
+      "retelling": "In Gnostic stories, the god who made this world is not the highest God. He is Yaldabaoth, an ignorant and jealous ruler. He wants people to worship only him. When they do not, he sends a flood. His mother Sophia, whose name means Wisdom, works against him. Her light saves Noah. Again and again, helpers from above come to wake the light that is in people.",
+      "passages": [["But Sophia opposed him in this point also, and Noah and his family were saved in the ark", "Irenaeus, Against Heresies 1.30.10", "irenaeus-1-30"]],
+      "elements": ["+ Yaldabaoth, the maker of this world", "+ Sophia (Wisdom)", "+ Knowledge and light", "+ People can return to the true God"], "note": "Irenaeus was an opponent of the Gnostics. But a Gnostic text, the Secret Book of John, tells nearly the same story.", "sourceIds": ["irenaeus-1-30", "gnosis-apocryphon-john", "wiki-yaldabaoth"] }
+  ],
+  "links": [
+    { "from": "help-enki", "to": "help-prometheus", "cause": "transmission", "confidence": "disputed", "same": ["A clever god helps people against the chief god", "He warns one person before a flood", "Both gods have a part in the creation of people"], "different": ["Enki and Enlil make peace", "Zeus punishes Prometheus"], "explanation": "Modern scholars often compare the two gods.", "arguments": ["For contact: some scholars argue that the Greeks gave Prometheus the character of Ea, and thus he became the helper of people.", "Against a simple copy: the theft of fire and the punishment are not in the story of Enki. Two cultures can also have a clever helper without contact."], "sourceIds": ["wiki-enki", "wiki-atrahasis", "works-days"] },
+    { "from": "help-enki", "to": "help-noah", "cause": "transmission", "confidence": "strong", "same": ["A decision to destroy all people", "A secret or private warning", "One family in a boat"], "different": ["Two gods in conflict", "One God with two concerns"], "explanation": "The flood story of Genesis uses the older Mesopotamian story. With only one God, the parts of Enlil and Enki become one part.", "sourceIds": ["wiki-genesis-flood", "wiki-atrahasis", "genesis-6-9-jps1917"] },
+    { "from": "help-noah", "to": "help-sophia", "cause": "transmission", "confidence": "strong", "same": ["Noah, the flood, and the ark"], "different": ["In Genesis, God is just", "In the Gnostic story, the sender of the flood is jealous and ignorant"], "explanation": "Gnostic writers read Genesis and told it again from the other side. They say openly that Moses did not tell it correctly.", "sourceIds": ["irenaeus-1-30", "gnosis-apocryphon-john", "genesis-6-9-jps1917"] },
+    { "from": "help-enki", "to": "help-sophia", "cause": "unknown", "confidence": "speculative", "same": ["One divine being sends the flood", "Another divine being saves people"], "different": ["Enlil and Enki are gods of the same family and rank", "Yaldabaoth is a false god, and the true God is far above him"], "explanation": "The pattern looks the same, but almost two thousand years are between the texts. We found no evidence that Gnostic writers knew Atrahasis. They could make two powers from Genesis alone.", "sourceIds": ["wiki-atrahasis", "irenaeus-1-30"], "status": "draft" }
+  ],
+  "agree": "People are weak, but they are not alone. Someone with more knowledge is on their side.",
+  "disagree": "The rank of the two powers is different. Enki and Enlil both belong to the good order of the world. Zeus stays king, and his helper suffers. For Jews, there is no second god. For Gnostics, the ruler of this world is false, and the helper comes from the true God.",
+  "reflection": ["Is it easier to believe in one God who judges and saves, or in two powers?", "When is it right to break the rule of a ruler?"]
+},
+{
+  "id": "heaven-and-earth-apart", "checkedDates": [], "type": "story", "name": "Heaven and earth move apart", "status": "source-checked",
+  "summary": "At first, sky and earth are one, or lie together. A god separates them, and there is room for life.",
+  "elements": ["Before", "Who separates them", "How", "What becomes possible"],
+  "versions": [
+    { "id": "apart-enlil", "traditionId": "mesopotamian", "title": "Enlil separates An and Ki", "date": [-2100, -1700, "Sumerian texts, c. 2000 BCE"],
+      "retelling": "In Sumerian belief, An is the sky and Ki is the earth. They cannot be separated until their son Enlil, the god of air, is born. He divides them. An takes the sky, and Enlil takes the earth. In a humorous poem, Enlil then uses a hoe to make a place where the first people grow out of the soil.",
+      "passages": [["hasten to separate heaven from earth, and hasten to separate earth from heaven", "The Song of the Hoe, lines 1-7", "etcsl-hoe"]],
+      "elements": ["+ An and Ki together", "+ Enlil, god of air", "+ He divides them", "+ People can grow from the earth"], "sourceIds": ["etcsl-hoe", "wiki-anunnaki", "wiki-enlil"] },
+    { "id": "apart-shu", "traditionId": "egyptian", "title": "Shu holds up the sky", "date": [-2400, -300, "a belief of more than two thousand years"],
+      "retelling": "Nut is the sky, and Geb is the earth. In Egypt, the sky is a woman and the earth is a man. They lie together in love. Their father Shu, the god of air, separates them and stands between them. Now there is an above and a below, light and dark, good and evil.",
+      "elements": ["+ Geb and Nut together", "+ Shu, god of air", "+ He stands between them", "+ A world with opposites, such as light and dark"], "sourceIds": ["wiki-shu"] },
+    { "id": "apart-genesis", "traditionId": "judaism", "title": "The firmament", "date": [-900, -400, "Genesis 1, first millennium BCE"],
+      "retelling": "On the second day, God speaks. A firmament, a hard dome, divides the waters above from the waters below. God calls the firmament Heaven. On the third day, the water below comes together, and dry land appears. Sky and earth are not gods here, and nobody fights.",
+      "passages": [["Let there be a firmament in the midst of the waters, and let it divide the waters from the waters.", "Genesis 1:6", "genesis-1-jps1917"]],
+      "elements": ["~ Water without a border", "+ God", "+ He speaks", "+ Dry land, plants, and living things"], "sourceIds": ["genesis-1-jps1917"] },
+    { "id": "apart-cronus", "traditionId": "greek", "title": "Cronus cuts Heaven from Earth", "date": [-750, -650, "Hesiod, c. 700 BCE"],
+      "retelling": "Heaven (Uranus) lies on Earth (Gaia), and he does not let their children come to the light. Earth makes a great sickle and asks her sons for help. Only Cronus agrees. When Heaven comes at night, Cronus cuts off his sexual parts. Giants and other beings are born from the blood. Cronus becomes the ruler, until his own son Zeus defeats him.",
+      "passages": [["And Heaven came, bringing on night and longing for love", "Theogony, lines 176-177", "theogony"]],
+      "elements": ["+ Heaven lies on Earth", "+ Cronus, their son", "+ A violent cut", "+ The children come to the light"], "sensitivity": { "type": "violence", "reason": "A son cuts the body of his father." }, "sourceIds": ["theogony", "wiki-kumarbi", "wiki-theogony"] },
+    { "id": "apart-quran", "traditionId": "islam", "title": "One piece, then parted", "date": [610, 632, "Qur'an 21, 7th century CE"],
+      "retelling": "The Qur'an asks people to think. The heavens and the earth were one piece, and God parted them. He made every living thing from water. He put firm hills in the earth and made the sky a safe roof. The verse is a sign of the power of one God, not a story about a family of gods.",
+      "passages": [["the heavens and the earth were of one piece, then We parted them", "Qur'an 21:30", "quran-21-pickthall"]],
+      "elements": ["+ One piece", "+ God", "? The verse does not explain it", "+ Living things from water"], "sourceIds": ["quran-21-pickthall"] },
+    { "id": "apart-maori", "traditionId": "maori", "title": "Rangi and Papa", "date": [1300, 1850, "oral tradition, written in the 19th century CE"],
+      "retelling": "Rangi, the sky father, and Papa, the earth mother, hold each other closely. Their sons live in the dark between them. One son wants to kill the parents. Tāne says that it is better to push them apart. The brothers try and fail. Then Tāne lies on his back and pushes with his legs. With cries of grief, the parents separate, and light comes in.",
+      "elements": ["+ A close embrace", "+ Tāne, their son", "+ He pushes with his legs", "+ Light and room to move"], "note": "There are many versions. In the Taranaki region, the sea god Tangaroa separates them.", "sourceIds": ["wiki-rangi-papa"] }
+  ],
+  "links": [
+    { "from": "apart-enlil", "to": "apart-cronus", "cause": "transmission", "confidence": "speculative", "same": ["The son of Sky and Earth separates them", "He then rules"], "different": ["No violence in the Sumerian texts", "A bloody cut in the Greek poem"], "explanation": "The Greek poem is nearer to the story of Kumarbi from Anatolia, in which a god attacks the sky god. That story has Mesopotamian names in it. The path from Sumer to Greece is thus possible, but indirect.", "sourceIds": ["wiki-kumarbi", "theogony", "etcsl-hoe"], "status": "draft" },
+    { "from": "apart-enlil", "to": "apart-shu", "cause": "unknown", "confidence": "speculative", "same": ["A god of air stands between sky and earth"], "different": ["In Sumer, the sky is male", "In Egypt, the sky is female"], "explanation": "Air is really between the sky and the ground. Two peoples can have the same idea when they look at the world.", "sourceIds": ["wiki-shu", "wiki-anunnaki"], "status": "draft" },
+    { "from": "apart-genesis", "to": "apart-quran", "cause": "transmission", "confidence": "probable", "same": ["One God makes a border between heaven and earth", "Water at the start of life"], "different": ["Genesis divides water", "The Qur'an divides one piece"], "explanation": "The Qur'an speaks to people who already know that God made heaven and earth in six days. But this image is its own.", "sourceIds": ["quran-21-pickthall", "genesis-1-jps1917"], "status": "draft" },
+    { "from": "apart-shu", "to": "apart-maori", "cause": "independent", "confidence": "strong", "same": ["Sky and earth are a pair in love", "A god must hold or push them apart"], "different": ["The father separates them in Egypt", "The son separates them in New Zealand"], "explanation": "The Māori came to New Zealand c. 1300 CE, very far from Egypt. No contact is known. The image of sky and earth as parents is common in the world.", "sourceIds": ["wiki-shu", "wiki-rangi-papa"] }
+  ],
+  "agree": "Life needs a space between above and below. Before that, everything is dark, wet, or closed.",
+  "disagree": "In Sumer, Egypt, Greece, and New Zealand, sky and earth are persons, and their separation is also a loss. In Genesis and the Qur'an, they are things that one God made. The Greek story is violent, but in Genesis a word is enough.",
+  "reflection": ["Must something break before something new can live?"]
+},
+{
+  "id": "gods-divide-the-world", "checkedDates": [], "type": "story", "name": "The gods divide the world", "status": "source-checked",
+  "summary": "The highest powers do not rule everything together. Each one receives a part of the world.",
+  "elements": ["Who divides", "The parts", "Method", "Conflict after it"],
+  "versions": [
+    { "id": "divide-enlil", "traditionId": "mesopotamian", "title": "An, Enlil, and Enki", "date": [-2100, -1600, "Sumerian and Akkadian texts, c. 2000-1700 BCE"],
+      "retelling": "A Sumerian poem remembers the first days. An takes the sky for himself, and Enlil takes the earth. The underworld goes to the goddess Ereshkigal. Enki sails there in a boat, and a storm of stones attacks him. His own home is the Abzu, the sweet water under the earth. In the Akkadian poem Atrahasis, the great gods use lots to divide the world.",
+      "passages": [["when An had taken the heavens for himself, when Enlil had taken the earth for himself", "Gilgamesh, Enkidu and the nether world, lines 1-26", "etcsl-gilgamesh-netherworld"]],
+      "elements": ["+ An, Enlil, and Enki", "+ Sky, earth, and the deep water", "+ Lots, in Atrahasis", "+ The lesser gods refuse to work"], "sourceIds": ["etcsl-gilgamesh-netherworld", "wiki-atrahasis", "wiki-enki"] },
+    { "id": "divide-iliad", "traditionId": "greek", "title": "Zeus, Poseidon, and Hades", "date": [-750, -650, "Iliad 15, c. 8th-7th century BCE"],
+      "retelling": "Zeus orders Poseidon to leave the war at Troy. Poseidon is angry. He says that three brothers divided the world with lots. He received the sea, Hades the dark land of the dead, and Zeus the sky. The earth and Olympus belong to all three. Thus Zeus must stay in his own part. But in the end, Poseidon obeys.",
+      "passages": [["Heaven and earth were divided into three parts, and each of us was to have an equal share.", "Iliad 15", "iliad-butler"]],
+      "elements": ["+ Three brothers", "+ Sky, sea, and underworld", "+ Lots", "+ Poseidon does not want to obey"], "sourceIds": ["iliad-butler"] },
+    { "id": "divide-deuteronomy", "traditionId": "judaism", "title": "The Most High and the nations", "date": [-900, -400, "Deuteronomy 32, first millennium BCE"],
+      "retelling": "A song in Deuteronomy says that the Most High gave each nation its land. The people of Israel are the part of the LORD. The usual Hebrew text says that God set the borders by the number of the children of Israel. But an older copy from the Dead Sea says “sons of God”. Then each nation has its own heavenly being.",
+      "passages": [["He set the borders of the peoples according to the number of the children of Israel", "Deuteronomy 32:8", "jps-deuteronomy-32-8-9"]],
+      "elements": ["+ The Most High", "+ The nations, not the sky and the sea", "+ He decides", "-"], "sourceIds": ["jps-deuteronomy-32-8-9", "wiki-sons-of-god"] }
+  ],
+  "links": [
+    { "from": "divide-enlil", "to": "divide-iliad", "cause": "transmission", "confidence": "probable", "same": ["Three great gods", "They use lots", "The sky, the deep, and a third part"], "different": ["Enlil receives the earth", "In Homer, the earth belongs to all three"], "explanation": "The scholar Walter Burkert argues that the Greek passage comes from the start of Atrahasis. He says that the foreign frame is still visible in the Greek text.", "sourceIds": ["wiki-atrahasis", "iliad-butler"] },
+    { "from": "divide-enlil", "to": "divide-deuteronomy", "cause": "unknown", "confidence": "speculative", "same": ["Divine beings receive parts of the world"], "different": ["The gods divide the world", "One Most High gives each part"], "explanation": "Several old Near Eastern peoples believed that each land has its own god. The song possibly uses this idea and puts the God of Israel in it.", "sourceIds": ["jps-deuteronomy-32-8-9", "wiki-sons-of-god", "etcsl-gilgamesh-netherworld"], "status": "draft" }
+  ],
+  "agree": "The world has different areas, and each one has its own power. Even gods must accept a limit.",
+  "disagree": "In Sumer and Greece, the division is between equals, or almost equals, and it can cause a fight. In Deuteronomy, one God is above all others. Later Jewish readers removed the idea of other divine beings from the verse, or explained it as angels.",
+  "reflection": ["Is power safer when it is divided?"]
+}
+]

@@ -1,0 +1,18 @@
+{
+  "id": "buddhism", "status": "draft",
+  "summary": "The Buddha taught that life contains suffering, that craving causes it, and that a path leads to its end. Buddhism does not depend on a creator god. From India it went to most of Asia and developed many schools.",
+  "origin": { "status": "source-checked",
+    "tradition": [ { "text": "Prince Gautama left his rich home, his wife, and his young son to find an answer to suffering. After years with wandering teachers and hard practice, he reached awakening by his own effort. Then he taught until his death at the age of 80.", "sourceIds": ["sep-buddha"] } ],
+    "historians": [ { "text": "Older books give the dates c. 560-480 BCE. Many scholars now think that he died around 405 BCE. He came from the Shakya clan, near the present border of India and Nepal.", "sourceIds": ["sep-buddha"] } ] },
+  "events": [
+    { "year": -430, "label": "The Buddha teaches", "text": "The Buddha teaches in northern India and starts a community of monks and nuns.", "sourceIds": ["sep-buddha"] },
+    { "year": -260, "label": "King Ashoka", "text": "A great Indian king supports Buddhism and sends teachers to other lands.", "sourceIds": [] },
+    { "year": 100, "label": "Buddhism in China", "text": "Buddhism comes to China along the Silk Road during the Han dynasty.", "sourceIds": ["wiki-chinese-buddhism"] },
+    { "year": 800, "label": "Borobudur", "text": "Builders in Java make a great Buddhist monument.", "sourceIds": ["unesco-borobudur"] } ],
+  "branches": [ { "name": "Theravada", "from": -250, "to": 2026, "text": "The “teaching of the elders”, in Sri Lanka and Southeast Asia." }, { "name": "Mahayana", "from": 1, "to": 2026, "text": "The path of the bodhisattva, for the good of all beings." }, { "name": "Vajrayana", "from": 600, "to": 2026, "text": "Uses special rituals and meditation, mostly in Tibet." }, { "name": "Chan and Zen", "from": 550, "to": 2026, "text": "Direct insight through meditation, in China and Japan." }, { "name": "Pure Land", "from": 400, "to": 2026, "text": "Trust in the Buddha Amitabha." } ],
+  "teachings": ["Four noble truths: suffering, its cause, its end, and the path.", "There is no permanent self.", "Compassion for all beings."],
+  "texts": ["Pali Canon, with the Dhammapada", "Mahayana sutras, such as the Lotus Sutra", "Tibetan Canon"],
+  "practices": ["Meditation", "Five precepts, first of all not to kill", "Gifts to monks and nuns"],
+  "places": ["Bodh Gaya", "Sarnath", "Lhasa", "Borobudur"],
+  "sourceIds": ["sep-buddha", "dhammapada-muller", "jataka-466", "wiki-chinese-buddhism", "unesco-borobudur"]
+}

@@ -1,0 +1,169 @@
+[
+{
+  "id": "miraculous-birth", "type": "story", "name": "The miraculous birth", "status": "source-checked",
+  "summary": "The birth of a holy person or a hero is not ordinary. A dream, light, gold, or a word of God is part of it.",
+  "elements": ["Mother", "How it starts", "Sign", "Who the child is"],
+  "versions": [
+    { "id": "birth-perseus", "traditionId": "greek", "title": "Danae and the gold", "date": [-750, 200, "from early Greek poetry"],
+      "retelling": "A king hears that his grandson will kill him. He locks his daughter Danae in a room of bronze. Zeus comes to her as a rain of gold, and she gives birth to Perseus. The king puts mother and child in a box and throws it into the sea. They survive, and Perseus becomes a hero.",
+      "elements": ["+ Danae", "+ Zeus as a rain of gold", "+ A prophecy", "+ A hero, son of Zeus"], "sourceIds": ["wiki-danae", "apollodorus-2"] },
+    { "id": "birth-buddha", "traditionId": "buddhism", "title": "The dream of Queen Maya", "date": [-200, 300, "art and texts, some centuries after the Buddha"],
+      "retelling": "Queen Maya dreams that a white elephant with a lotus goes around her three times and enters her side. She is pregnant for ten months of the moon. She stops in a garden and holds a branch of a tree, and her son is born. Wise men say that he will be a great king or a Buddha. She dies after seven days.",
+      "elements": ["+ Maya, a married queen", "+ A white elephant in a dream", "+ The dream itself", "+ The future Buddha"], "sourceIds": ["wiki-queen-maya"] },
+    { "id": "birth-jesus", "traditionId": "christianity", "title": "Mary and the angel", "date": [70, 100, "Matthew and Luke, late 1st century CE"],
+      "retelling": "The angel Gabriel comes to Mary, a young woman in Nazareth who will marry Joseph. He says that she will have a son, and that God will give him the throne of David. She asks how, because she has no husband. The Holy Spirit will come on her. She says yes. In Matthew, an angel tells Joseph in a dream not to be afraid.",
+      "passages": [["Behold, the servant of the Lord; let it be done to me according to your word.", "Luke 1:38", "web-luke-1-26-38"]],
+      "elements": ["+ Mary, a virgin", "+ The Holy Spirit", "+ The word of an angel", "+ The Son of God, for Christians"], "sourceIds": ["web-luke-1-26-38", "web-matthew-1-18-25", "wiki-virgin-birth"] },
+    { "id": "birth-isa", "traditionId": "islam", "title": "Maryam under the palm tree", "date": [610, 632, "Qur'an 19, 7th century CE"],
+      "retelling": "An angel in the form of a man comes to Maryam and promises a pure son. She asks how, because no man touched her. It is easy for God. Alone and in pain, she holds a palm tree. A voice tells her to eat the dates and drink from a stream. Her people accuse her, and the baby speaks from the cradle: I am the servant of God.",
+      "passages": [["He spake: Lo! I am the slave of Allah. He hath given me the Scripture and hath appointed me a Prophet", "Qur'an 19:30", "quran-19"]],
+      "elements": ["+ Maryam, a virgin", "+ The word and Spirit of God", "+ The baby speaks", "+ A prophet, but not a son of God"], "sourceIds": ["quran-19"] },
+    { "id": "birth-huitzilopochtli", "traditionId": "mesoamerican", "title": "The ball of feathers", "date": [1300, 1577, "Aztec tradition, written in the 16th century CE"],
+      "retelling": "Coatlicue sweeps the temple on Snake Mountain. A ball of feathers falls from the sky, she keeps it, and she becomes pregnant. Her daughter and four hundred sons are ashamed and want to kill her. In that moment Huitzilopochtli is born with full armor. He defeats them.",
+      "elements": ["+ Coatlicue, who has children already", "+ A ball of feathers", "-", "+ The god of the sun and war"], "sourceIds": ["wiki-huitzilopochtli"] },
+    { "id": "birth-hatshepsut", "traditionId": "egyptian", "title": "Hatshepsut, daughter of Amun", "date": [-1479, -1457, "reign of Hatshepsut, 15th century BCE"],
+      "retelling": "Hatshepsut is a woman and wants to be king. On the walls of her temple she shows how she was born. The god Amun comes to Queen Ahmose in the form of her husband. The god Khnum makes the body and the life force of the child. The goddess Heket helps at the birth. So the queen is the daughter of a god and may rule.",
+      "elements": ["+ Ahmose, the queen", "+ Amun, in the form of the king", "~ Gods form the child and help", "+ A king, with a god as father"], "sourceIds": ["wiki-hatshepsut"] },
+    { "id": "birth-isaac", "traditionId": "judaism", "title": "Isaac, the child of laughter", "date": [-900, -400, "Genesis 21, first millennium BCE"],
+      "retelling": "Sarah has no children, and she is old. God promises her a son, and she laughs. But God remembers her, and Isaac is born when Abraham is a hundred years old. His name means “he laughs”. The child has a human father. The wonder is that two old people get a child, because God said it.",
+      "passages": [["God hath made laughter for me; every one that heareth will laugh on account of me.", "Genesis 21:6", "jps-genesis-21"]],
+      "elements": ["+ Sarah, old and without children", "~ God remembers her, but Abraham is the father", "+ The promise of God", "+ The heir of the covenant"], "sourceIds": ["jps-genesis-21"] },
+    { "id": "birth-karna", "traditionId": "hinduism", "title": "Karna, son of the sun", "date": [-400, 400, "Mahabharata"],
+      "retelling": "The young princess Kunti has a gift: she can call a god. She wants to know if it is true, and she calls Surya, the sun. He gives her a son, who is born with golden earrings and armor. She has no husband, and she is afraid. She puts the baby in a basket on the river. A driver and his wife find Karna and bring him up. He becomes a great fighter against his own brothers.",
+      "elements": ["+ Kunti, not yet married", "+ The sun god comes when she calls", "+ Earrings and armor from birth", "+ A hero, son of the sun"], "sourceIds": ["wiki-karna", "wiki-miraculous-births"] },
+    { "id": "birth-mahavira", "traditionId": "jainism", "title": "Mahavira, carried to another mother", "date": [-300, 500, "Svetambara texts"],
+      "retelling": "In the texts of the Svetambara Jains, the embryo of Mahavira first grows in a woman of the Brahmin class. Then the commander of the army of Indra carries it to Queen Trishala. After the birth, the god Indra comes from heaven and washes the child with honor. Digambara Jains do not believe the story of the two mothers.",
+      "elements": ["+ Two mothers. The second is Queen Trishala.", "~ A divine being carries the embryo", "+ Indra comes to honor the child", "+ The 24th teacher of this age"], "sourceIds": ["wiki-mahavira"] },
+    { "id": "birth-zoroaster", "traditionId": "zoroastrianism", "title": "The child who laughed", "date": [-600, 1000, "Greek and Roman reports, and later Zoroastrian books"],
+      "retelling": "The birth of Zoroaster was known from the beginning of time. Other babies cry, but he laughs, and the whole world is happy with him. Demons try to kill him, and Ahura Mazda protects him. The old texts say that he had two human parents. In a later tradition, his mother Dughdova is a virgin and becomes pregnant from a ray of light.",
+      "elements": ["+ Dughdova", "~ Human parents, or a ray of light in later tradition", "+ He laughs when he is born", "+ The prophet"], "sourceIds": ["wiki-miraculous-births"] },
+    { "id": "birth-heimdall", "traditionId": "norse", "title": "Nine mothers", "date": [900, 1241, "Eddas, written in the 13th century CE"],
+      "retelling": "Heimdall, the guard of the gods, is the son of nine mothers. They are all sisters. The texts say this in a few words and do not explain how it is possible. He is called the whitest of the gods, and he has teeth of gold.",
+      "elements": ["+ Nine sisters", "? The texts do not explain it", "-", "+ The guard of the gods"], "sourceIds": ["wiki-heimdall"] }
+  ],
+  "links": [
+    { "from": "birth-jesus", "to": "birth-isa", "cause": "transmission", "confidence": "strong", "same": ["The virgin mother, the messenger, and the question how"], "different": ["In the Qur'an, Maryam is alone", "The child is a prophet and not the Son of God"], "explanation": "Muslims honor Maryam, and one sura has her name. The palm tree is also in a Christian text outside the Bible.", "sourceIds": ["quran-19", "web-luke-1-26-38"] },
+    { "from": "birth-perseus", "to": "birth-jesus", "cause": "unknown", "confidence": "disputed", "same": ["A birth without a human father"], "different": ["Zeus desires Danae and comes to her in a physical form", "Luke tells of a word and the Spirit, and Mary agrees"], "explanation": "People already debated this comparison in the ancient church.", "arguments": ["For influence: readers in the Roman world knew many sons of gods.", "Against it: the language and the images of Matthew and Luke come from the Hebrew Bible, and the idea of a god who desires a woman is absent."], "sourceIds": ["wiki-virgin-birth", "wiki-miraculous-births", "wiki-danae"] },
+    { "from": "birth-isaac", "to": "birth-jesus", "cause": "transmission", "confidence": "probable", "same": ["God promises a son who should not be possible", "The name of the child comes with the promise"], "different": ["Sarah is old, and Abraham is the father", "Mary is young and has no husband"], "explanation": "The gospels use the form of birth promises in the Hebrew Bible, but they go one step farther.", "sourceIds": ["jps-genesis-21", "web-luke-1-26-38"] },
+    { "from": "birth-buddha", "to": "birth-jesus", "cause": "independent", "confidence": "speculative", "same": ["A holy child, a sign to the mother, a prophecy"], "different": ["Maya is married, and the early texts do not call her a virgin"], "explanation": "Wonder stories about the birth of founders exist in many places. We found no accepted proof of contact in this case.", "sourceIds": ["wiki-queen-maya", "wiki-miraculous-births"] }
+  ],
+  "agree": "A great person is a gift, and not only the work of the parents. The mother is often in danger or alone.",
+  "disagree": "Only Christianity says that this birth brings God himself into the world as a man. Islam accepts the virgin birth, but not that meaning. The mother of the Buddha has a husband. The Aztec god is born to fight. Isaac has two human parents who are very old. For Hatshepsut, the story was also a political argument.",
+  "reflection": ["What do people want to say about a person when they tell such a story?", "What did the birth cost each mother?"]
+},
+{
+  "id": "temptation-of-the-holy-one", "type": "story", "name": "The holy one is tested", "status": "source-checked",
+  "summary": "Before a great work starts, an evil power offers wealth, power, or fear. The holy person says no.",
+  "elements": ["Who is tested", "Who tests", "Offer or threat", "Answer"],
+  "versions": [
+    { "id": "tempt-buddha", "traditionId": "buddhism", "title": "Mara at the Bodhi tree", "date": [-200, 500, "early verses, and full stories in later texts"],
+      "retelling": "Siddhartha sits under the tree and will not stand up before he finds the truth. Mara, the lord of desire and death, comes with his army and his three daughters. Storms and weapons change into flowers. Mara says that nobody can prove his right to sit there. He touches the ground, and the earth is his witness.",
+      "passages": [["Mara uttered fear-inspiring threats and raised a whirlwind", "Buddha, the Gospel (a modern collection)", "carus-mara"]],
+      "elements": ["+ Siddhartha", "+ Mara", "+ Desire and fear", "+ He touches the earth and stays"], "sourceIds": ["carus-mara", "wiki-mara"] },
+    { "id": "tempt-zarathustra", "traditionId": "zoroastrianism", "title": "Zarathustra and the evil spirit", "date": [-600, 300, "Vendidad 19, the date is uncertain"],
+      "retelling": "The evil spirit sends a demon to kill Zarathustra, but he says his prayer and holds large stones. Then Angra Mainyu offers a deal. Leave the good religion, and you will rule the nations. Zarathustra refuses, also if it costs his life. His weapon is the holy word.",
+      "passages": [["No! never will I renounce the good Religion of the worshippers of Mazda", "Vendidad 19.7", "vendidad-19"]],
+      "elements": ["+ Zarathustra", "+ Angra Mainyu", "+ Power over nations", "+ The holy word"], "sourceIds": ["vendidad-19"] },
+    { "id": "tempt-jesus", "traditionId": "christianity", "title": "Jesus in the desert", "date": [70, 100, "Matthew 4, late 1st century CE"],
+      "retelling": "After his baptism, Jesus fasts for forty days in the desert. The devil says: make bread from these stones. Throw yourself from the temple, because angels will hold you. Pray to me, and I will give you all kingdoms. Each time Jesus answers with a sentence from the book of Deuteronomy. The devil leaves, and angels serve him.",
+      "passages": [["Man shall not live by bread alone, but by every word that proceeds out of the mouth of God.", "Matthew 4:4", "web-matthew-4-1-11"]],
+      "elements": ["+ Jesus", "+ The devil", "+ Bread, a proof, and all kingdoms", "+ Words of scripture"], "sourceIds": ["web-matthew-4-1-11", "wiki-temptation-christ"] }
+  ],
+  "links": [
+    { "from": "tempt-zarathustra", "to": "tempt-jesus", "cause": "unknown", "confidence": "disputed", "same": ["The evil one offers rule over nations", "The answer is a holy word"], "different": ["The demon also wants to kill Zarathustra", "Jesus quotes Moses"], "explanation": "Jews lived in the Persian empire, so contact was possible.", "arguments": ["For Iranian influence: the offer of power and the strong opposition of good and evil are similar.", "Against it: Matthew builds the scene on Israel in the desert and on Deuteronomy. The date of the Persian text is uncertain."], "sourceIds": ["vendidad-19", "web-matthew-4-1-11", "wiki-temptation-christ"], "status": "draft" },
+    { "from": "tempt-buddha", "to": "tempt-jesus", "cause": "independent", "confidence": "speculative", "same": ["A lonely place, hunger or effort, three attacks", "A new teacher starts his work after it"], "different": ["Mara is the power of desire and death", "The devil is an enemy of God"], "explanation": "Some writers proposed Buddhist influence on the gospels. We did not find evidence for it in the sources that we read.", "sourceIds": ["carus-mara", "web-matthew-4-1-11"] }
+  ],
+  "agree": "A teacher must first defeat the enemy inside or outside. The largest danger is not pain, but an attractive offer.",
+  "disagree": "Jesus and Zarathustra obey God against his enemy. The Buddha does not call a god. He understands desire, and then it has no power. For Buddhists, Mara can also be a picture of our own mind.",
+  "reflection": ["Which of the offers would be hard for you to refuse?"]
+},
+{
+  "id": "wonders-of-water-and-food", "type": "story", "name": "Walk on water, feed the crowd", "status": "source-checked",
+  "summary": "A holy person walks on water, or a little food is enough for many people.",
+  "elements": ["Walks on water", "Food for many", "Purpose"],
+  "versions": [
+    { "id": "wonder-elisha", "traditionId": "judaism", "title": "Elijah and Elisha", "date": [-700, -400, "2 Kings, first millennium BCE"],
+      "retelling": "The prophet Elisha helps a poor widow. Her small bottle of oil fills all the pots that she can borrow. In a time of hunger, a man brings twenty loaves of bread. Elisha tells him to give them to a hundred men. They eat, and some bread is left. Elisha also divides the river Jordan with a cloak.",
+      "passages": [["They shall eat, and shall leave thereof", "2 Kings 4:43", "jps-ii-kings-4"]],
+      "elements": ["~ He goes through the river on dry ground", "+ Twenty loaves for a hundred men", "+ Help for the poor"], "sourceIds": ["jps-ii-kings-4", "jps-ii-kings-2"] },
+    { "id": "wonder-buddha", "traditionId": "buddhism", "title": "The powers of the Buddha, and the endless cakes", "date": [-300, 500, "discourses, and Jataka stories up to c. 5th century CE"],
+      "retelling": "Buddhist texts say that deep meditation gives special powers, such as to walk on water as if it were earth. The Buddha warns that people must not show off with them. In one story, a rich man who never gives must share his cakes. The Buddha, five hundred monks, and others eat, and the cakes do not end.",
+      "passages": [["still there seemed no end to the cakes", "Jataka 78", "jataka-78"]],
+      "elements": ["+ A power from meditation", "+ Cakes for five hundred monks", "+ A greedy man learns to give"], "sourceIds": ["wiki-buddha-miracles", "jataka-78"] },
+    { "id": "wonder-dionysus", "traditionId": "greek", "title": "The wine of Dionysus", "date": [-400, 200, "classical to Roman period"],
+      "retelling": "Dionysus is the god of wine. Greek writers tell that empty jars stood in a closed temple overnight, and that they were full of wine in the morning. In a play of Euripides, his followers hit the ground, and water, wine, and milk come out.",
+      "elements": ["-", "~ Wine from empty jars", "+ The god shows that he is near"], "sourceIds": ["wiki-cana", "wiki-dionysus"] },
+    { "id": "wonder-jesus", "traditionId": "christianity", "title": "Bread, fish, wine, and the lake", "date": [65, 110, "gospels, second half of the 1st century CE"],
+      "retelling": "A large crowd follows Jesus to an empty place. He has five loaves and two fish. He gives thanks, and five thousand men, with women and children, eat. Twelve baskets are left. That night, he walks on the lake to the boat of his students. Peter tries it too, and he sinks when he is afraid. At a wedding in Cana, he changes water into wine.",
+      "passages": [["They all ate, and were filled. They took up twelve baskets full of that which remained left over from the broken pieces.", "Matthew 14:20", "web-matthew-14-13-33"]],
+      "elements": ["+ On the lake at night", "+ Five loaves for five thousand", "+ Compassion, and a sign of who he is"], "sourceIds": ["web-matthew-14-13-33", "web-john-2-1-11"] }
+  ],
+  "links": [
+    { "from": "wonder-elisha", "to": "wonder-jesus", "cause": "transmission", "confidence": "strong", "same": ["A few loaves, a servant who doubts, bread that is left"], "different": ["A hundred men, or five thousand"], "explanation": "The gospel story has the same steps as the older one. The writers show Jesus as a prophet like Elisha, and greater.", "sourceIds": ["jps-ii-kings-4", "web-matthew-14-13-33", "wiki-feeding"] },
+    { "from": "wonder-buddha", "to": "wonder-jesus", "cause": "unknown", "confidence": "speculative", "same": ["A teacher feeds a crowd with a little food", "The power to walk on water"], "different": ["The Buddha uses the event against greed", "Jesus acts because he has pity"], "explanation": "The similarity interested scholars early. The present text of the Jataka is later than the gospels, so the direction is not clear.", "sourceIds": ["jataka-78", "wiki-buddha-miracles", "web-matthew-14-13-33"] },
+    { "from": "wonder-dionysus", "to": "wonder-jesus", "cause": "transmission", "confidence": "disputed", "same": ["A wonder with wine"], "different": ["Jesus changes water at a Jewish wedding"], "explanation": "People around Galilee could know the cult of Dionysus.", "arguments": ["For a relation: some scholars think that John knew the plays about Dionysus and answered them.", "Against it: others point to the Jewish background of John. In the prophets, wine is a sign of the time of God."], "sourceIds": ["wiki-cana", "wiki-dionysus", "web-john-2-1-11"] }
+  ],
+  "agree": "Water and hunger are old dangers. A holy person has power over them, and a gift becomes more when people share it.",
+  "disagree": "For Christians, the signs show who Jesus is. For Buddhists, such powers are possible, but they are not the goal. Dionysus gives wine to show his own power.",
+  "reflection": ["Is the miracle that bread appears, or that people share it?"]
+},
+{
+  "id": "lost-son", "type": "story", "name": "The lost son", "status": "source-checked",
+  "summary": "A son is far from his rich father and becomes poor. The father never stops his love.",
+  "elements": ["Why he leaves", "Does he know his father?", "What the father does", "Lesson"],
+  "versions": [
+    { "id": "son-luke", "traditionId": "christianity", "title": "The parable of the prodigal son", "date": [80, 100, "Luke 15, late 1st century CE"],
+      "retelling": "A young man asks for his part of the property while his father lives. He wastes it in a far country. He is hungry and feeds pigs. He goes home and wants to be a servant. His father sees him from far away, runs, and holds him. There is a feast. The older brother is angry, and the father goes out to him too.",
+      "passages": [["this, your brother, was dead, and is alive again. He was lost, and is found.", "Luke 15:32", "web-luke-15-11-32"]],
+      "elements": ["+ He wants freedom", "+ Yes", "+ He runs to him and forgives at once", "+ God is happy when a person returns"], "sourceIds": ["web-luke-15-11-32", "wiki-prodigal"] },
+    { "id": "son-lotus", "traditionId": "buddhism", "title": "The poor son in the Lotus Sutra", "date": [50, 250, "Lotus Sutra 4, c. 1st-2nd century CE"],
+      "retelling": "A son leaves his father and is away for fifty years. He is poor and looks for work. By chance he comes to the palace of his father, who is now very rich. The father knows him, but the son is afraid and runs. The father gives him simple work and puts on dirty clothes to be near him. After years, he tells all people: this is my son.",
+      "passages": [["this is my own son, by me begotten", "Lotus Sutra 4", "lotus-4"]],
+      "elements": ["? The text does not explain it", "- He is afraid of him", "+ He waits for years and prepares him", "+ The Buddha leads people step by step"], "sourceIds": ["lotus-4", "wiki-prodigal"] },
+    { "id": "son-pearl", "traditionId": "gnosticism", "title": "The Hymn of the Pearl", "date": [100, 224, "probably 2nd century CE"],
+      "retelling": "A king in the East sends his young son to Egypt. He must take a pearl from a terrible snake. The son puts on Egyptian clothes, eats the food of the land, and forgets who he is. His parents send a letter. It flies like an eagle and speaks to him: remember that you are the son of a king. He wakes, takes the pearl, and goes home. There he receives his shining robe, and it is like a mirror of himself.",
+      "passages": [["I remembered that I was a King’s son", "The Hymn of the Pearl", "gnosis-pearl"]],
+      "elements": ["- His parents send him", "- He forgets him", "+ He sends a letter that wakes him", "+ Remember who you are"], "note": "The poem is in the Acts of Thomas. It is commonly read as a Gnostic story about the soul, but it does not name any Gnostic teaching.", "sourceIds": ["gnosis-pearl", "wiki-hymn-pearl"] }
+  ],
+  "links": [
+    { "from": "son-luke", "to": "son-pearl", "cause": "unknown", "confidence": "speculative", "same": ["A son goes from his rich home to a far country", "He becomes a servant and then goes home", "He receives a robe"], "different": ["The son in Luke leaves because he wants to", "The prince has a task, and he forgets it"], "explanation": "The poem is in a Christian book, so the writer possibly knew Luke. We did not find a source that proves it.", "sourceIds": ["gnosis-pearl", "web-luke-15-11-32"], "status": "draft" },
+    { "from": "son-lotus", "to": "son-pearl", "cause": "unknown", "confidence": "speculative", "same": ["The son does not know that he is the heir", "The father uses a clever way to reach him"], "different": ["Low work for many years", "A letter that wakes him at once"], "explanation": "The two texts are from nearly the same centuries, and trade routes connected India and Syria. But we found no evidence of contact between the stories.", "sourceIds": ["gnosis-pearl", "lotus-4"], "status": "draft" },
+    { "from": "son-luke", "to": "son-lotus", "cause": "unknown", "confidence": "disputed", "same": ["A rich father, a poor son, low work, and a return"], "different": ["The son in Luke knows his guilt", "The son in the sutra does not know who he is"], "explanation": "The texts are from nearly the same time.", "arguments": ["For a relation: several scholars thought that one text influenced the other, or that both use one older story.", "Against it: the Buddhist part is too early for influence from Luke, and the lesson of each story is different."], "sourceIds": ["wiki-prodigal", "lotus-4", "web-luke-15-11-32"] }
+  ],
+  "agree": "The child is worth more than the property. The father looks for a way that the child can accept.",
+  "disagree": "In Luke, the problem is guilt, and the answer is forgiveness. In the sutra, the problem is that the son does not know his own value. The answer is patient education. In the Hymn of the Pearl, the problem is that he forgets, and the answer is a call to wake up.",
+  "reflection": ["Do you know the older brother in yourself?", "Which father is wiser?"]
+},
+{
+  "id": "good-shepherd", "type": "story", "name": "The good shepherd", "status": "source-checked",
+  "summary": "A god, a king, or a teacher takes care of people as a shepherd takes care of animals.",
+  "elements": ["Shepherd", "The flock", "What the shepherd does"],
+  "versions": [
+    { "id": "shep-dumuzi", "traditionId": "mesopotamian", "title": "Kings and gods as shepherds", "date": [-2500, -500, "third to first millennium BCE"],
+      "retelling": "The god Dumuzi is a shepherd, and in the king list he is also an early king. Kings in Mesopotamia often call themselves the shepherd of their people. The title says that the king must feed and protect the weak. It also says who has the staff in his hand.",
+      "elements": ["+ Dumuzi and the kings", "+ The people of the land", "+ He feeds and protects"], "sourceIds": ["wiki-dumuzid", "wiki-king-list"], "status": "draft" },
+    { "id": "shep-psalm", "traditionId": "judaism", "title": "Psalm 23", "date": [-900, -300, "first millennium BCE"],
+      "retelling": "The poet speaks as a sheep. God is the shepherd, and nothing is missing. He leads to green grass and quiet water. In the dark valley, his staff gives comfort. Then the picture changes: God is the host at a table, and the cup is full.",
+      "passages": [["The LORD is my shepherd; I shall not want.", "Psalm 23:1", "jps-psalms-23"]],
+      "elements": ["+ God", "+ One person who prays", "+ He leads, feeds, and protects"], "sourceIds": ["jps-psalms-23", "wiki-psalm-23"] },
+    { "id": "shep-hermes", "traditionId": "greek", "title": "Hermes with the ram", "date": [-550, 300, "statues from the archaic to the Roman period"],
+      "retelling": "Greek artists made statues of a young man with a ram on his shoulders. In one town, people said that Hermes carried a ram around the walls and stopped a plague. Early Christians used almost the same picture. For some Roman statues, nobody can say if they are Christian.",
+      "elements": ["+ Hermes", "- The ram is for sacrifice", "~ He protects the town"], "sourceIds": ["wiki-kriophoros"] },
+    { "id": "shep-krishna", "traditionId": "hinduism", "title": "Krishna, the cowherd", "date": [100, 1000, "Puranas, first millennium CE"],
+      "retelling": "Krishna grows up with people who keep cows. He plays the flute, and all come to him. When a terrible rain falls, he lifts the hill Govardhana. People and cows are safe below it. One of his names is Govinda, the friend of cows.",
+      "elements": ["+ Krishna", "+ Cows, and all who love him", "+ He protects and plays"], "sourceIds": ["wiki-krishna"] },
+    { "id": "shep-jesus", "traditionId": "christianity", "title": "I am the good shepherd", "date": [90, 110, "John 10, end of the 1st century CE"],
+      "retelling": "Jesus says that he is the good shepherd. He knows his sheep, and they know his voice. A man who works only for money runs away from the wolf. The good shepherd gives his life for the sheep. He also has other sheep that do not belong to this group.",
+      "passages": [["I am the good shepherd. The good shepherd lays down his life for the sheep.", "John 10:11", "web-john-10-1-18"]],
+      "elements": ["+ Jesus", "+ His followers, and others", "+ He dies for them"], "sourceIds": ["web-john-10-1-18", "wiki-good-shepherd"] }
+  ],
+  "links": [
+    { "from": "shep-psalm", "to": "shep-jesus", "cause": "transmission", "confidence": "strong", "same": ["A divine shepherd who leads and protects"], "different": ["The shepherd in John dies for the sheep"], "explanation": "The speech in John uses the Hebrew Bible, where God, David, and bad leaders are all shepherds.", "sourceIds": ["web-john-10-1-18", "jps-psalms-23", "wiki-good-shepherd"] },
+    { "from": "shep-hermes", "to": "shep-jesus", "cause": "transmission", "confidence": "strong", "same": ["The picture of a young man with an animal on his shoulders"], "different": ["The ram of Hermes is an offering", "The sheep of Jesus is a person who is saved"], "explanation": "This connection is about art, not about the text. Christian artists took a known picture and gave it a new meaning.", "sourceIds": ["wiki-kriophoros", "wiki-good-shepherd"] },
+    { "from": "shep-dumuzi", "to": "shep-psalm", "cause": "common-source", "confidence": "speculative", "same": ["The ruler is a shepherd"], "different": ["The psalm gives the title to God, not to a king"], "explanation": "The title was common in the ancient Near East, and David is also a shepherd who becomes king.", "sourceIds": ["wiki-dumuzid", "wiki-psalm-23"], "status": "draft" }
+  ],
+  "agree": "Power is a duty to care. The weak need a person who knows them by name.",
+  "disagree": "For kings, the title is also propaganda. For the psalm, only God earns it. In John, the shepherd dies for the flock. Krishna is not a serious guard but a child who plays.",
+  "reflection": ["Who is a good shepherd for you, and do you like to be called a sheep?"]
+}
+]

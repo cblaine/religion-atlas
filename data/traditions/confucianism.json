@@ -1,0 +1,18 @@
+{
+  "id": "confucianism", "status": "draft",
+  "summary": "Confucius taught people to become good through learning, ritual, and right relations in family and state. Scholars disagree about whether Confucianism is a religion, a philosophy, or both. It influenced China, Korea, Japan, and Vietnam for more than two thousand years.",
+  "origin": { "status": "source-checked",
+    "tradition": [ { "text": "Confucius said that he was “a transmitter and not a maker”. He did not want to start something new. He wanted to restore the good way of the ancient sage kings.", "sourceIds": ["analects-legge"] } ],
+    "historians": [ { "text": "The traditional dates of Confucius are 551-479 BCE. He lived in the state of Lu, when the power of the Zhou kings became weaker.", "sourceIds": ["sep-confucius"] } ] },
+  "events": [
+    { "year": -551, "label": "Birth of Confucius", "text": "The traditional date.", "sourceIds": ["sep-confucius"] },
+    { "year": -136, "label": "Official teaching", "text": "The Han dynasty gives the Confucian classics a central place in the state.", "sourceIds": [] },
+    { "year": 1190, "label": "Zhu Xi and the Four Books", "text": "A great Neo-Confucian teacher gives the tradition a new form.", "sourceIds": [] },
+    { "year": 1905, "label": "End of state examinations", "text": "China ends the examinations that used Confucian texts.", "sourceIds": [] } ],
+  "branches": [ { "name": "Classical", "from": -500, "to": -200, "text": "Confucius, Mencius, and Xunzi." }, { "name": "Han", "from": -200, "to": 900, "text": "The classics as state teaching." }, { "name": "Neo-Confucianism", "from": 1000, "to": 1900, "text": "An answer to Buddhism and Taoism, with new ideas about nature and mind." }, { "name": "New Confucianism", "from": 1920, "to": 2026, "text": "Confucian thought in the modern world." } ],
+  "teachings": ["Ren: humanity and kindness.", "Li: ritual and good manners shape good people.", "Respect for parents is the root of goodness."],
+  "texts": ["Analects", "Mencius", "Five Classics, with the Shujing"],
+  "practices": ["Honor for ancestors", "Study and self-improvement", "Ceremonies for Confucius"],
+  "places": ["Qufu, China", "Temple of Confucius, Beijing", "Seonggyungwan, Seoul"],
+  "sourceIds": ["sep-confucius", "analects-legge", "shu-yi-ki"]
+}

@@ -1,0 +1,172 @@
+{
+  "id": "golden-rule",
+  "type": "ethic",
+  "name": "The golden rule",
+  "summary": "Treat other people as you want them to treat you. Or: do not do to others what you do not want for yourself.",
+  "status": "source-checked",
+  "uncheckedDates": ["rule-leviticus", "rule-gospel", "rule-hadith", "rule-mahabharata", "rule-dhammapada", "rule-jain", "rule-confucius", "rule-taoism", "rule-zoroastrian", "rule-greek", "rule-havamal", "rule-sikh", "rule-thomas"],
+  "elements": [
+    { "id": "positive", "name": "Positive form (“do”)" },
+    { "id": "negative", "name": "Negative form (“do not do”)" },
+    { "id": "circle", "name": "Who is included" },
+    { "id": "summary", "name": "Called a summary of all duty" },
+    { "id": "reason", "name": "Reason given" }
+  ],
+  "versions": [
+    {
+      "id": "rule-egypt", "traditionId": "egyptian", "title": "The Eloquent Peasant and a late papyrus",
+      "date": { "earliest": -2040, "latest": -323, "basis": "historical", "label": "Story: c. 2040-1650 BCE. Papyrus: c. 664-323 BCE." },
+      "retelling": "In an Egyptian story, a poor man is robbed, and he speaks to an official about justice. He says that a person must act for the one who acts, so that this person continues to act. This is reciprocity: good deeds in exchange for good deeds. A much later papyrus has the clear negative rule.",
+      "passages": [
+        { "text": "That which you hate to be done to you, do not do to another.", "locator": "Late Period papyrus, as quoted in the reference article", "translation": "Modern translation, short quotation", "rights": "short-quotation", "sourceId": "wiki-goldrule" }
+      ],
+      "elements": { "positive": "partial | Do to the one who does", "negative": "present | In the later papyrus", "circle": "uncertain", "summary": "absent", "reason": "present | Good deeds bring good deeds" },
+      "note": "We found these texts in a reference article. We did not see the original editions.",
+      "sourceIds": ["wiki-goldrule"], "status": "source-checked"
+    },
+    {
+      "id": "rule-leviticus", "traditionId": "judaism", "title": "Leviticus and Hillel",
+      "date": { "earliest": -600, "latest": 500, "basis": "historical", "label": "Leviticus: mid-first millennium BCE. Talmud: by c. 500 CE." },
+      "retelling": "The Torah commands love for the neighbor and also for the stranger, because Israel was a stranger in Egypt. In the Talmud, a man asks the sage Shammai to teach him the full Torah while he stands on one foot. Shammai pushes him away. The man asks Hillel, and Hillel gives him one sentence. Then Hillel adds: go and study.",
+      "passages": [
+        { "text": "thou shalt love thy neighbour as thyself", "locator": "Leviticus 19:18", "translation": "Jewish Publication Society, 1917", "rights": "public-domain", "sourceId": "leviticus-19-jps1917" },
+        { "text": "The stranger that sojourneth with you shall be unto you as the home-born among you, and thou shalt love him as thyself; for ye were strangers in the land of Egypt", "locator": "Leviticus 19:34", "translation": "Jewish Publication Society, 1917", "rights": "public-domain", "sourceId": "leviticus-19-jps1917" },
+        { "text": "That which is hateful to you do not do to another; that is the entire Torah, and the rest is its interpretation. Go study.", "locator": "Babylonian Talmud, Shabbat 31a", "translation": "William Davidson Edition, Sefaria", "rights": "CC-BY-NC", "sourceId": "shabbat-31a" }
+      ],
+      "elements": { "positive": "present | Love your neighbor (Leviticus)", "negative": "present | Hillel", "circle": "present | The neighbor, and also the stranger", "summary": "present | “The entire Torah”", "reason": "present | God's command, and the memory of Egypt" },
+      "sourceIds": ["leviticus-19-jps1917", "shabbat-31a"], "status": "source-checked"
+    },
+    {
+      "id": "rule-gospel", "traditionId": "christianity", "title": "The Sermon on the Mount",
+      "date": { "earliest": 70, "latest": 100, "basis": "historical", "label": "c. late 1st century CE" },
+      "retelling": "Jesus teaches a crowd about how to live. He gives the rule in the positive form: do the good that you want for yourself. In Luke, the same words come immediately after the command to love enemies. Thus the rule does not depend on how the other person behaves.",
+      "passages": [
+        { "text": "Therefore whatever you desire for men to do to you, you shall also do to them; for this is the law and the prophets.", "locator": "Matthew 7:12", "translation": "World English Bible", "rights": "public-domain", "sourceId": "matthew-7-web" }
+      ],
+      "elements": { "positive": "present", "negative": "absent | Not in this passage", "circle": "present | All people, and enemies in Luke", "summary": "present | “The law and the prophets”", "reason": "present | God gives good things to his children" },
+      "sourceIds": ["matthew-7-web"], "status": "source-checked"
+    },
+    {
+      "id": "rule-hadith", "traditionId": "islam", "title": "The hadith of brotherhood",
+      "date": { "earliest": 610, "latest": 870, "basis": "historical", "label": "Collected by al-Bukhari, 9th century CE" },
+      "retelling": "A well-known saying of Muhammad makes this rule a part of faith itself. A person does not truly believe until that person wants for a brother the same thing that he or she wants. The checked translation puts the word “Muslim” in parentheses before “brother”. The Arabic text says only “his brother”. Readers disagree about whether the rule includes all people.",
+      "passages": [
+        { "text": "None of you will have faith till he wishes for his (Muslim) brother what he likes for himself.", "locator": "Sahih al-Bukhari 13", "translation": "Translation on sunnah.com, short quotation", "rights": "short-quotation", "sourceId": "bukhari-13" }
+      ],
+      "elements": { "positive": "present | It is about what you want for others", "negative": "absent", "circle": "uncertain | “Brother”: a believer, or every person", "summary": "partial | A condition of true faith", "reason": "present | Faith is not complete without it" },
+      "sourceIds": ["bukhari-13"], "status": "source-checked"
+    },
+    {
+      "id": "rule-mahabharata", "traditionId": "hinduism", "title": "The counsel of Brihaspati",
+      "date": { "earliest": -400, "latest": 400, "basis": "historical", "label": "Mahabharata, c. 400 BCE-400 CE" },
+      "retelling": "King Yudhishthira asks which duty is the highest: non-injury, ritual, meditation, or service. The divine teacher Brihaspati answers that universal compassion brings the highest good. A person who sees all creatures as the self finds happiness. Then he gives the rule and calls it the short form of dharma, the right way to live.",
+      "passages": [
+        { "text": "One should never do that to another which one regards as injurious to one's own self. This, in brief, is the rule of Righteousness.", "locator": "Mahabharata, Anushasana Parva 113", "translation": "Kisari Mohan Ganguli, 1883-1896", "rights": "public-domain", "sourceId": "mahabharata-13-113" }
+      ],
+      "elements": { "positive": "partial | Treat all creatures as your own self", "negative": "present", "circle": "present | All creatures", "summary": "present | “In brief, the rule of Righteousness”", "reason": "present | All creatures share one self" },
+      "sourceIds": ["mahabharata-13-113"], "status": "source-checked"
+    },
+    {
+      "id": "rule-dhammapada", "traditionId": "buddhism", "title": "All tremble at punishment",
+      "date": { "earliest": -300, "latest": -50, "basis": "historical", "label": "Dhammapada, last centuries BCE" },
+      "retelling": "This Buddhist text does not start with a command. It starts with an observation: all beings are afraid of pain and love life, and you are the same as they are. Thus a person who understands this does not kill and does not cause others to kill.",
+      "passages": [
+        { "text": "All men tremble at punishment, all men love life; remember that thou art like unto them, and do not kill, nor cause slaughter.", "locator": "Dhammapada 130", "translation": "F. Max Müller, 1881", "rights": "public-domain", "sourceId": "dhammapada-muller" }
+      ],
+      "elements": { "positive": "absent", "negative": "present | Applied to violence", "circle": "partial | Müller writes “men”. The next verses speak of “beings”.", "summary": "absent", "reason": "present | You are like them" },
+      "sourceIds": ["dhammapada-muller"], "status": "source-checked"
+    },
+    {
+      "id": "rule-jain", "traditionId": "jainism", "title": "All beings are fond of life",
+      "date": { "earliest": -400, "latest": 500, "basis": "historical", "label": "Early Jain texts, difficult to date" },
+      "retelling": "The early Jain texts apply the rule to more beings than most other traditions: people, animals, plants, and even the beings in water, earth, fire, and wind. All of them want to live. For this reason, a monk moves through the world with great care and hurts nothing.",
+      "passages": [
+        { "text": "All beings are fond of life", "locator": "Acaranga Sutra 1.2.3.4", "translation": "Hermann Jacobi, 1884", "rights": "public-domain", "sourceId": "acaranga-1-2-3" },
+        { "text": "a man should wander about treating all creatures in the world so as he himself would be treated.", "locator": "Sutrakritanga 1.11.33", "translation": "Hermann Jacobi, 1895", "rights": "public-domain", "sourceId": "sutrakritanga-1-11" }
+      ],
+      "elements": { "positive": "present | Treat creatures as you would be treated", "negative": "present | Do not injure", "circle": "present | All living beings, also plants and small beings", "summary": "partial | Non-injury is the center of the path", "reason": "present | All beings want to live, and injury binds the soul" },
+      "sourceIds": ["acaranga-1-2-3", "sutrakritanga-1-11"], "status": "source-checked"
+    },
+    {
+      "id": "rule-confucius", "traditionId": "confucianism", "title": "One word for all of life",
+      "date": { "earliest": -500, "latest": -200, "basis": "historical", "label": "Analects, last centuries BCE" },
+      "retelling": "The student Zigong asks his teacher for one word that can guide a full life. Confucius answers with “shu”, which Legge translates as “reciprocity”. Then he explains it with the rule. In Confucian thought, each relation has its own duties, so a person asks: what would I want in that person's position?",
+      "passages": [
+        { "text": "Is not RECIPROCITY such a word? What you do not want done to yourself, do not do to others.", "locator": "Analects 15.23 (15.24 in some editions)", "translation": "James Legge", "rights": "public-domain", "sourceId": "analects-legge" }
+      ],
+      "elements": { "positive": "absent | Not in this passage", "negative": "present", "circle": "present | Others in general", "summary": "present | One word for a full life", "reason": "absent | The text gives no divine reason" },
+      "sourceIds": ["analects-legge"], "status": "source-checked"
+    },
+    {
+      "id": "rule-taoism", "traditionId": "taoism", "title": "The gains of others",
+      "date": { "earliest": 1000, "latest": 1200, "basis": "historical", "label": "Taishang Ganying Pian, c. 12th century CE" },
+      "retelling": "This popular text about actions and their results describes a good person. That person feels the success and the loss of others as his own. He is kind to orphans and widows and does not hurt insects, grass, or trees. Spirits record good and bad deeds and make life longer or shorter.",
+      "passages": [
+        { "text": "to regard their gains as if they were his own, and their losses in the same way", "locator": "Taishang Ganying Pian", "translation": "James Legge, 1891", "rights": "public-domain", "sourceId": "thai-shang-legge" }
+      ],
+      "elements": { "positive": "partial | Share the joy and the loss of others", "negative": "partial | A long list of harmful acts", "circle": "present | People, insects, grass, and trees", "summary": "absent", "reason": "present | Each deed brings its result" },
+      "sourceIds": ["thai-shang-legge"], "status": "source-checked"
+    },
+    {
+      "id": "rule-zoroastrian", "traditionId": "zoroastrianism", "title": "The good nature",
+      "date": { "earliest": 600, "latest": 950, "basis": "historical", "label": "Middle Persian books, up to the 9th century CE" },
+      "retelling": "The Middle Persian books give the rule as wisdom about character. A nature is good only when it does not do to others what is not good for itself. Another book puts the rule first in a list of five accomplishments that come from religion.",
+      "passages": [
+        { "text": "that nature only is good when it shall not do unto another whatever is not good for its own self", "locator": "Dadistan-i Dinik 94.5", "translation": "E. W. West, 1882", "rights": "public-domain", "sourceId": "dadistan-94" },
+        { "text": "not to do unto others all that which is not well for one's self", "locator": "Shayast la-Shayast 13.29", "translation": "E. W. West, 1880", "rights": "public-domain", "sourceId": "shayast-13" }
+      ],
+      "elements": { "positive": "absent", "negative": "present", "circle": "present | Others in general", "summary": "partial | First of five accomplishments", "reason": "present | It shows a good nature" },
+      "sourceIds": ["dadistan-94", "shayast-13"], "status": "source-checked"
+    },
+    {
+      "id": "rule-greek", "traditionId": "greek", "title": "The speech of King Nicocles",
+      "date": { "earliest": -375, "latest": -365, "basis": "historical", "label": "Isocrates, 4th century BCE" },
+      "retelling": "The Greek teacher Isocrates writes a speech for a young king of Cyprus. The king tells his people how to behave, and he gives the negative rule. It is practical advice for a good society, not a command from a god.",
+      "passages": [
+        { "text": "Do not do to others that which angers you when they do it to you.", "locator": "Isocrates, Nicocles 61", "translation": "George Norlin, 1928", "rights": "public-domain", "sourceId": "isocrates-nicocles" }
+      ],
+      "elements": { "positive": "absent", "negative": "present", "circle": "partial | The citizens of one kingdom", "summary": "absent", "reason": "partial | Good order, and the opinion of the king" },
+      "note": "This is Greek philosophy and rhetoric. It is not a text of Greek religion.",
+      "sourceIds": ["isocrates-nicocles"], "status": "source-checked"
+    },
+    {
+      "id": "rule-havamal", "traditionId": "norse", "title": "Gifts with gifts",
+      "date": { "earliest": 900, "latest": 1270, "basis": "historical", "label": "Hávamál, written in the 13th century CE, from older verses" },
+      "retelling": "The Old Norse poem of practical wisdom does not give the golden rule. It teaches fair exchange: friends give gifts and return gifts. It also teaches a fair answer to lies. This is reciprocity between friends, and it does not include enemies.",
+      "passages": [
+        { "text": "And gifts with gifts requite;", "locator": "Hávamál 42", "translation": "Henry Adams Bellows, 1923", "rights": "public-domain", "sourceId": "havamal-bellows" }
+      ],
+      "elements": { "positive": "partial | Return gifts for gifts", "negative": "absent", "circle": "partial | Friends only", "summary": "absent", "reason": "present | Friendship lasts" },
+      "sourceIds": ["havamal-bellows"], "status": "source-checked"
+    },
+    {
+      "id": "rule-sikh", "traditionId": "sikhism", "title": "No enemy and no stranger",
+      "date": { "earliest": 1581, "latest": 1606, "basis": "historical", "label": "Guru Arjan, c. 1600 CE" },
+      "retelling": "In a short hymn, the fifth Guru says that he lost all jealousy when he found the company of holy people. Now no one is his enemy, and no one is a stranger. The reason is that the one God is present in all. The hymn does not give the rule as a command. It describes a person who does not need the rule any more.",
+      "passages": [
+        { "text": "No one is my enemy, and no one is a stranger. I get along with everyone.", "locator": "Guru Granth Sahib, page 1299", "translation": "English translation on srigranth.org", "rights": "short-quotation", "sourceId": "sggs-1299" }
+      ],
+      "elements": { "positive": "partial | A state of mind, not a command", "negative": "absent | Not in this passage", "circle": "present | Everyone", "summary": "absent", "reason": "present | The one God is in all" },
+      "note": "Popular lists call this passage the Sikh golden rule. We checked the page. The idea is near, but the rule itself is not there.",
+      "sourceIds": ["sggs-1299"], "status": "source-checked"
+    },
+    {
+      "id": "rule-thomas", "traditionId": "gnosticism", "title": "Do not do what you hate",
+      "date": { "earliest": 60, "latest": 250, "basis": "historical", "label": "Gospel of Thomas. Scholars disagree about the date." },
+      "retelling": "The students ask Jesus about fasts, prayer, gifts, and food. He does not give them rules for these things. He says: do not lie, and do not do what you hate, because nothing stays hidden from heaven. Another saying tells them to love a brother like their own soul.",
+      "passages": [
+        { "text": "Do not tell lies, and do not do what you hate", "locator": "Gospel of Thomas, saying 6", "translation": "Thomas O. Lambdin", "rights": "short-quotation", "sourceId": "gnosis-thomas" },
+        { "text": "Love your brother like your soul, guard him like the pupil of your eye.", "locator": "Gospel of Thomas, saying 25", "translation": "Thomas O. Lambdin", "rights": "short-quotation", "sourceId": "gnosis-thomas" }
+      ],
+      "elements": { "positive": "present | Love your brother like your soul", "negative": "partial | It does not say “to another”", "circle": "partial | The brother", "summary": "partial | It replaces questions about rituals", "reason": "present | Nothing is hidden from heaven" },
+      "note": "The Gospel of Thomas was found with the Gnostic books of Nag Hammadi. Scholars disagree about whether the text itself is Gnostic.",
+      "sourceIds": ["gnosis-thomas"], "status": "source-checked"
+    }
+  ],
+  "coverage": { "mesopotamian": "uncertain", "canaanite": "not-researched", "mesoamerican": "not-researched" },
+  "coverageNotes": { "mesopotamian": "We read the Sumerian Instructions of Shuruppak. They warn that a strong curse comes back to you, but they do not give the rule. We did not check other texts." },
+  "agree": "Many traditions ask the same thing: imagine yourself in the position of the other person. Hillel, Jesus, and Brihaspati all call the rule a summary of the full teaching. It is a rare example of nearly the same words across distant cultures.",
+  "disagree": "The forms are not the same. “Do not harm” asks for less than “do good”. The circle also changes: a friend, a citizen, a fellow believer, a stranger, an enemy, or every living being. The reasons differ too: God's command, one shared self, the wish of all beings to live, good character, or a good society. Popular lists often hide these differences, and some contain incorrect quotations.",
+  "reflection": ["Is it enough not to do harm, or must you also do good?", "Who is inside your own circle: friends, strangers, enemies, animals?", "If the reasons are different but the action is the same, does the reason matter?"],
+  "sensitivity": null
+}
