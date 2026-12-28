@@ -81,13 +81,27 @@ You asked for more answers in the themes.
 - **Links.** I added only four links. In each case, the later text uses the older text directly. The other new versions have no link, because I did not research a connection.
 - **Remaining places.** Most are special stories, such as the wise judge or the plagues. I did not write "absent" without a source.
 
+## Eighth request: the gaps on the Compare page
+
+You asked me to look at the Compare page, because it shows the gaps clearly.
+
+- **Result.** 141 more places have an answer: 97 new versions and 44 notes. Of 1,037 places, 326 are still "Not researched" (467 before).
+- **Reasons in the table.** A cell with "Partial", "Not found", or "Uncertain" now opens and shows the reason. Before, the reason was only on the page of the theme.
+- **Colors in the table.** "Partial" has its own color. Only an open place has the striped background.
+- **Caption.** "Not researched" now means "no checked answer yet". For some open places I searched, but I found no good source.
+- **Sources.** I added 75 sources: 54 Wikipedia articles and 21 texts of the Bible and the Qur'an. There are 34 new quotations.
+- **Links.** I added six links. In five of them, the later text names the older story directly. The link from Exodus to Revelation 16 is "probable", because Revelation does not name its source.
+- **Judge Bao** stays in the row of Chinese folk religion, because the play is there. Confucianism has only a note.
+- **Loose matches.** Some versions are near to the theme, but not the same. Examples are Jesus and the first stone (a wise judgment without two mothers) and Nezha (the dragons are partly right).
+- **Remaining places.** Most belong to the Canaanite, Jain, Sikh, Gnostic, Confucian, and Taoist rows. I did not write "absent" without a source.
+
 ## Content
 
 - **Status for each section.** The origin accounts can be source-checked while the rest of a tradition page is a draft. The page shows a label for each part.
 - **Dates from general knowledge.** Many story dates did not come from an opened source. The page shows "Date not checked".
 - **Connections without a source** always have the level "speculative" and the status "draft".
 - **Paraphrase for texts with copyright.** The Popol Vuh translation of 1950 is not quoted. The page links to it.
-- **Quotations.** A program compared all 256 quotations with the downloaded sources, word by word.
+- **Quotations.** A program compared all 290 quotations with the downloaded sources, word by word.
 - **Old translations.** Most quotations come from old public-domain translations. Some of their words are not modern.
 - **"Not researched" stays visible.** I did not fill these cells from memory.
 - **Two sources** are in the list, but no entry uses them. They have no "opened" date.
@@ -95,7 +109,7 @@ You asked for more answers in the themes.
 
 ## Data format: differences from the specification
 
-- All theme files load at the start. The river needs their dates and markers. All data files together are about 880 KB without compression.
+- All theme files load at the start. The river needs their dates and markers. All data files together are about 870 KB without compression.
 - The new themes use a short format. The README explains it.
 - The text of each short entry is in `index.json`, because one small file for each entry has no advantage.
 - Element states are short strings, such as `"present | Mount Nisir"`.

@@ -26,6 +26,17 @@
     { "id": "council-popol-vuh", "traditionId": "mesoamerican", "title": "The makers talk in the dark", "date": [1554, 1558, "Popol Vuh, 16th century CE"],
       "retelling": "At the start there is only the sky and the quiet sea. The makers Tepeu and Gucumatz meet in the dark. They talk, they think, and they agree. Then they say one word, and the earth rises. Later the gods discuss each new attempt to make people.",
       "elements": ["~ Two makers together", "+ Gods of sky and sea", "+ To make the earth and people"], "sourceIds": ["popol-vuh-1-1"] },
+    { "id": "council-elders", "traditionId": "christianity", "title": "The twenty-four elders", "date": [90, 100, "Revelation, c. 95 CE"],
+      "retelling": "John sees a throne in heaven. Around it are twenty-four other thrones, and elders with white clothes and gold crowns sit on them. They look like a council. But they do not give advice. They fall down, put their crowns before the throne, and praise God.",
+      "passages": [["On the thrones were twenty-four elders sitting, dressed in white garments, with crowns of gold on their heads.", "Revelation 4:4", "web-revelation-4-1-11"]],
+      "elements": ["+ God on the throne", "+ Twenty-four elders", "- They praise God, and they do not decide"], "sourceIds": ["web-revelation-4-1-11", "wiki-twenty-four-elders"] },
+    { "id": "council-archons", "traditionId": "gnosticism", "title": "The rulers make bad plans", "date": [150, 350, "The Reality of the Rulers"],
+      "retelling": "In this Gnostic text, the rulers of the world speak with each other before each act. They decide to put Adam to sleep. Later they decide to send a flood to destroy all people and animals. But their council is blind, and one of them warns Noah.",
+      "passages": [["Come, let us cause a deluge with our hands and obliterate all flesh, from man to beast.", "The Reality of the Rulers", "gnosis-archons"]],
+      "elements": ["~ The chief of the rulers", "+ The rulers of this world", "+ The sleep of Adam, and the flood"], "sourceIds": ["gnosis-archons"] },
+    { "id": "council-jade", "traditionId": "taoism", "title": "The government of the Jade Emperor", "date": [1000, 1600, "Chinese religion and novels, up to the 16th century CE"],
+      "retelling": "In Chinese religion, heaven is like a government, and the Jade Emperor is its ruler. In the novels, other gods bring their complaints to him. A dragon king wants to accuse the boy Nezha there. After a report of the moon goddess, he sends a marshal of heaven down to the earth.",
+      "elements": ["+ The Jade Emperor", "~ Gods with offices, such as generals", "+ He judges other gods"], "note": "He decides as an emperor. The other gods do not vote.", "sourceIds": ["wiki-jade-emperor", "wiki-nezha", "wiki-zhu-bajie"] },
     { "id": "council-norse", "traditionId": "norse", "title": "The council at the tree", "date": [900, 1270, "Eddas, written in the 13th century CE"],
       "retelling": "The Norse gods ride each day to the ash tree Yggdrasil. There they hold their court. In the poem Voluspa, the gods go to their seats and hold council about the names of night and day, about the dwarfs, and about broken promises. Human society had the same type of assembly.",
       "passages": [["Then sought the gods | their assembly-seats", "Voluspo 6", "voluspa-bellows"]],
@@ -36,7 +47,7 @@
     { "from": "council-greek", "to": "council-norse", "cause": "unknown", "confidence": "speculative", "same": ["Gods meet and argue like people"], "different": ["The Norse gods work on order against a known end"], "explanation": "Both societies used assemblies, and people often imagine heaven like their own society. A shared Indo-European pattern is also possible.", "sourceIds": ["wiki-divine-council", "voluspa-bellows"] }
   ],
   "agree": "Heaven has an order like a royal court. Important decisions need words, witnesses, and a head.",
-  "disagree": "In Babylon, Ugarit, and Greece, many gods have real power. In the Bible, one God speaks and the others lose their rank. Later Judaism, Christianity, and Islam speak about angels who serve, not about gods who vote.",
+  "disagree": "In Babylon, Ugarit, and Greece, many gods have real power. In the Bible, one God speaks and the others lose their rank. Later Judaism, Christianity, and Islam speak about angels who serve, not about gods who vote. For Gnostics, the council of the rulers is blind and makes bad plans.",
   "reflection": ["What does a picture of heaven say about the society that made it?"]
 },
 {
@@ -78,12 +89,15 @@
     { "id": "dragon-cipactli", "traditionId": "mesoamerican", "title": "The foot of Tezcatlipoca", "date": [1300, 1577, "Aztec tradition, written in the 16th century CE"],
       "retelling": "In the first water swims Cipactli, a monster that is part crocodile, part fish, and part toad. It is always hungry and has a mouth at each joint. The god Tezcatlipoca uses his own foot to bring it near, and he loses the foot. Then he and Quetzalcoatl make the earth from its body.",
       "elements": ["+ Tezcatlipoca and Quetzalcoatl", "+ Cipactli, a crocodile monster", "~ A foot, to bring it near", "+ The earth from its body"], "sourceIds": ["wiki-cipactli"] },
+    { "id": "dragon-nezha", "traditionId": "taoism", "title": "Nezha and the dragon prince", "date": [1500, 1620, "Investiture of the Gods, 16th century CE"],
+      "retelling": "The boy Nezha washes in a stream, and his magic cloth shakes the palace of the Dragon King of the East Sea. The son of the king comes to stop him, and Nezha kills him. The Dragon King wants justice. Nezha fights him too and makes him a small snake.",
+      "elements": ["+ The boy Nezha", "+ Ao Bing, and the Dragon King of the East Sea", "~ Magic things", "- New trouble, and not order"], "note": "Here the dragons are partly right: the hero starts the conflict.", "sourceIds": ["wiki-nezha"] },
     { "id": "dragon-xiangliu", "traditionId": "chinese-folk", "title": "Yu and the snake with nine heads", "date": [-400, 200, "Classic of Mountains and Seas"],
       "retelling": "Xiangliu is a poisonous snake with nine heads. He serves the water god Gonggong, who brings floods. Each place that he touches becomes a bitter swamp where nothing can live. Yu the Great, who ends the great flood, kills him. But the blood of the snake makes the ground bad, and Yu must collect the water in a pond.",
       "elements": ["+ Yu the Great, in several versions", "+ Xiangliu with nine heads", "? ", "+ The land becomes safe, after hard work"], "sourceIds": ["wiki-xiangliu"] }
   ],
-  "coverage": { "buddhism": "partial", "jainism": "partial", "gnosticism": "partial" },
-  "coverageNotes": { "buddhism": "Here the great snake is a friend. The snake king Mucalinda protects the Buddha from a storm with his hood. There is no fight.", "jainism": "Here the great snake is a friend. When an enemy sends a flood of rain, the snake god Dharanendra protects Parshvanatha with his hoods.", "gnosticism": "In the pictures of the Ophites, Leviathan lies around the world and separates it from the light above. We did not find a story of a fight." },
+  "coverage": { "buddhism": "partial", "jainism": "partial", "gnosticism": "partial", "islam": "partial" },
+  "coverageNotes": { "islam": "In the stories of the 1001 Nights, the giant snake Falak lives below the world. Only the fear of God stops it: without this fear, it could swallow all creation. Nobody fights it. This is a story, not a teaching of the Qur'an.", "buddhism": "Here the great snake is a friend. The snake king Mucalinda protects the Buddha from a storm with his hood. There is no fight.", "jainism": "Here the great snake is a friend. When an enemy sends a flood of rain, the snake god Dharanendra protects Parshvanatha with his hoods.", "gnosticism": "In the pictures of the Ophites, Leviathan lies around the world and separates it from the light above. We did not find a story of a fight." },
   "links": [
     { "from": "dragon-lotan", "to": "dragon-leviathan", "cause": "common-source", "confidence": "strong", "same": ["The same name", "The same words for the twisted snake", "Several heads"], "different": ["Baal wins a throne", "In the Bible, God has no rival"], "explanation": "The words in Isaiah 27 are very near to the text from Ugarit, which is centuries older. Both use one Canaanite tradition.", "sourceIds": ["wiki-lotan", "wiki-leviathan", "jps-isaiah-27"] },
     { "from": "dragon-leviathan", "to": "dragon-revelation", "cause": "transmission", "confidence": "strong", "same": ["A snake with several heads", "God wins at the end"], "different": ["The dragon is now Satan"], "explanation": "The writer of Revelation uses images from the Hebrew Bible on almost each page.", "sourceIds": ["web-revelation-12-1-9", "wiki-leviathan"] },
@@ -97,7 +111,7 @@
   "reflection": ["What is chaos for you, and what keeps it back?"]
 },
 {
-  "id": "fallen-star", "coverage": { "norse": "partial" }, "coverageNotes": { "norse": "Loki lives with the gods and becomes their enemy. The gods bind him below a snake with poison until the end of the world. But he does not fall from the sky." }, "type": "story", "name": "The one who falls from heaven", "status": "source-checked",
+  "id": "fallen-star", "coverage": { "norse": "partial", "mesoamerican": "partial" }, "coverageNotes": { "mesoamerican": "The Aztecs feared the Tzitzimimeh, women of the stars. At an eclipse of the sun, they could come down to the earth. At the end of this world, they would eat the last people. They come down, but nobody throws them out of heaven.", "norse": "Loki lives with the gods and becomes their enemy. The gods bind him below a snake with poison until the end of the world. But he does not fall from the sky." }, "type": "story", "name": "The one who falls from heaven", "status": "source-checked",
   "summary": "A proud being wants the highest place. He falls from the sky.",
   "elements": ["Who falls", "What he wants", "Who stops him", "After the fall"],
   "versions": [
@@ -124,6 +138,9 @@
     { "id": "fall-yaldabaoth", "traditionId": "gnosticism", "title": "The ruler in Tartaros", "date": [200, 350, "The Reality of the Rulers, 3rd century CE"],
       "retelling": "The blind chief ruler says that he is the only god. Zoe, the daughter of Wisdom, answers that he is wrong. An angel of fire comes from her breath, binds him, and throws him down below the deep. His son Sabaoth sees this and is sorry for his father's deeds. He turns to Wisdom, and she gives him the seventh heaven.",
       "elements": ["+ The chief ruler of this world", "+ To be the only god", "+ An angel of fire", "+ His son changes his mind"], "sourceIds": ["gnosis-archons"] },
+    { "id": "fall-bajie", "traditionId": "taoism", "title": "The marshal who became a pig", "date": [1500, 1600, "Journey to the West, 16th century CE"],
+      "retelling": "Tianpeng is a marshal of heaven with 80,000 sailors. At a feast he is drunk and follows the moon goddess Chang'e, who does not want him. She tells the Jade Emperor, and he must leave heaven. He is born again on earth as a monster with the body of a pig. Later he goes with a monk on a holy journey.",
+      "elements": ["+ Marshal Tianpeng, later Zhu Bajie", "- He wants the moon goddess, not the throne", "+ The Jade Emperor", "~ He becomes a pig, but he gets a new chance"], "note": "The novel mixes Taoist, Buddhist, and folk ideas.", "sourceIds": ["wiki-zhu-bajie"] },
     { "id": "fall-iblis", "traditionId": "islam", "title": "Iblis does not bow", "date": [610, 632, "Qur'an 7, 7th century CE"],
       "retelling": "God makes Adam from clay and commands all angels to bow. Iblis refuses: I am better than he is, because you made me from fire. God sends him down, because he has no right to be proud there. Iblis asks for time until the last day, and God gives it. He promises to lead people away from God.",
       "passages": [["I am better than him. Thou createdst me of fire while him Thou didst create of mud.", "Qur'an 7:12", "quran-7"]],
@@ -139,7 +156,7 @@
   "reflection": ["Is Iblis only proud, or also hurt?", "Which place do you want that is too high?"]
 },
 {
-  "id": "hymn-to-the-sun", "type": "story", "name": "The hymn to the light", "status": "source-checked",
+  "id": "hymn-to-the-sun", "coverage": { "buddhism": "partial", "sikhism": "partial" }, "coverageNotes": { "buddhism": "The name of the Buddha Amitabha means Limitless Light, and his light shines on all beings. Many Buddhists repeat his name. But this is not a hymn to the sun.", "sikhism": "At the temple of Puri, Guru Nanak sang an arti, a hymn that usually goes with lamps before an image. We did not check the text of the hymn in a source." }, "type": "story", "name": "The hymn to the light", "status": "source-checked",
   "summary": "Poets praise the sun, or the God who made it, because all living things depend on light.",
   "elements": ["Who is praised", "Night", "Living things", "Is the sun a god?"],
   "versions": [
@@ -165,6 +182,17 @@
     { "id": "hymn-tonatiuh", "traditionId": "mesoamerican", "title": "Tonatiuh, the fifth sun", "date": [1300, 1521, "Aztec period, until 1521 CE"],
       "retelling": "For the Aztecs, the sun of our age is Tonatiuh. Four other suns came before him, and each one ended. The gods gave their lives so that he could move. The Aztecs believed that he needs human blood to go on. So thanks for the sun was here also a heavy duty.",
       "elements": ["+ Tonatiuh", "? ", "+ All life needs him", "+ Yes, a god who needs food"], "sourceIds": ["wiki-tonatiuh"] },
+    { "id": "hymn-francis", "traditionId": "christianity", "title": "Brother Sun", "date": [1224, 1226, "Francis of Assisi, 1224-1226 CE"],
+      "retelling": "Francis is ill when he makes most of this song. He praises God through all creatures. The sun is his brother, who brings the day and is a sign of God. The moon, the stars, water, and the earth are also his family. Shortly before his death, he adds a verse about Sister Death.",
+      "elements": ["+ God, through Brother Sun", "~ Sister Moon and the stars", "+ All creatures are one family", "- A creature, and a sign of God"], "sourceIds": ["wiki-canticle-sun"] },
+    { "id": "hymn-helios", "traditionId": "greek", "title": "The sun who sees all", "date": [-750, -650, "Iliad"],
+      "retelling": "Before a fight between two men, King Agamemnon lifts his hands and prays. He calls Zeus, and then the sun, the earth, and the rivers. They must be witnesses of the oath. For the Greeks, Helios goes across the sky each day and sees everything. Thus nobody can hide a lie from him.",
+      "passages": [["thou oh Sun, that seest and givest ear to all things", "Iliad 3", "iliad-butler"]],
+      "elements": ["+ The sun, together with Zeus and the earth", "? ", "- The prayer is about an oath", "+ Yes, the god Helios"], "sourceIds": ["iliad-butler", "wiki-helios"] },
+    { "id": "hymn-shams", "traditionId": "islam", "title": "By the sun and his brightness", "date": [610, 622, "Qur'an 91, early 7th century CE"],
+      "retelling": "The sura of the Sun starts with oaths. It names the sun, the moon that follows, the day, the night, the sky, and the earth. Then it speaks about the soul. God showed it what is wrong and what is right. The person who keeps the soul clean is successful.",
+      "passages": [["By the sun and his brightness", "Qur'an 91:1", "quran-91"]],
+      "elements": ["~ God, who made the sky", "+ The night, which covers the light", "- ", "- No, a sign of God"], "sourceIds": ["quran-91"] },
     { "id": "hymn-gayatri", "traditionId": "hinduism", "title": "The Gayatri", "date": [-1500, -1000, "Rigveda 3.62.10, second millennium BCE"],
       "retelling": "One short verse of the Rigveda is spoken each day by millions of Hindus. It asks for the light of Savitar, the god who gives motion and life, like the sun. The person asks that this light will move their thoughts. Here the light outside becomes a light inside.",
       "passages": [["May we attain that excellent glory of Savitar the God: So May he stimulate our prayers.", "Rig Veda 3.62.10", "rigveda-3-62"]],
@@ -175,7 +203,7 @@
     { "from": "hymn-psalm104", "to": "hymn-gayatri", "cause": "independent", "confidence": "probable", "same": ["Praise for light and its source"], "different": ["A long view of nature", "One prayer for the mind"], "explanation": "Each culture that lives with the sun can find these words. No contact is necessary.", "sourceIds": ["jps-psalms-104", "rigveda-3-62"] }
   ],
   "agree": "Life depends on light. Thanks is the correct answer to the morning.",
-  "disagree": "For Akhenaten, the sun is god. For the psalm, the sun is a creature. For Mesopotamia, the sun is a judge. The Gayatri asks for light in the mind. The Aztecs believed that the sun also needs something from people.",
+  "disagree": "For Akhenaten, the sun is god. For the psalm, the sun is a creature. For Francis, it is a brother, and for the Qur'an, it is a sign of God. For Mesopotamia, the sun is a judge. The Gayatri asks for light in the mind. The Aztecs believed that the sun also needs something from people.",
   "reflection": ["What do you say, or think, when the day starts?"]
 }
 ]

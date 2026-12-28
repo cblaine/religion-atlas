@@ -1,6 +1,6 @@
 [
 {
-  "id": "animal-that-speaks", "checkedDates": ["speak-cow"], "type": "story", "name": "The animal that speaks", "status": "source-checked",
+  "id": "animal-that-speaks", "coverage": { "buddhism": "partial" }, "coverageNotes": { "buddhism": "In some Jataka stories, the Buddha was an animal in an earlier life. One of these stories is about a turtle that cannot stop talking. These are fables: the speech of an animal is not a sudden wonder, as in the story of Balaam." }, "checkedDates": ["speak-cow"], "type": "story", "name": "The animal that speaks", "status": "source-checked",
   "summary": "An animal gets a human voice. It warns a person who does not see the danger.",
   "elements": ["Animal", "Who gives the voice", "Message"],
   "versions": [
@@ -28,12 +28,26 @@
       "retelling": "The gods make people from wood, but these people do not think and do not honor their makers. A flood comes. Then the dogs, the hens, and even the stones for corn speak. They say: you hurt us, and now we will hurt you. The wooden people run away. The monkeys are their children.",
       "passages": [["Very badly have you treated us, and you have bitten us.", "Popol Vuh, summary by Lewis Spence", "popol-vuh-spence"]],
       "elements": ["+ Dogs and hens, and also stones", "? ", "+ An accusation"], "sourceIds": ["popol-vuh-spence"] },
+    { "id": "speak-peter", "traditionId": "christianity", "title": "The donkey as an example", "date": [80, 150, "2 Peter, c. 100-150 CE"],
+      "retelling": "The second letter of Peter warns against false teachers who want money. It compares them with the prophet Balaam. An animal without speech had to stop him, because it understood more than the prophet.",
+      "passages": [["A mute donkey spoke with a man’s voice and stopped the madness of the prophet.", "2 Peter 2:16", "web-2-peter-2-4-16"]],
+      "elements": ["+ A donkey", "? ", "+ Stop: the way is wrong"], "sourceIds": ["web-2-peter-2-4-16"] },
+    { "id": "speak-geush", "traditionId": "zoroastrianism", "title": "The lament of the cow", "date": [-1500, -1000, "Yasna 29, one of the Gathas"],
+      "retelling": "In one of the oldest Zoroastrian poems, the soul of the cow speaks to the divine beings. She suffers, and she asks for a savior. The poem speaks for all animals that need a good shepherd.",
+      "elements": ["+ The soul of the cow", "- She speaks as a divine being", "~ A call for help, not a warning"], "sourceIds": ["wiki-geush-urvan"] },
+    { "id": "speak-hamsa", "traditionId": "hinduism", "title": "The swan of Nala and Damayanti", "date": [-400, 400, "Mahabharata"],
+      "retelling": "A divine swan tells Princess Damayanti about King Nala and his good character. She falls in love with a man whom she never saw. Later, gods come to her wedding feast in the form of Nala, but she chooses the real one.",
+      "elements": ["+ A swan", "~ It is a divine bird", "- It speaks about love, and it does not warn"], "sourceIds": ["wiki-damayanti"] },
+    { "id": "speak-gongye", "traditionId": "confucianism", "title": "The man who understood birds", "date": [200, 900, "later legend about a student of Confucius"],
+      "retelling": "Gongye Chang is a student of Confucius and later his son-in-law. In a legend, he hears birds speak about the place of a dead body. He tells people, and they think that he is the murderer. In prison he shows that he really understands birds, and he becomes free.",
+      "elements": ["+ Birds", "- The birds do not speak as people do: he understands them", "~ Where a dead man lies"], "note": "The Analects only say that he was in prison and that he was innocent.", "sourceIds": ["wiki-gongye-chang"] },
     { "id": "speak-horse", "traditionId": "greek", "title": "The horse of Achilles", "date": [-750, -650, "Iliad, book 19"],
       "retelling": "Achilles goes back to the war after the death of his friend Patroclus. He tells his horses to bring him home alive. The horse Xanthus bows his head and answers. The horses will save him now, but his day of death is near, and it is not their fault. The Furies stop his voice. Achilles says that he already knows it.",
       "passages": [["we will indeed save you now, but the day of your death is near", "Iliad 19", "iliad-butler"]],
       "elements": ["+ A horse", "+ The goddess Hera", "+ You will die soon"], "sourceIds": ["iliad-butler", "wiki-xanthus"] }
   ],
   "links": [
+    { "from": "speak-donkey", "to": "speak-peter", "cause": "transmission", "confidence": "strong", "same": ["Balaam, and the donkey that stops him"], "different": ["In 2 Peter, Balaam is an example of greed and false teaching"], "explanation": "The letter names Balaam directly and uses his story as a warning.", "sourceIds": ["web-2-peter-2-4-16", "jps-numbers-22"] },
     { "from": "speak-donkey", "to": "speak-horse", "cause": "independent", "confidence": "speculative", "same": ["An animal on the road gets a voice from a god", "It speaks about death and says that it is not guilty"], "different": ["Balaam is blind to the danger", "Achilles knows his fate"], "explanation": "The scenes are similar, but the motif is common in stories. We found no evidence of contact.", "sourceIds": ["jps-numbers-22", "iliad-butler"] },
     { "from": "speak-cow", "to": "speak-donkey", "cause": "unknown", "confidence": "speculative", "same": ["A work animal sees a danger before the man does"], "different": ["Magic knowledge, or an act of God", "Balaam is a comic figure"], "explanation": "Both stories come from neighbor regions, but the similarity is general.", "sourceIds": ["petrie-2", "jps-numbers-22"] }
   ],
@@ -42,7 +56,7 @@
   "reflection": ["Whose warning do you not hear?"]
 },
 {
-  "id": "sun-stands-still", "type": "story", "name": "The sun must wait", "status": "source-checked",
+  "id": "sun-stands-still", "coverage": { "christianity": "partial" }, "coverageNotes": { "christianity": "In three gospels, the sky becomes dark for about three hours in the daytime when Jesus is on the cross. This is a sign in the sky, but no leader asks for it, and no battle occurs." }, "type": "story", "name": "The sun must wait", "status": "source-checked",
   "summary": "In a battle, a leader asks a god to change the length of the day.",
   "elements": ["Who asks", "What the sky does", "Purpose"],
   "sensitivity": { "type": "violence", "reason": "These are stories of war. The book of Joshua also describes the killing of whole towns." },
@@ -70,7 +84,7 @@
   "reflection": ["Do gods take sides in a war?"]
 },
 {
-  "id": "strong-hero", "type": "story", "name": "The strongest man", "status": "source-checked",
+  "id": "strong-hero", "coverage": { "canaanite": "partial" }, "coverageNotes": { "canaanite": "The Greeks said that Melqart, the god of the city of Tyre, was their Heracles. An axe and a lion are his signs. A late text says that fire burned him in Tyre. We found no Phoenician story of his deeds." }, "type": "story", "name": "The strongest man", "status": "source-checked",
   "summary": "A man with the power of many kills a lion and defeats armies. But he has one weak point, and it is often love.",
   "elements": ["Source of strength", "Fight with a lion or monster", "Weak point", "Death"],
   "sensitivity": { "type": "violence", "reason": "The story of Samson ends with the death of a large crowd and of Samson himself." },
@@ -91,6 +105,18 @@
     { "id": "strong-rostam", "traditionId": "zoroastrianism", "title": "Rostam and his horse", "date": [977, 1010, "Shahnameh. Older stories exist from the 7th century CE."],
       "retelling": "Rostam is the greatest hero of Iran. With his horse Rakhsh, he does seven great works and kills the White Demon. No enemy can win against him. But his half-brother makes a plan. Rostam falls into a pit full of poisoned spears and dies there.",
       "elements": ["~ Strong from childhood", "+ Seven works, and the White Demon", "- Only a trick can kill him", "+ His half-brother betrays him"], "note": "The Shahnameh is an Iranian epic from the Islamic period. It keeps many older stories.", "sourceIds": ["wiki-rostam"] },
+    { "id": "strong-christopher", "traditionId": "christianity", "title": "Christopher, the giant at the river", "date": [600, 1270, "medieval legend"],
+      "retelling": "Christopher is a very large and strong man. He carries people across a dangerous river to serve Christ. One day he carries a child, and the child becomes as heavy as lead. The child says that he is Christ, who made the whole world. Later, Christopher dies as a martyr.",
+      "elements": ["~ His giant size", "- He fights only the river", "- ", "+ He dies for his faith"], "sourceIds": ["wiki-christopher"] },
+    { "id": "strong-ali", "traditionId": "islam", "title": "Ali and the door of Khaybar", "date": [628, 900, "stories about 628 CE"],
+      "retelling": "In the battle of Khaybar, Ali loses his shield. In some Shia sources, he picks up a door and uses it as a shield. Later he puts it down as a bridge, and his army goes over it into the fortress. For many Muslims, Ali is a model of courage.",
+      "elements": ["? ", "- He fights soldiers, not a monster", "- ", "? "], "sourceIds": ["wiki-khaybar"] },
+    { "id": "strong-vajrapani", "traditionId": "buddhism", "title": "Vajrapani, the guard of the Buddha", "date": [100, 500, "art and texts, 2nd century CE and later"],
+      "retelling": "Vajrapani protects the Buddha with a magic weapon, the vajra. He can shake mountains with it. When Devadatta throws a large rock at the Buddha, Vajrapani breaks the rock. Artists in Gandhara showed him as the Greek hero Heracles, with strong muscles and a club.",
+      "elements": ["+ The vajra", "~ He breaks a rock", "- ", "- "], "sourceIds": ["wiki-vajrapani"] },
+    { "id": "strong-deep-singh", "traditionId": "sikhism", "title": "Baba Deep Singh", "date": [1757, 1800, "tradition about 1757 CE"],
+      "retelling": "In 1757, Baba Deep Singh leads an army to defend the Golden Temple. He is about 75 years old. In a popular story, an enemy cuts off his head, but he fights on, with the head in one hand and the sword in the other. He dies only when he reaches Amritsar.",
+      "elements": ["~ His faith and his promise", "- He fights an army", "- ", "+ He dies in the holy city"], "note": "Another account says that he had a deadly wound, but not that he lost his head.", "sensitivity": { "type": "violence", "reason": "The story describes a man who loses his head in a battle." }, "sourceIds": ["wiki-deep-singh"] },
     { "id": "strong-heracles", "traditionId": "greek", "title": "Heracles", "date": [-750, 200, "from the 8th century BCE"],
       "retelling": "Heracles is the son of Zeus and a human woman. As a baby, he kills two snakes. In madness he kills his own children, and he must do twelve labors. The first is a lion with a skin that no weapon can cut. His wife gives him a shirt with poison, because she thinks it is a love charm. He burns himself, and the gods take him to Olympus.",
       "elements": ["+ His father is Zeus", "+ The lion of Nemea", "+ His wife and a poisoned shirt", "~ He becomes a god"], "note": "Another Greek story also has the motif of the hair. A purple lock protects King Nisos, and his daughter Scylla betrays him for love.", "sourceIds": ["wiki-heracles", "apollodorus-2", "wiki-nisos"] }
@@ -128,6 +154,15 @@
     { "id": "giant-vucub", "traditionId": "mesoamerican", "title": "The bird who wanted to be the sun", "date": [-300, 1558, "old images, and the Popol Vuh, 16th century CE"],
       "retelling": "Before our world, a great bird demon, Vucub Caquix, says that he is the sun and the moon. The Hero Twins do not accept his pride. One of them shoots him from his tree with a blowgun, but the bird tears off his arm. Then the twins take his teeth and his eyes with a trick, and he loses his power.",
       "elements": ["~ A proud bird demon", "+ Two young twins", "+ A blowgun", "+ A clever trick against pride"], "sourceIds": ["wiki-vucub", "wiki-hero-twins"] },
+    { "id": "giant-bakasura", "traditionId": "hinduism", "title": "Bhima and the eater of people", "date": [-400, 400, "Mahabharata"],
+      "retelling": "The demon Bakasura lives near a town. Each week, the people must send him a cart of food, and he also eats the driver. Now it is the turn of a poor Brahmin family. Kunti sends her son Bhima with the cart, and Bhima kills the demon.",
+      "elements": ["+ Bakasura", "- Bhima is also very strong", "? ", "+ Strength, and pity for a family"], "sourceIds": ["wiki-bakasura"] },
+    { "id": "giant-white-div", "traditionId": "zoroastrianism", "title": "Rostam and the White Demon", "date": [977, 1010, "Shahnameh, c. 1000 CE"],
+      "retelling": "The White Demon is a huge being who knows magic. He makes the king and his men blind and puts them in a prison. Rostam goes through seven tests to reach him, and he kills him. The blood of the demon gives the king his sight again.",
+      "elements": ["+ The White Demon, chief of the demons", "- Rostam is the strongest hero", "? ", "? "], "note": "A Muslim poet wrote this epic from old Iranian stories.", "sourceIds": ["wiki-div-sepid"] },
+    { "id": "giant-elephant", "traditionId": "sikhism", "title": "One man against an elephant", "date": [1700, 1750, "about 1700 CE"],
+      "retelling": "The Mughal army attacks the fort of Lohgarh. The soldiers make an elephant drunk and send it against the Sikhs. Bachittar Singh goes out alone, and he defeats the animal.",
+      "elements": ["~ A drunk war elephant", "+ Bachittar Singh, alone", "? ", "+ Courage"], "sourceIds": ["wiki-bachittar"] },
     { "id": "giant-hrungnir", "traditionId": "norse", "title": "Thor and Hrungnir", "date": [900, 1241, "Prose Edda, early 13th century CE"],
       "retelling": "The giant Hrungnir drinks too much in Asgard and says that he will destroy it. He and Thor agree on a fight. The giant has a heart and a head of stone, and his weapon is a hone. Thor throws his hammer. The hammer breaks the hone and the skull of the giant. A piece of the hone stays in the head of Thor.",
       "elements": ["+ Hrungnir", "- Thor is the strongest god", "+ A hammer against a hone", "+ Strength"], "sourceIds": ["skaldskaparmal"] }
@@ -142,7 +177,7 @@
   "reflection": ["What giant do all people around you fear?"]
 },
 {
-  "id": "wise-judge", "checkedDates": ["judge-chalk"], "type": "story", "name": "The wise judge and the two mothers", "status": "source-checked",
+  "id": "wise-judge", "coverage": { "canaanite": "partial", "norse": "partial", "egyptian": "partial", "hinduism": "partial", "confucianism": "partial" }, "coverageNotes": { "confucianism": "Bao Zheng was an honest official of the 11th century CE who also punished powerful families. He became the model of a good judge. The story of the two mothers is in a later play: see The Chalk Circle.", "canaanite": "In the Tale of Aqhat, Danel sits at the city gate and judges the case of the widow and the fatherless. The text tells no test.", "norse": "Forseti is the god of justice. All who come to his court with a conflict go away in peace. We found no story of a test.", "egyptian": "In the Eloquent Peasant, a poor man loses his donkeys and his goods to a dishonest man. He asks a high official again and again for justice, with beautiful words. The story has no two mothers.", "hinduism": "In an Indian story collection, King Bhoja finds the throne of the just King Vikramaditya. Thirty-two statues tell him stories to show that he is not yet good enough to judge there." }, "checkedDates": ["judge-chalk"], "type": "story", "name": "The wise judge and the two mothers", "status": "source-checked",
   "summary": "Two women say that a child is theirs. The judge makes a cruel test, and the true mother shows herself.",
   "elements": ["Judge", "The false mother", "Test", "How the judge knows"],
   "sensitivity": { "type": "violence", "reason": "A judge says that he will hurt a child. The child is not killed." },
@@ -155,6 +190,14 @@
       "retelling": "A mother washes at a pool. A female goblin takes her baby and says that it is hers. The wise Mahosadha, the Buddha in an earlier life, draws a line. He tells the two to pull the child. The child cries, and the mother lets go and weeps. He asks the people whose heart is soft for a child. Then he sends the goblin away.",
       "passages": [["the child is hers who can pull it over", "Jataka 546", "jataka-546"]],
       "elements": ["+ Mahosadha", "+ A goblin who wants to eat the child", "+ A line on the ground", "+ The mother lets go"], "sourceIds": ["jataka-546", "wiki-judgment-solomon"] },
+    { "id": "judge-john", "traditionId": "christianity", "title": "The first stone", "date": [90, 400, "John 8. The oldest copies do not have this story."],
+      "retelling": "Men bring a woman to Jesus. They say that she slept with a man who is not her husband, and that the law tells them to stone her. Jesus writes on the ground. Then he gives his answer, and they go away one by one. He does not condemn her, but he tells her not to sin again.",
+      "passages": [["He who is without sin among you, let him throw the first stone at her.", "John 8:7", "web-john-8-1-11"]],
+      "elements": ["+ Jesus", "- ", "~ He tests the accusers", "- "], "note": "This is a wise judgment, but it has no two mothers and no child.", "sourceIds": ["web-john-8-1-11"] },
+    { "id": "judge-dawud", "traditionId": "islam", "title": "David, Solomon, and the sheep", "date": [610, 632, "Qur'an, 7th century CE"],
+      "retelling": "At night, the sheep of some people go into a field and eat the plants. David and Solomon must judge the case. The Qur'an says that God made Solomon understand it. It also says that both had wisdom and knowledge.",
+      "passages": [["And We made Solomon to understand (the case); and unto each of them We gave judgment and knowledge.", "Qur'an 21:79", "quran-21"]],
+      "elements": ["+ David and Solomon", "- ", "- ", "+ God gives him understanding"], "note": "The case is about a field, not about a child.", "sourceIds": ["quran-21"] },
     { "id": "judge-chalk", "traditionId": "chinese-folk", "title": "The Chalk Circle", "date": [1259, 1368, "Yuan dynasty play"],
       "retelling": "A rich man dies. His first wife wants his property and says that the child of the second wife is hers. Judge Bao draws a circle with chalk and puts the child in it. The women must pull. The true mother does not pull hard, because she does not want to hurt him. Judge Bao understands.",
       "elements": ["+ Judge Bao", "+ A wife who wants the property", "+ A circle of chalk", "+ The mother does not pull"], "sourceIds": ["wiki-chalk-circle", "wiki-judgment-solomon"] }
@@ -164,11 +207,11 @@
     { "from": "judge-solomon", "to": "judge-mahosadha", "cause": "unknown", "confidence": "disputed", "same": ["Two women, one child, a cruel test, love that lets go"], "different": ["A sword, or a pull", "The false mother is a goblin"], "explanation": "The core is the same, and scholars know many versions.", "arguments": ["For one origin: Hermann Gunkel thought that such a fine motif was not invented several times.", "Against a clear path: the known Indian versions are written later than the Bible, and nobody can find the source."], "sourceIds": ["wiki-judgment-solomon", "jataka-546"] }
   ],
   "agree": "Love wants the life of the child more than the right to have it. A good judge knows people, not only laws.",
-  "disagree": "Solomon shows that God gave wisdom to a king. Mahosadha shows the wisdom of the future Buddha. The Chinese play is about corrupt courts and one honest judge.",
+  "disagree": "Solomon shows that God gave wisdom to a king. Mahosadha shows the wisdom of the future Buddha. The Chinese play is about corrupt courts and one honest judge. In the gospel of John, Jesus judges the accusers and lets the woman go.",
   "reflection": ["When was it love to let go?"]
 },
 {
-  "id": "ascent-to-heaven", "checkedDates": ["up-viraf"], "type": "story", "name": "Taken up to heaven", "status": "source-checked",
+  "id": "ascent-to-heaven", "coverage": { "jainism": "partial", "norse": "partial" }, "coverageNotes": { "jainism": "In Jain teaching, a free soul goes to the top of the universe, Siddhashila, and stays there forever. But this occurs after the last death, not in a living body.", "norse": "Valhalla is the hall of warriors who died in battle. They go there after death, not alive." }, "checkedDates": ["up-viraf"], "type": "story", "name": "Taken up to heaven", "status": "source-checked",
   "summary": "A person goes to heaven alive, stays there, or comes back with a message.",
   "elements": ["Who", "How", "Does the person die first?", "Does the person return?"],
   "versions": [
@@ -240,11 +283,16 @@
       "retelling": "Yunus runs away to a full ship. They draw lots, and he loses. The fish swallows him, and he is guilty. If he had not praised God, he would stay in its belly until the last day. God puts him on an empty beach, sick, and lets a plant grow over him. Then he goes to a hundred thousand people, and they believe.",
       "passages": [["And the fish swallowed him while he was blameworthy", "Qur'an 37:142", "quran-37"]],
       "elements": ["+ He runs away", "- The text does not say it", "+ He praises God", "+ The people believe"], "sourceIds": ["quran-37"] },
+    { "id": "fish-sign", "traditionId": "christianity", "title": "The sign of Jonah", "date": [80, 90, "Matthew, c. 80-90 CE"],
+      "retelling": "People ask Jesus for a sign. He says that they will get only the sign of Jonah. Jonah was three days in the fish, and the Son of Man will be three days in the earth. For Christians, the old story thus speaks about the death and resurrection of Jesus.",
+      "passages": [["as Jonah was three days and three nights in the belly of the whale", "Matthew 12:40", "web-matthew-12-38-41"]],
+      "elements": ["? ", "+ Three days and three nights", "- ", "~ An image of the resurrection"], "sourceIds": ["web-matthew-12-38-41"] },
     { "id": "fish-matsyendra", "traditionId": "hinduism", "title": "Matsyendranatha, the student in the fish", "date": [900, 1400, "legends about a teacher of c. 10th century CE"],
       "retelling": "Parents throw a baby into the ocean, because he was born under bad stars. A fish swallows him and swims to the bottom of the sea. There the god Shiva teaches the secrets of yoga to his wife Parvati. The child hears all of it and practices for twelve years. He comes out as a master.",
       "elements": ["+ Bad stars at his birth", "+ Twelve years", "+ He learns yoga", "+ He becomes a great teacher"], "sourceIds": ["wiki-matsya-myth"] }
   ],
   "links": [
+    { "from": "fish-jonah", "to": "fish-sign", "cause": "transmission", "confidence": "strong", "same": ["Jonah, the fish, and three days and three nights"], "different": ["In Matthew, the story points to the death and resurrection of Jesus"], "explanation": "Jesus names Jonah directly. Matthew thus uses the old story as a sign.", "sourceIds": ["web-matthew-12-38-41", "jps-jonah-1-2"] },
     { "from": "fish-jonah", "to": "fish-yunus", "cause": "transmission", "confidence": "strong", "same": ["The same prophet, ship, lots, and fish"], "different": ["The Qur'an does not show him angry at God's mercy here"], "explanation": "The Qur'an refers to the known story in a few sentences.", "sourceIds": ["quran-37", "jps-jonah-1-2"] },
     { "from": "fish-jonah", "to": "fish-heracles", "cause": "unknown", "confidence": "speculative", "same": ["A sea monster, and three days inside"], "different": ["Jonah prays, and Heracles fights"], "explanation": "The three days appear only in late Greek texts. It is possible that a writer added them under the influence of Jonah.", "sourceIds": ["wiki-hesione", "wiki-jonah"], "status": "draft" },
     { "from": "fish-jonah", "to": "fish-matsyendra", "cause": "independent", "confidence": "speculative", "same": ["A man in a fish becomes a teacher"], "different": ["Punishment and prayer, or a school of yoga"], "explanation": "Reference works name the two stories together. We found no evidence of contact.", "sourceIds": ["wiki-matsya-myth", "wiki-jonah"] }

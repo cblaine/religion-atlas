@@ -3,7 +3,8 @@
 
 const JPS = 'english%7CThe%20Holy%20Scriptures:%20A%20New%20Translation%20(JPS%201917)';
 // The names of the books in the addresses of ebible.org. Add a code here before you use a new book.
-const WEB_CODES = { Matthew: 'MAT', Mark: 'MRK', Luke: 'LUK', John: 'JHN', Acts: 'ACT', '1 Corinthians': '1CO', Hebrews: 'HEB', James: 'JAS', Revelation: 'REV' };
+const WEB_CODES = { Matthew: 'MAT', Mark: 'MRK', Luke: 'LUK', John: 'JHN', Acts: 'ACT', '1 Corinthians': '1CO', Hebrews: 'HEB', James: 'JAS', Revelation: 'REV',
+  Romans: 'ROM', '1 John': '1JN', '1 Peter': '1PE', '2 Peter': '2PE' };
 
 export function expandSources(sources, sets) {
   const out = [...sources];

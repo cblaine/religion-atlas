@@ -1,6 +1,6 @@
 [
 {
-  "id": "miraculous-birth", "coverage": { "canaanite": "partial", "confucianism": "partial" }, "coverageNotes": { "canaanite": "In texts from Ugarit, Danel and King Kirta have no son, and the god El promises them children. The birth itself is normal.", "confucianism": "In a legend, a qilin, a holy animal, came before the birth of Confucius. We did not research the full story of his birth." }, "type": "story", "name": "The miraculous birth", "status": "source-checked",
+  "id": "miraculous-birth", "coverage": { "canaanite": "partial", "confucianism": "partial", "mesopotamian": "partial" }, "coverageNotes": { "mesopotamian": "King Eannatum of Lagash writes that the goddess Ninhursag feeds him with her milk. This makes the king holy, but the text tells no story of his birth.", "canaanite": "In texts from Ugarit, Danel and King Kirta have no son, and the god El promises them children. The birth itself is normal.", "confucianism": "In a legend, a qilin, a holy animal, came before the birth of Confucius. We did not research the full story of his birth." }, "type": "story", "name": "The miraculous birth", "status": "source-checked",
   "summary": "The birth of a holy person or a hero is not ordinary. A dream, light, gold, or a word of God is part of it.",
   "elements": ["Mother", "How it starts", "Sign", "Who the child is"],
   "versions": [
@@ -37,6 +37,12 @@
     { "id": "birth-zoroaster", "traditionId": "zoroastrianism", "title": "The child who laughed", "date": [-600, 1000, "Greek and Roman reports, and later Zoroastrian books"],
       "retelling": "The birth of Zoroaster was known from the beginning of time. Other babies cry, but he laughs, and the whole world is happy with him. Demons try to kill him, and Ahura Mazda protects him. The old texts say that he had two human parents. In a later tradition, his mother Dughdova is a virgin and becomes pregnant from a ray of light.",
       "elements": ["+ Dughdova", "~ Human parents, or a ray of light in later tradition", "+ He laughs when he is born", "+ The prophet"], "sourceIds": ["wiki-miraculous-births"] },
+    { "id": "birth-laozi", "traditionId": "taoism", "title": "Sixty-two years before birth", "date": [200, 900, "Taoist legends, long after the time of Laozi"],
+      "retelling": "In Taoist myths, the mother of Laozi looks at a falling star and becomes pregnant. The child stays in her for sixty-two years. She leans on a plum tree when he is born. He is already an old man with a gray beard and long ears, the signs of wisdom and long life.",
+      "elements": ["+ She has no husband in the story", "+ A falling star", "+ A gray beard and long ears", "+ The teacher Laozi, later a god"], "sourceIds": ["wiki-laozi"] },
+    { "id": "birth-thirteen", "traditionId": "gnosticism", "title": "Thirteen stories about one birth", "date": [100, 350, "Apocalypse of Adam"],
+      "retelling": "A teacher of knowledge comes to save people. The kingdoms of the world tell different stories about his birth. One says that he came from a virgin. One says that he was a drop from heaven that fell into the sea. One says that his mother desired flowers. The text shows that they do not really know him.",
+      "elements": ["~ Different in each story", "~ A spirit, a virgin, a drop from heaven, or flowers", "? ", "+ The one who brings knowledge"], "sourceIds": ["wiki-apocalypse-adam"] },
     { "id": "birth-heimdall", "traditionId": "norse", "title": "Nine mothers", "date": [900, 1241, "Eddas, written in the 13th century CE"],
       "retelling": "Heimdall, the guard of the gods, is the son of nine mothers. They are all sisters. The texts say this in a few words and do not explain how it is possible. He is called the whitest of the gods, and he has teeth of gold.",
       "elements": ["+ Nine sisters", "? The texts do not explain it", "-", "+ The guard of the gods"], "sourceIds": ["wiki-heimdall"] }
@@ -79,6 +85,15 @@
     { "id": "tempt-heracles", "traditionId": "greek", "title": "Heracles at the crossroads", "date": [-420, -360, "Prodicus, in a text of Xenophon"],
       "retelling": "The young Heracles sits at a place where two roads meet. Two women come to him. Vice promises a pleasant and easy life. Virtue promises a hard life, but with honor. He must choose his road. This is a lesson of a teacher and not an old myth. Later writers and painters loved it.",
       "elements": ["+ The young Heracles", "+ A woman with the name Vice", "+ An easy life", "~ He must choose"], "sourceIds": ["wiki-heracles-crossroads"] },
+    { "id": "tempt-abraham", "traditionId": "judaism", "title": "Satan protests against Abraham", "date": [400, 1000, "rabbinic legends, first millennium CE"],
+      "retelling": "Genesis says only that God tested Abraham. Jewish legends add a reason. Satan protests: Abraham gave a feast, but he gave no offering to God. God then wants to show the world that Abraham is true to him. Abraham is ready to give his son Isaac, and God stops him.",
+      "elements": ["+ Abraham", "~ God, after a protest of Satan", "- A hard command, not an offer", "+ He obeys"], "sourceIds": ["wiki-binding-isaac"] },
+    { "id": "tempt-liuxia", "traditionId": "confucianism", "title": "The good name of Liuxia Hui", "date": [-720, -621, "stories about an official of the 7th century BCE"],
+      "retelling": "Liuxia Hui is an official in the state of Lu, and people praise his virtue. In a story, a woman sits on his lap. Nobody thinks anything bad about him, because everybody knows his character.",
+      "elements": ["+ Liuxia Hui", "- No enemy", "~ A woman sits on his lap", "+ He does nothing wrong"], "sourceIds": ["wiki-liuxia-hui"] },
+    { "id": "tempt-quetzalcoatl", "traditionId": "mesoamerican", "title": "Quetzalcoatl and the pulque", "date": [1500, 1600, "Codex Chimalpopoca, 16th century CE"],
+      "retelling": "Quetzalcoatl is a priest and ruler with strict duties. Tezcatlipoca makes him drink pulque, a strong drink. Quetzalcoatl becomes drunk and forgets his duties together with his sister, who is also a priest. The next morning he is ashamed, and he burns himself.",
+      "elements": ["+ Quetzalcoatl", "+ Tezcatlipoca", "~ A strong drink", "- He falls, and he feels shame"], "sourceIds": ["wiki-quetzalcoatl"] },
     { "id": "tempt-jesus", "traditionId": "christianity", "title": "Jesus in the desert", "date": [70, 100, "Matthew 4, late 1st century CE"],
       "retelling": "After his baptism, Jesus fasts for forty days in the desert. The devil says: make bread from these stones. Throw yourself from the temple, because angels will hold you. Pray to me, and I will give you all kingdoms. Each time Jesus answers with a sentence from the book of Deuteronomy. The devil leaves, and angels serve him.",
       "passages": [["Man shall not live by bread alone, but by every word that proceeds out of the mouth of God.", "Matthew 4:4", "web-matthew-4-1-11"]],
@@ -93,7 +108,7 @@
   "reflection": ["Which of the offers would be hard for you to refuse?"]
 },
 {
-  "id": "wonders-of-water-and-food", "coverage": { "confucianism": "absent" }, "coverageNotes": { "confucianism": "The Analects (7.20) say that Confucius did not speak about extraordinary things and spiritual beings." }, "type": "story", "name": "Walk on water, feed the crowd", "status": "source-checked",
+  "id": "wonders-of-water-and-food", "coverage": { "confucianism": "absent", "sikhism": "partial" }, "coverageNotes": { "sikhism": "At Hasan Abdal in Pakistan, there is a spring and a large rock. Sikhs believe that the mark in the rock is the hand of Guru Nanak. This is a wonder at a spring, but nobody walks on water and no food becomes more.", "confucianism": "The Analects (7.20) say that Confucius did not speak about extraordinary things and spiritual beings." }, "type": "story", "name": "Walk on water, feed the crowd", "status": "source-checked",
   "summary": "A holy person walks on water, or a little food is enough for many people.",
   "elements": ["Walks on water", "Food for many", "Purpose"],
   "versions": [
@@ -120,6 +135,9 @@
     { "id": "wonder-eight", "traditionId": "taoism", "title": "The Eight Immortals cross the sea", "date": [1300, 1600, "stories of the Yuan and Ming dynasties"],
       "retelling": "The Eight Immortals come to the sea. They could go over it on their clouds. But one of them has a better idea: each one must use a different power. So each immortal goes over the water with a special thing. A Chinese saying comes from this story. It is about people who all show what they can do.",
       "elements": ["~ They cross the sea with special things", "- No", "~ To show their different powers"], "sourceIds": ["wiki-eight-immortals"] },
+    { "id": "wonder-blood-moon", "traditionId": "mesoamerican", "title": "One maize plant fills the net", "date": [1550, 1701, "Popol Vuh, written c. 1550. The tradition is older."],
+      "retelling": "Blood Moon comes from the underworld and is pregnant with the Hero Twins. Their grandmother does not believe her. She must bring a large net full of maize, but in the garden there is only one plant. She calls the guardians of food, and the plant gives enough ears to fill the net.",
+      "elements": ["- ", "+ One plant fills a large net", "~ To show that she tells the truth"], "sourceIds": ["wiki-hero-twins"] },
     { "id": "wonder-jesus", "traditionId": "christianity", "title": "Bread, fish, wine, and the lake", "date": [65, 110, "gospels, second half of the 1st century CE"],
       "retelling": "A large crowd follows Jesus to an empty place. He has five loaves and two fish. He gives thanks, and five thousand men, with women and children, eat. Twelve baskets are left. That night, he walks on the lake to the boat of his students. Peter tries it too, and he sinks when he is afraid. At a wedding in Cana, he changes water into wine.",
       "passages": [["They all ate, and were filled. They took up twelve baskets full of that which remained left over from the broken pieces.", "Matthew 14:20", "web-matthew-14-13-33"]],
@@ -135,7 +153,7 @@
   "reflection": ["Is the miracle that bread appears, or that people share it?"]
 },
 {
-  "id": "lost-son", "type": "story", "name": "The lost son", "status": "source-checked",
+  "id": "lost-son", "coverage": { "hinduism": "partial" }, "coverageNotes": { "hinduism": "The Brahmin Ajamila lives a bad life for many years. When he dies, he calls his youngest son, Narayana. This is also a name of Vishnu, and thus the messengers of Vishnu save him. He is a lost man who finds mercy, but no father waits for him." }, "type": "story", "name": "The lost son", "status": "source-checked",
   "summary": "A son is far from his rich father and becomes poor. The father never stops his love.",
   "elements": ["Why he leaves", "Does he know his father?", "What the father does", "Lesson"],
   "versions": [
@@ -147,6 +165,10 @@
       "retelling": "A son leaves his father and is away for fifty years. He is poor and looks for work. By chance he comes to the palace of his father, who is now very rich. The father knows him, but the son is afraid and runs. The father gives him simple work and puts on dirty clothes to be near him. After years, he tells all people: this is my son.",
       "passages": [["this is my own son, by me begotten", "Lotus Sutra 4", "lotus-4"]],
       "elements": ["? The text does not explain it", "- He is afraid of him", "+ He waits for years and prepares him", "+ The Buddha leads people step by step"], "sourceIds": ["lotus-4", "wiki-prodigal"] },
+    { "id": "son-ephraim", "traditionId": "judaism", "title": "Ephraim, the dear son", "date": [-600, -500, "Jeremiah 31, 6th century BCE"],
+      "retelling": "Jeremiah speaks to a people in exile. He calls them Ephraim and lets them speak as one son. The son regrets what he did when he was young, and he is ashamed. God answers as a father: each time I speak of him, I remember him. I will have mercy on him.",
+      "passages": [["Is Ephraim a darling son unto Me?", "Jeremiah 31:20", "jps-jeremiah-31"]],
+      "elements": ["~ He did wrong, and enemies took him away", "+ He says: You are the LORD my God", "+ He remembers him and has mercy", "+ Regret, and a way back"], "note": "The numbers of the verses are different in some Bibles.", "sourceIds": ["jps-jeremiah-31"] },
     { "id": "son-pearl", "traditionId": "gnosticism", "title": "The Hymn of the Pearl", "date": [100, 224, "probably 2nd century CE"],
       "retelling": "A king in the East sends his young son to Egypt. He must take a pearl from a terrible snake. The son puts on Egyptian clothes, eats the food of the land, and forgets who he is. His parents send a letter. It flies like an eagle and speaks to him: remember that you are the son of a king. He wakes, takes the pearl, and goes home. There he receives his shining robe, and it is like a mirror of himself.",
       "passages": [["I remembered that I was a King’s son", "The Hymn of the Pearl", "gnosis-pearl"]],
@@ -186,6 +208,9 @@
     { "id": "shep-ahuna", "traditionId": "zoroastrianism", "title": "A pastor for the poor", "date": [-1200, -600, "Ahuna Vairya, Old Avestan"],
       "retelling": "The Ahuna Vairya is the most holy prayer of the Zoroastrians. It is short, very old, and difficult to translate. In its last line, power belongs to the Lord, and he is given as a pastor for the poor. So here, too, a shepherd is a picture for one who protects the weak.",
       "elements": ["~ The Lord, or a leader whom he gives", "+ The poor", "~ He protects them"], "note": "Translations of this prayer are very different.", "sourceIds": ["wiki-ahuna-vairya"] },
+    { "id": "shep-egypt", "traditionId": "egyptian", "title": "The crook of the king", "date": [-3300, -30, "from before the first dynasty"],
+      "retelling": "Pharaohs hold a crook and a flail in front of the chest. The crook is the stick of a shepherd, and it became a sign of the king very early. The god Osiris has the same signs. They probably say: the king takes care of the people as a shepherd, but he is also strong.",
+      "elements": ["+ The king, and the god Osiris", "+ The people of Egypt", "+ He guides them, and he can also punish"], "sourceIds": ["wiki-crook-flail"] },
     { "id": "shep-jesus", "traditionId": "christianity", "title": "I am the good shepherd", "date": [90, 110, "John 10, end of the 1st century CE"],
       "retelling": "Jesus says that he is the good shepherd. He knows his sheep, and they know his voice. A man who works only for money runs away from the wolf. The good shepherd gives his life for the sheep. He also has other sheep that do not belong to this group.",
       "passages": [["I am the good shepherd. The good shepherd lays down his life for the sheep.", "John 10:11", "web-john-10-1-18"]],

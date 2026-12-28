@@ -111,6 +111,9 @@
     { "id": "temple-mayor", "traditionId": "mesoamerican", "title": "Two gods on one pyramid", "date": [1325, 1521, "Aztec capital, until 1521 CE"],
       "retelling": "The Great Temple of the Aztecs stood in the center of their capital, and for them it was the center of the universe. At the top were two houses with separate stairs. One was for Huitzilopochtli, the god of war. The other was for Tlaloc, the god of rain.",
       "elements": ["~ Not an inner room, but two houses on a high pyramid", "+ Two gods, of war and of rain", "? ", "+ The center of the universe"], "sourceIds": ["wiki-templo-mayor"] },
+    { "id": "temple-esagila", "traditionId": "mesopotamian", "title": "Esagila, the house of Marduk", "date": [-600, -300, "Neo-Babylonian period and later"],
+      "retelling": "Esagila stood in the center of Babylon. A visitor came first to a large court and then to a smaller one. Behind them was a small room, and then the inner room with the statues of Marduk and his wife Sarpanit. A small lake had the name Abzu, as the deep water below the earth.",
+      "elements": ["+ A large court, a smaller court, and the shrine", "+ The statues of Marduk and Sarpanit", "? ", "+ The house where the god lives"], "sourceIds": ["wiki-esagila"] },
     { "id": "temple-kaaba", "traditionId": "islam", "title": "The Kaaba", "date": [500, 632, "older building, Islamic from 630 CE"],
       "retelling": "The Kaaba in Mecca is a simple cube with a black cloth. Muslims believe that Abraham and Ishmael built it for the one God. Before Islam, idols stood there. Muhammad removed them. The room is almost empty. Muslims do not pray to the building. They turn to it, and they walk around it.",
       "elements": ["- One room", "- It is empty", "~ Rarely, for a few people", "+ The center and direction of prayer"], "sourceIds": ["wiki-kaaba", "wiki-qibla"] }

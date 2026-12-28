@@ -21,14 +21,21 @@ function themes(wanted) {
   return h('div', {},
     h('nav', { class: 'chips', 'aria-label': 'Groups of themes' }, groups.map((g) => h('a', { class: 'chip', href: hashFor('compare', null, { group: g.id }), 'aria-current': g === group ? 'true' : null }, g.name))),
     h('div', { class: 'scroll', tabindex: '0', role: 'region', 'aria-label': 'Themes and traditions' }, h('table', { class: 'matrix' },
-      h('caption', {}, 'Select a cell to read the story. “Not researched” means that nobody looked yet.'),
+      h('caption', {}, 'Select a cell to read the story, or the reason for “Partial” and “Not found”. “Not researched” means that the atlas has no checked answer yet.'),
       h('thead', {}, h('tr', {}, h('td', {}), all.map((t) => h('th', { scope: 'col' }, link(hashFor('theme', t.id), t.name))))),
       h('tbody', {}, rows.map((r) => h('tr', {}, h('th', { scope: 'row' }, traditionLink(r)), all.map((t) => {
         const v = t.versions.find((x) => x.traditionId === r.id);
-        return v ? h('td', { class: 'yes' }, h('a', { href: hashFor('theme', t.id, { v: v.id }) }, v.title)) : h('td', { class: 'no' }, STATE[t.coverage[r.id]]);
+        return v ? h('td', { class: 'yes' }, h('a', { href: hashFor('theme', t.id, { v: v.id }) }, v.title)) : emptyCell(t, r.id);
       })))))),
     all.map((t) => h('section', { class: 'agreebox' }, h('h2', {}, link(hashFor('theme', t.id), t.name)),
       h('div', { class: 'agree' }, h('div', {}, h('h3', {}, 'Where they agree'), h('p', {}, t.agree)), h('div', {}, h('h3', {}, 'Where they disagree'), h('p', {}, t.disagree))))));
+}
+
+// A cell without a story. If there is a note, the reader can open it in the cell.
+function emptyCell(theme, traditionId) {
+  const state = theme.coverage[traditionId];
+  const note = theme.coverageNotes[traditionId];
+  return h('td', { class: `s-${state}` }, note ? h('details', {}, h('summary', {}, STATE[state]), h('p', {}, note)) : STATE[state]);
 }
 
 async function questions(wanted) {

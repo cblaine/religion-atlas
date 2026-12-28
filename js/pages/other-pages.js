@@ -113,7 +113,7 @@ export function aboutPage(view) {
       h('p', {}, 'For most of the shorter themes, the check covered the main claims and all quotations, not each small detail. Many dates in these themes have the label “Date not checked”.'),
       h('p', {}, 'The ', link('#/bible', 'list of Bible stories'), ' contains passages with a known parallel. It does not contain the full Bible.'),
       h('p', {}, 'Many sources are reference articles such as Wikipedia. They are good for an overview, but a specialist book is better for a disputed question. Old translations are free to use, but modern scholars sometimes translate differently.'),
-      h('p', {}, 'In tables, “', STATE['not-researched'], '” means that nobody looked yet. “', STATE.absent, '” means that the checked text does not contain it.')),
+      h('p', {}, 'In tables, “', STATE['not-researched'], '” means that the atlas has no checked answer yet. “', STATE.absent, '” means that the checked text does not contain it.')),
     h('section', {}, h('h2', {}, 'Sensitive content'), h('p', {}, 'The atlas does not leave out sensitive content. It shows a warning first, with the reason. You decide.')),
     h('section', {}, h('h2', {}, 'A point of comparison'), h('p', {}, h('strong', {}, `${db.index.comparison.name}. `), db.index.comparison.text)),
     h('section', {}, h('h2', {}, 'Your data'), h('p', {}, 'Notes, answers, and saved items stay in your browser. The site has no accounts and no tracking.')),

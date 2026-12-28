@@ -32,6 +32,10 @@
     { "id": "clay-popol-vuh", "traditionId": "mesoamerican", "title": "The mud people who fail", "date": [1550, 1701, "Popol Vuh, written c. 1550. The tradition is older."],
       "retelling": "The gods want people who can praise them. First they use mud, but the mud people are soft and cannot live. Then they use wood, but the wooden people have no heart, and a flood destroys them. In the end, the gods make people from maize, and these people live.",
       "elements": ["+ A group of gods", "~ Mud fails, and maize succeeds", "~ The food becomes flesh", "+ To praise the gods"], "sourceIds": ["popol-vuh-spence", "wiki-popol-vuh"] },
+    { "id": "clay-paul", "traditionId": "christianity", "title": "The potter and the clay", "date": [55, 58, "Romans, c. 57 CE"],
+      "retelling": "Christians read the story of Adam in Genesis. Paul also uses the picture of a potter. The clay does not ask the potter: why did you make me like this? The potter can make two pots from the same clay, one for honor and one for dishonor. For Paul, people cannot judge God.",
+      "passages": [["hasn’t the potter a right over the clay", "Romans 9:21", "web-romans-9-20-24"]],
+      "elements": ["+ God", "~ Clay, as a picture", "? ", "~ Different uses, for honor or dishonor"], "sourceIds": ["web-romans-9-20-24"] },
     { "id": "clay-gayomard", "traditionId": "zoroastrianism", "title": "Gayomard from the mud", "date": [700, 1100, "Middle Persian books. The tradition is older."],
       "retelling": "Ahura Mazda creates the world in six steps. In the fifth step he makes the first ox from mud. In the sixth step he makes Gayomard, the first human, also from mud, on the bank of a river. Gayomard must help him against evil. After his death, the first man and the first woman, Mashya and Mashyana, appear.",
       "elements": ["+ Ahura Mazda", "+ Mud", "? ", "+ To help Ahura Mazda"], "sourceIds": ["wiki-gayomart", "wiki-mashya"] }
@@ -49,7 +53,7 @@
   "reflection": ["What does it change if people are made for work, for care, or for praise?", "What do you think when a story says that you come from the earth?"]
 },
 {
-  "id": "first-garden", "type": "story", "name": "The first people and the lost paradise", "status": "source-checked",
+  "id": "first-garden", "coverage": { "taoism": "partial", "norse": "partial" }, "coverageNotes": { "taoism": "In the Peach Blossom Spring, a Chinese text from about 421 CE, a fisherman finds a hidden village where people live in peace. Later, nobody can find it again. But the village is not the start of the world.", "norse": "The Voluspa speaks about golden tables that the gods had in the first days. After the end of the world, the gods find them again in the grass. This is a good time of the gods, not of the first people." }, "type": "story", "name": "The first people and the lost paradise", "status": "source-checked",
   "summary": "At the start, life is easy or without death. Then a choice, a trick, or a gift changes life for all people.",
   "elements": ["First people", "Life before", "Turning point", "What people lose", "What people gain"],
   "versions": [
@@ -86,6 +90,14 @@
     { "id": "garden-datong", "traditionId": "confucianism", "title": "The Great Unity", "date": [-300, -100, "Book of Rites"],
       "retelling": "The Book of Rites speaks about a time when the world belonged to all. People chose good and able leaders. They cared for all children, for widows, and for the sick, and not only for their own family. There was no theft, and nobody closed the outer door. Then the Great Way was lost, and each family cared only for itself.",
       "elements": ["~ An old society, not a first couple", "+ All people share", "~ The Great Way is lost", "+ Trust and shared goods", "? "], "sourceIds": ["wiki-datong"] },
+    { "id": "garden-paul", "traditionId": "christianity", "title": "Adam and Christ", "date": [55, 58, "Romans, c. 57 CE"],
+      "retelling": "Christians share the story of Eden with Jews, but Paul gives it a new meaning. Through one man, Adam, sin and death came to all people. Through one man, Jesus Christ, God gives them grace and life. Adam is thus a picture of the one who was to come.",
+      "passages": [["as sin entered into the world through one man, and death through sin", "Romans 5:12", "web-romans-5-12-19"]],
+      "elements": ["+ Adam", "? ", "+ Adam does not obey", "+ Life: death comes to all", "~ Later, the gift of grace through Christ"], "sourceIds": ["web-romans-5-12-19"] },
+    { "id": "garden-krita", "traditionId": "hinduism", "title": "The first age of truth", "date": [-200, 300, "Laws of Manu"],
+      "retelling": "In the Krita age, the first of four ages, dharma and truth are complete. People have no disease, they reach all their aims, and they live four hundred years. In each later age, theft and lies take away one quarter of dharma. Life also becomes shorter.",
+      "passages": [["free from disease, accomplish all their aims, and live four hundred years", "Manu 1.83", "manu-1"]],
+      "elements": ["- All people of the first age, not one pair", "+ No disease and a long life", "~ No single event: theft, falsehood, and fraud grow slowly", "+ A quarter of dharma and of life in each age", "- "], "note": "This is an age and not a garden. After the last age, the cycle starts again.", "sourceIds": ["manu-1", "wiki-yuga"] },
     { "id": "garden-mashya", "traditionId": "zoroastrianism", "title": "Mashya and Mashyana", "date": [800, 1100, "Bundahishn, c. 9th-11th century CE. The tradition is older."],
       "retelling": "The first man and woman grow from the earth as one plant. Ahura Mazda tells them to think good thoughts, speak good words, and do good deeds. At first they say that he made all things. Then the enemy enters their minds, and they say that the evil spirit made the world. This lie makes them wicked.",
       "passages": [["speak good words, do good deeds, and worship no demons!", "Bundahis 15.6", "bundahis-15"]],
@@ -148,6 +160,10 @@
       "retelling": "This text tells the Bible story again: Cain kills Abel, and the blood cries to God. But the God who asks the questions is a ruler of a lower world. After the death of Abel, Eve gets Seth and a daughter, Norea. Norea does not bow to the rulers, and she becomes the real hero of the book.",
       "passages": [["The voice of your brother's blood is crying up to me!", "The Reality of the Rulers", "gnosis-archons"]],
       "elements": ["+ Cain and Abel", "+ An offering that is not accepted", "+ Cain kills Abel", "+ Seth and Norea are born"], "sourceIds": ["gnosis-archons"] },
+    { "id": "bro-john", "traditionId": "christianity", "title": "Do not be like Cain", "date": [80, 110, "1 John, c. 100 CE"],
+      "retelling": "The first letter of John reminds Christians of Cain, who killed his brother. The reason was that his own works were evil and the works of his brother were good. The letter goes further: a person who hates a brother is already a murderer. The answer to Cain is love.",
+      "passages": [["unlike Cain, who was of the evil one, and killed his brother", "1 John 3:12", "web-1-john-3-11-15"]],
+      "elements": ["+ Cain and his brother", "+ Evil works against good works", "+ Murder", "~ A lesson: love one another"], "sourceIds": ["web-1-john-3-11-15"] },
     { "id": "bro-quran", "traditionId": "islam", "title": "The two sons of Adam", "date": [610, 632, "7th century CE"],
       "retelling": "Two sons of Adam bring an offering. God accepts one offering and not the other. The angry brother says that he will kill. The other answers that he will not raise his hand, because he fears God. After the murder, a raven scratches the ground and shows the killer how to hide the body. He feels regret.",
       "passages": [["whosoever killeth a human being for other than manslaughter or corruption in the earth, it shall be as if he had killed all mankind", "Qur'an 5:32", "quran-5"]],
@@ -164,7 +180,7 @@
   "reflection": ["Are we the keeper of our brother?", "Why do people often tell the story of a city or a people with a murder at the start?"]
 },
 {
-  "id": "long-lived-ancestors", "checkedDates": ["long-kinglist"], "type": "story", "name": "Ancestors who live for hundreds of years", "status": "source-checked",
+  "id": "long-lived-ancestors", "coverage": { "taoism": "partial" }, "coverageNotes": { "taoism": "Taoist myths say that Laozi lived 990 years in his last life. This is the long life of one holy person, not of all ancestors." }, "checkedDates": ["long-kinglist"], "type": "story", "name": "Ancestors who live for hundreds of years", "status": "source-checked",
   "summary": "The first kings or fathers live much longer than people do now. After that time, life becomes short.",
   "elements": ["Who", "Length of life", "What ends the time"],
   "versions": [
@@ -190,6 +206,10 @@
     { "id": "long-jain", "traditionId": "jainism", "title": "Giants of the first age", "date": [-300, 1000, "Jain texts, ancient to medieval"],
       "retelling": "The Jain wheel of time has six ages in each half turn. In the first age, people are very tall and live for a time that nobody can count. In each age after it, they become smaller and their lives become shorter. In our age, few people live for a hundred years. Later the wheel turns up again.",
       "elements": ["+ People of the first ages", "+ Too long to count", "+ The wheel of time turns down"], "sourceIds": ["wiki-jain-cosmology"] },
+    { "id": "long-hesiod", "traditionId": "greek", "title": "A childhood of a hundred years", "date": [-750, -650, "Works and Days, c. 700 BCE"],
+      "retelling": "Hesiod tells about five races of people. In the second race, the silver one, a child plays at home with his mother for a hundred years. But the adult life is short and sad. These people hurt each other and do not honor the gods, and Zeus puts them away.",
+      "passages": [["an hundred years, an utter simpleton, playing childishly in his own home", "Works and Days, silver race", "works-days"]],
+      "elements": ["+ The people of the silver race", "~ A long childhood, but a short adult life", "+ They do not honor the gods, and Zeus ends their time"], "sourceIds": ["works-days", "wiki-ages-of-man"] },
     { "id": "long-yuga", "traditionId": "hinduism", "title": "Life becomes shorter in each age", "date": [-400, 400, "epics and Puranas"],
       "retelling": "The world goes through four ages. In the first age, people are good, strong, and tall, and they live very long. In each next age, goodness, size, and life decrease by one quarter. We live in the last age, when life is short. Then the cycle starts again.",
       "elements": ["+ All people of the first age", "+ Many times longer than now", "+ The slow loss of dharma"], "sourceIds": ["wiki-yuga"] }
@@ -228,6 +248,13 @@
     { "id": "giants-quinametzin", "traditionId": "mesoamerican", "title": "The giants of Cholula", "date": [1300, 1600, "Aztec tradition, written in the 16th century CE"],
       "retelling": "The Aztecs told that giants, the Quinametzin, lived in an earlier world. They did not honor the gods, and the gods destroyed them. People also said that giants built the great pyramid of Cholula and the city of Teotihuacan.",
       "elements": ["- No angels", "+ Giants of an earlier world", "+ The gods destroy them"], "sourceIds": ["wiki-quinametzin"] },
+    { "id": "giants-peter", "traditionId": "christianity", "title": "The angels in darkness", "date": [80, 150, "2 Peter, c. 100-150 CE"],
+      "retelling": "The second letter of Peter speaks about angels who sinned. God did not spare them. He threw them down to Tartarus, into dark pits, until the judgment. The next example in the letter is the flood of Noah. Tartarus is the Greek name for the deepest place under the earth.",
+      "passages": [["God didn’t spare angels when they sinned, but cast them down to Tartarus", "2 Peter 2:4", "web-2-peter-2-4-16"]],
+      "elements": ["+ Angels who sinned", "- The letter does not speak about children or giants", "+ They wait in darkness for the judgment"], "note": "The letter does not say what the sin was. Many readers connect it with Genesis 6 and the Book of Enoch.", "sourceIds": ["web-2-peter-2-4-16"] },
+    { "id": "giants-pandavas", "traditionId": "hinduism", "title": "The five sons of the gods", "date": [-400, 400, "Mahabharata"],
+      "retelling": "King Pandu cannot have children because of a curse. His wife Kunti knows a mantra that calls a god to give her a child. The gods Dharma, Vayu, and Indra give her three sons. The twin gods Ashvins give two sons to the second wife, Madri. The five brothers become the heroes of the great war.",
+      "elements": ["+ Dharma, Vayu, Indra, and the Ashvins", "+ Yudhishthira, Bhima, Arjuna, Nakula, and Sahadeva", "~ They win a terrible war"], "note": "Here the sons of the gods are the good side. In Genesis 6, such children are a sign of disorder.", "sourceIds": ["wiki-pandava", "wiki-karna"] },
     { "id": "giants-norse", "traditionId": "norse", "title": "The jotnar", "date": [900, 1241, "Eddas, written in the 13th century CE"],
       "retelling": "The first being is the giant Ymir, and the gods come from the same family. The gods and the jotnar fight, but they also marry. Thor kills many of them. At the end of the world, they march together against the gods.",
       "elements": ["~ The gods", "+ Jotnar, often called giants", "+ The last battle"], "sourceIds": ["wiki-jotunn", "prose-edda-brodeur"] }

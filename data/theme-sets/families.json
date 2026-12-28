@@ -28,6 +28,13 @@
     { "id": "guest-lalo", "traditionId": "sikhism", "title": "The bread of Lalo", "date": [1500, 1700, "Sikh tradition about Guru Nanak"],
       "retelling": "Guru Nanak stays in the house of a poor carpenter, Bhai Lalo. A high officer, Malik Bhago, invites him to a feast, but the Guru does not want to come. Asked again, he goes there with Lalo. He takes the bread of both men in his hands and presses it. Milk comes from the bread of Lalo. Blood comes from the bread of the rich man, because other people suffered for his money.",
       "elements": ["~ A holy teacher, not a god", "+ The poor carpenter Lalo", "~ The rich Malik Bhago, whose money is not honest", "~ Shame", "+ Honor for honest work"], "sourceIds": ["wiki-lalo"] },
+    { "id": "guest-isis", "traditionId": "egyptian", "title": "Isis and the seven scorpions", "date": [-380, -342, "Metternich Stela, 4th century BCE"],
+      "retelling": "The goddess Isis travels among people, and seven scorpions guard her. A rich woman refuses to help her. The scorpions are angry, and one of them stings the son of the woman. But the child did nothing wrong. Isis has pity and heals him.",
+      "elements": ["+ Isis, with seven scorpions", "? ", "+ A rich woman", "+ A scorpion stings her child", "~ Isis heals the innocent child"], "note": "People used this story as a spell against poison.", "sourceIds": ["wiki-isis", "wiki-metternich-stela"] },
+    { "id": "guest-hebrews", "traditionId": "christianity", "title": "Angels without a sign", "date": [60, 100, "Hebrews, 1st century CE"],
+      "retelling": "The letter to the Hebrews gives a short rule: be kind to strangers. It gives the reason in the same sentence. Some people had angels as guests and did not know it. The readers knew the story of Abraham and his three visitors.",
+      "passages": [["some have entertained angels without knowing it", "Hebrews 13:2", "web-hebrews-13-1-3"]],
+      "elements": ["+ Angels", "+ People who welcome strangers", "- ", "- ", "? "], "sourceIds": ["web-hebrews-13-1-3"] },
     { "id": "guest-atithi", "traditionId": "hinduism", "title": "The guest is like a god", "date": [-600, -300, "Taittiriya Upanishad, first millennium BCE"],
       "retelling": "In the Upanishads, a teacher speaks to students who finish their studies. Honor your mother, your father, your teacher, and your guest as gods. The Sanskrit sentence about the guest is famous in India today. Here the guest is not a god who hides. The rule is valid for each guest.",
       "elements": ["~ Each guest, as if a god", "+ Each household", "-", "-", "? "], "sourceIds": ["wiki-atithi"] }
@@ -42,7 +49,7 @@
   "reflection": ["How do you treat a person who can give you nothing?"]
 },
 {
-  "id": "do-not-look-back", "type": "story", "name": "Do not look back", "status": "source-checked",
+  "id": "do-not-look-back", "coverage": { "hinduism": "partial" }, "coverageNotes": { "hinduism": "The heavenly woman Urvashi marries King Pururavas on one condition: they must never see each other naked. Lightning shows him, and she goes back to heaven. This is also a rule about a look, but nobody leaves a place of death." }, "type": "story", "name": "Do not look back", "status": "source-checked",
   "summary": "A person leaves a place of death. One rule applies: do not look. The person looks, and loses all.",
   "elements": ["The place", "The rule", "Why the person looks", "The price"],
   "versions": [
@@ -58,6 +65,10 @@
       "retelling": "In the Qur'an, angels come to Lot and tell him to leave the city at night with his family. Nobody may turn round. But his wife will have the same end as the city. The text does not speak about salt.",
       "passages": [["let not one of you turn round", "Qur'an 11:81", "quran-11-pickthall"]],
       "elements": ["+ The city of Lot at night", "+ Do not turn round", "? ", "+ She dies with the city, but not as salt"], "sourceIds": ["quran-11-pickthall"] },
+    { "id": "look-luke", "traditionId": "christianity", "title": "Remember Lot's wife", "date": [80, 100, "Luke, c. 80-90 CE"],
+      "retelling": "Jesus speaks about the day when the Son of Man comes. It will come suddenly, as in the days of Noah and Lot. A person in the field must not go back. Then Jesus says only three words about the old story. The person who wants to keep life will lose it.",
+      "passages": [["Remember Lot’s wife!", "Luke 17:32", "web-luke-17-26-33"]],
+      "elements": ["+ Sodom, and the last day", "+ Do not turn back", "~ Love for things and for the old life", "+ A person loses life"], "sourceIds": ["web-luke-17-26-33"] },
     { "id": "look-izanagi", "traditionId": "shinto", "title": "Izanagi and Izanami", "date": [700, 712, "Kojiki, 712 CE"],
       "retelling": "The goddess Izanami dies when she gives birth to fire. Her husband Izanagi goes to the land of the dead to bring her back. She already ate the food there, but she will ask. She tells him not to look at her. He waits too long, makes a light, and sees a body full of maggots. He runs, and she sends monsters after him. He closes the way with a rock.",
       "passages": [["Look not at me!", "Kojiki, section 9", "kojiki-izanagi"]],
@@ -65,6 +76,7 @@
   ],
   "links": [
     { "from": "look-orpheus", "to": "look-izanagi", "cause": "unknown", "confidence": "disputed", "same": ["A husband goes to the dead to bring back his wife", "He must not look, and he looks"], "different": ["Izanagi sees a horrible body and runs away", "Orpheus loses her without any anger"], "explanation": "The two stories are very similar, but Greece and Japan are far apart.", "arguments": ["For contact: a story could travel across Asia over many centuries.", "For independent origin: the rule not to look is common in stories, and we found no text that connects the two."], "sourceIds": ["kojiki-izanagi", "ovid-10", "wiki-looking-back"] },
+    { "from": "look-lot", "to": "look-luke", "cause": "transmission", "confidence": "strong", "same": ["The wife of Lot, and the danger to turn back"], "different": ["In Luke, the old story is a warning about the last day"], "explanation": "Jesus names the story directly and expects that his listeners know it.", "sourceIds": ["web-luke-17-26-33", "jps-genesis-18-19"] },
     { "from": "look-lot", "to": "look-lut", "cause": "transmission", "confidence": "strong", "same": ["Lot, a night journey, and the rule not to look back"], "different": ["The Qur'an does not speak about salt", "The messengers say before the journey that his wife will die"], "explanation": "The Qur'an tells the known story again in a shorter form.", "sourceIds": ["quran-11-pickthall", "jps-genesis-18-19"] },
     { "from": "look-lot", "to": "look-orpheus", "cause": "independent", "confidence": "speculative", "same": ["One look back has a terrible result"], "different": ["Lot's wife leaves a city, not the dead", "She loses herself"], "explanation": "A rule about a look is an old motif in stories. The two stories have a different purpose.", "sourceIds": ["wiki-looking-back", "jps-genesis-18-19"] }
   ],
@@ -73,7 +85,7 @@
   "reflection": ["What do you look back at?", "Do you judge Lot's wife, or do you understand her?"]
 },
 {
-  "id": "sacrifice-of-a-child", "type": "story", "name": "The sacrifice of a son or daughter", "status": "source-checked",
+  "id": "sacrifice-of-a-child", "coverage": { "sikhism": "partial" }, "coverageNotes": { "sikhism": "In 1699, Guru Gobind Singh asked for a head. One man after the other offered his own life, until there were five. They became the Panj Pyare, the Five Beloved Ones. They were free adults, not children." }, "type": "story", "name": "The sacrifice of a son or daughter", "status": "source-checked",
   "summary": "A god asks for a child, or a parent promises one. In some stories, an animal takes the place of the child. In others, nobody stops the knife.",
   "elements": ["Parent and child", "Why", "Does the child agree?", "What stops it"],
   "sensitivity": { "type": "violence", "reason": "These stories are about parents who prepare to kill a child, or who do it." },
@@ -105,12 +117,17 @@
     { "id": "child-guo-ju", "traditionId": "confucianism", "title": "Guo Ju and the pot of gold", "date": [1260, 1368, "The 24 Examples, Yuan dynasty"],
       "retelling": "Guo Ju is very poor. He has too little food for his old mother and his small son. He says to his wife that they can have another child, but not another mother. So he digs a grave for the son. In the earth he finds gold and a message: this is a gift from heaven. Now he can feed the whole family.",
       "elements": ["+ Guo Ju and his son", "+ To feed his mother", "- The child is not asked", "+ Gold from heaven"], "sourceIds": ["wiki-filial"] },
+    { "id": "child-hebrews", "traditionId": "christianity", "title": "Abraham's trust, and God's Son", "date": [60, 100, "Hebrews, 1st century CE"],
+      "retelling": "For the letter to the Hebrews, Abraham is a great example of faith. He was ready to give Isaac, because he thought that God can raise the dead. Later, Christians compared Isaac, who came back alive, with Jesus, who died on the cross.",
+      "passages": [["By faith, Abraham, being tested, offered up Isaac", "Hebrews 11:17", "web-hebrews-11-4-19"]],
+      "elements": ["+ Abraham and Isaac", "+ God tests Abraham", "? ", "~ God. The letter compares it with a return from the dead"], "sourceIds": ["web-hebrews-11-4-19", "wiki-binding-isaac"] },
     { "id": "child-quran", "traditionId": "islam", "title": "The dream of Abraham", "date": [610, 632, "7th century CE"],
       "retelling": "Abraham sees in a dream that he sacrifices his son. He tells his son and asks for his opinion. The son says: do what God commands, and I will be patient. Both accept, and Abraham puts him down on his face. God calls: you already fulfilled the vision. A great sacrifice takes the place of the son.",
       "passages": [["O my father! Do that which thou art commanded. Allah willing, thou shalt find me of the steadfast.", "Qur'an 37:102", "quran-37"]],
       "elements": ["+ Abraham and his son", "+ A dream from God", "+ He agrees", "+ God, and a great sacrifice"], "note": "The Qur'an does not name the son. Most Muslims say that he is Ishmael.", "sourceIds": ["quran-37", "wiki-binding-isaac"] }
   ],
   "links": [
+    { "from": "child-isaac", "to": "child-hebrews", "cause": "transmission", "confidence": "strong", "same": ["Abraham, Isaac, and the test"], "different": ["Hebrews says that Abraham expected a return from the dead"], "explanation": "The letter explains the story of Genesis for Christians.", "sourceIds": ["web-hebrews-11-4-19", "jps-genesis-22"] },
     { "from": "child-isaac", "to": "child-quran", "cause": "transmission", "confidence": "strong", "same": ["The same father, test, and rescue"], "different": ["In the Qur'an, the son knows and agrees", "Muslims usually say that the son is Ishmael"], "explanation": "Both traditions honor Abraham. Jews read this story at the New Year. Muslims remember it in the Feast of Sacrifice.", "sourceIds": ["quran-37", "jps-genesis-22", "wiki-binding-isaac"] },
     { "from": "child-isaac", "to": "child-iphigenia", "cause": "unknown", "confidence": "speculative", "same": ["A father at the altar with his child", "An animal takes the place"], "different": ["The command is a test, or a punishment", "Agamemnon does it for a war"], "explanation": "The change from child to animal is similar. We found no evidence that one text used the other.", "sourceIds": ["apollodorus-e", "jps-genesis-22"] },
     { "from": "child-isaac", "to": "child-shunahshepa", "cause": "independent", "confidence": "speculative", "same": ["The victim is tied, and a divine act frees him"], "different": ["Shunahshepa's father sells him", "The boy saves himself with prayer"], "explanation": "The stories come from different ritual worlds. Both possibly remember, or criticize, human sacrifice.", "sourceIds": ["wiki-shunahshepa", "jps-genesis-22"] }
@@ -120,7 +137,7 @@
   "reflection": ["Is there a command that you must refuse, even from a god?", "What do these stories say when you read them from the side of the child?"]
 },
 {
-  "id": "false-accusation", "checkedDates": ["accuse-bata"], "type": "story", "name": "The false accusation", "status": "source-checked",
+  "id": "false-accusation", "coverage": { "hinduism": "partial", "canaanite": "partial" }, "coverageNotes": { "hinduism": "In the Ramayana, people doubt that Sita was true to Rama. In some versions, she goes through fire to show that she is innocent. But here people accuse a wife, and not a young man who refused a woman.", "canaanite": "A Hittite text keeps a Canaanite myth. The goddess Ashertu, the wife of Elkunirsha, tries to sleep with the storm god. We did not find a source that we could check for the rest of the story." }, "checkedDates": ["accuse-bata"], "type": "story", "name": "The false accusation", "status": "source-checked",
   "summary": "A powerful woman wants a young man. He refuses, and she says that he attacked her.",
   "elements": ["The young man", "The woman", "Why he refuses", "Punishment", "How it ends"],
   "sensitivity": { "type": "sexual-content", "reason": "The stories contain a sexual demand and a false accusation. Such stories do not show that real accusations are usually false." },
@@ -142,6 +159,9 @@
     { "id": "accuse-kunala", "traditionId": "buddhism", "title": "The eyes of Kunala", "date": [100, 650, "Buddhist legends, and report of Xuanzang"],
       "retelling": "Kunala is a son of the emperor Ashoka. His stepmother Tishyaraksha works against him in secret. A false letter with the seal of the king orders people to make him blind. Much later he comes to the palace as a singer, and his father knows him again. The king punishes the queen. There are several versions, and historians cannot confirm them.",
       "elements": ["+ Prince Kunala", "+ His stepmother Tishyaraksha", "? ", "+ He becomes blind", "+ His father learns the truth"], "sourceIds": ["wiki-kunala"] },
+    { "id": "accuse-eugenia", "traditionId": "christianity", "title": "Eugenia in the clothes of a monk", "date": [400, 600, "legend, known by the 5th-6th century CE"],
+      "retelling": "Eugenia lives as a monk with the name Eugene, and nobody knows that she is a woman. The rich Melanthia wants her, and Eugenia refuses. Melanthia says that Eugene attacked her. The judge is Philip, the father of Eugenia, but he does not recognize her. In the court she shows that she is a woman, and his daughter.",
+      "elements": ["~ Eugenia, a woman who lives as a monk", "+ Melanthia", "+ Her holy life", "~ Arrest and a trial", "+ She shows who she is"], "sourceIds": ["wiki-eugenia"] },
     { "id": "accuse-yusuf", "traditionId": "islam", "title": "Yusuf and the torn shirt", "date": [610, 632, "Qur'an 12, 7th century CE"],
       "retelling": "The woman closes the doors and calls Yusuf. He refuses, runs to the door, and she tears his shirt from behind. Her husband is at the door. A witness says: look at the shirt. It is torn at the back, so she lies. Later she invites the women of the city. When they see Yusuf, they cut their hands. He goes to prison, and in the end she admits the truth.",
       "passages": [["I asked of him an evil act, and he is surely of the truthful", "Qur'an 12:51", "quran-12"]],
@@ -157,7 +177,7 @@
   "reflection": ["Who decides whom people believe in these stories?", "What is different when a man tells such a story, and when a woman tells it?"]
 },
 {
-  "id": "seven-years-of-hunger", "type": "story", "name": "Seven years of hunger", "status": "source-checked",
+  "id": "seven-years-of-hunger", "coverage": { "greek": "partial", "zoroastrianism": "partial" }, "coverageNotes": { "greek": "In the Homeric Hymn to Demeter, the goddess loses her daughter and hides the seed in the earth. People nearly die of hunger until the daughter returns. The hymn has no seven years and no dream.", "zoroastrianism": "Tishtrya, the god of a star, fights as a white horse against Apaosha, the demon of drought, a black horse. His victory brings the rain. The hymn has no seven years and no dream." }, "type": "story", "name": "Seven years of hunger", "status": "source-checked",
   "summary": "The river or the rain fails for seven years. A dream or a wise person shows what to do.",
   "elements": ["Seven years", "The dream", "The wise helper", "The solution"],
   "versions": [
@@ -177,6 +197,13 @@
     { "id": "hunger-tang", "traditionId": "confucianism", "title": "The gold coins of King Tang", "date": [-300, -50, "Chinese texts about the start of the Shang dynasty"],
       "retelling": "Tang is the first king of the Shang dynasty, and Confucians praise him as a good ruler. In his time there is a dry period of several years. Poor parents sell their children to get food. The king lets people make gold coins and gives them to these families, so that they can buy their children back.",
       "elements": ["~ Five years in this source", "- No", "~ The king himself", "+ Coins to buy the children back"], "sourceIds": ["wiki-tang-shang"] },
+    { "id": "hunger-agabus", "traditionId": "christianity", "title": "Agabus and the famine", "date": [80, 100, "Acts, c. 80-90 CE, about the years 41-54 CE"],
+      "retelling": "The prophet Agabus comes to the church in Antioch. He says that a great famine will come over the world. The members of the church do not wait. Each person gives as much as possible, and Barnabas and Saul bring the help to Judea.",
+      "passages": [["there should be a great famine all over the world", "Acts 11:28", "web-acts-11-27-30"]],
+      "elements": ["- ", "~ A prophecy, not a dream", "+ Agabus", "+ People send help to others"], "sourceIds": ["web-acts-11-27-30"] },
+    { "id": "hunger-shakambhari", "traditionId": "hinduism", "title": "The goddess who brings vegetables", "date": [500, 1200, "Puranas"],
+      "retelling": "A demon makes the wise men forget the Vedas. The earth gives no food, and people suffer for a hundred years. At last, the wise men remember the goddess. She comes with many eyes and cries, and her tears become rivers. She brings fruit, roots, and vegetables. Thus her name is Shakambhari, she who carries vegetables.",
+      "elements": ["~ A hundred years", "- ", "+ The goddess", "+ Prayer, and food from the goddess"], "sourceIds": ["wiki-shakambhari"] },
     { "id": "hunger-yusuf", "traditionId": "islam", "title": "Yusuf explains the dream", "date": [610, 632, "Qur'an 12, 7th century CE"],
       "retelling": "The king sees seven fat cows that seven lean cows eat. A former prisoner remembers Yusuf. He tells them to plant for seven years and to leave the grain in the ear. Yusuf does not leave the prison before the women say that he is innocent. Then the king gives him the storehouses of the land.",
       "passages": [["Set me over the storehouses of the land. Lo! I am a skilled custodian.", "Qur'an 12:55", "quran-12"]],
@@ -221,6 +248,9 @@
     { "id": "babe-houji", "traditionId": "confucianism", "title": "Hou Ji, left alone three times", "date": [-1000, -600, "Book of Odes"],
       "retelling": "Jiang Yuan steps on the footprint of the highest god and becomes pregnant. Three times, the child is left alone: in a lane, in a forest, and on the ice. Animals, people who cut wood, and a great bird save him. He grows up and teaches people to plant grain. The Zhou kings say that he is their ancestor.",
       "elements": ["+ His mother leaves him outside", "+ Animals, workers, and a great bird", "? ", "+ The lord of the grain"], "sourceIds": ["wiki-hou-ji"] },
+    { "id": "babe-hargobind", "traditionId": "sikhism", "title": "The child Hargobind", "date": [1590, 1800, "Sikh stories about the 1590s"],
+      "retelling": "Hargobind is the son of Guru Arjan. In Sikh stories, his uncle Prithi Chand tries to kill the child. A nurse has poison on her breast, but the child does not drink. A man brings a snake, and the child kills it with his hand. A third plan with poisoned food also fails. Hargobind becomes the sixth Guru.",
+      "elements": ["+ His uncle wants him dead", "+ The child does not drink, and he kills the snake", "- His own family", "+ The sixth Guru of the Sikhs"], "sourceIds": ["wiki-hargobind"] },
     { "id": "babe-musa", "traditionId": "islam", "title": "The mother of Musa", "date": [610, 632, "Qur'an 28, 7th century CE"],
       "retelling": "Pharaoh kills the sons of a people. God tells the mother of Musa to feed him, and when she is afraid, to put him in the river. God promises to give him back. The family of Pharaoh takes him, and the wife of Pharaoh loves him. He refuses all nurses, and so his mother gets him back.",
       "passages": [["cast him into the river and fear not nor grieve. Lo! We shall bring him back unto thee", "Qur'an 28:7", "quran-28"]],
@@ -262,6 +292,19 @@
     { "id": "plague-mandate", "traditionId": "confucianism", "title": "Heaven warns a bad king", "date": [-1000, 1912, "from the Zhou dynasty to the last emperor"],
       "retelling": "In China, a king ruled with the mandate of heaven. If he was unjust, he could lose it. People saw floods, hunger, and sickness as signs that heaven was not content. Then a revolt could be right. As in Egypt, disasters speak about the ruler. But here the message goes to a king of one's own people.",
       "elements": ["+ Heaven", "- No", "+ An unjust ruler", "+ A new dynasty can take the throne"], "sourceIds": ["wiki-mandate"] },
+    { "id": "plague-bowls", "traditionId": "christianity", "title": "The seven bowls", "date": [90, 100, "Revelation, c. 95 CE"],
+      "retelling": "Seven angels empty seven bowls of the anger of God on the earth. The plagues of Egypt come again, but now for the whole world: sores, blood, darkness, and large hail. Three evil spirits look like frogs. People suffer, but they do not change.",
+      "passages": [["The third poured out his bowl into the rivers and springs of water, and they became blood.", "Revelation 16:4", "web-revelation-16-1-21"]],
+      "elements": ["+ God, through seven angels", "+ The sea, the rivers, and the springs", "+ People killed the saints and prophets", "~ People do not regret"], "sourceIds": ["web-revelation-16-1-21"] },
+    { "id": "plague-adam", "traditionId": "gnosticism", "title": "Flood and fire against the pure", "date": [100, 350, "Apocalypse of Adam"],
+      "retelling": "In this Gnostic text, the god of this world is Sakla, a lower power. He sends a flood, and later fire, sulfur, and mist. His enemies are the people who know the true God. But clouds of light come down, and angels carry these people away.",
+      "elements": ["~ Sakla, a false god", "- ", "~ He hates people who know the truth", "+ Angels save them"], "note": "The story turns the Bible around: the people who suffer are the good ones.", "sourceIds": ["wiki-apocalypse-adam"] },
+    { "id": "plague-shitala", "traditionId": "hinduism", "title": "Shitala, the cool goddess", "date": [1500, 1800, "texts and poems, 16th-18th century CE"],
+      "retelling": "A demon of fever makes all the children sick. The goddess comes in the form of Shitala, the cool one, and heals them. For many centuries, people prayed to her against smallpox. She cools the fever and protects children.",
+      "elements": ["~ Jvarasura, a demon of fever", "- ", "? ", "+ The goddess heals the children"], "sourceIds": ["wiki-shitala"] },
+    { "id": "plague-celestial", "traditionId": "taoism", "title": "Laozi warns of plagues", "date": [142, 400, "story about 142 CE, written c. 400 CE"],
+      "retelling": "The god Laozi appears to Zhang Daoling on a mountain. He says that plagues, wild animals, and demons will come over people. Only 240,000 chosen people will live. Zhang becomes the first Celestial Master and starts a community for them.",
+      "elements": ["~ Demons of the underworld", "- ", "? ", "+ A chosen group will live"], "sourceIds": ["wiki-zhang-daoling"] },
     { "id": "plague-quran", "traditionId": "islam", "title": "Clear signs for Pharaoh", "date": [610, 632, "Qur'an 7, 7th century CE"],
       "retelling": "Musa shows Pharaoh a staff that becomes a snake and a hand that becomes white. Pharaoh calls it magic. God sends years of hunger, and then flood, locusts, insects, frogs, and blood. Each time the people promise to believe, and each time they break the promise. Then God drowns them in the sea.",
       "passages": [["So We sent against them the flood and the locusts and the vermin and the frogs and the blood", "Qur'an 7:133", "quran-7"]],
@@ -270,6 +313,7 @@
   "links": [
     { "from": "plague-inanna", "to": "plague-exodus", "cause": "unknown", "confidence": "speculative", "same": ["A divine power changes water into blood and sends several plagues"], "different": ["A goddess looks for one criminal", "God frees a people"], "explanation": "The Sumerian text is more than a thousand years older. Water that changes to blood is a rare motif, but we do not know a path between the texts.", "sourceIds": ["wiki-shukaletuda", "jps-exodus-7"] },
     { "from": "plague-ipuwer", "to": "plague-exodus", "cause": "independent", "confidence": "probable", "same": ["The river is blood", "Servants run away"], "different": ["Foreigners come into Egypt", "The text has no story of freedom"], "explanation": "Most scholars do not see a relation. The sentence about blood is possibly an image for a time of trouble, or the red mud of a high flood.", "sourceIds": ["wiki-ipuwer", "wiki-plagues"] },
+    { "from": "plague-exodus", "to": "plague-bowls", "cause": "transmission", "confidence": "probable", "same": ["Water becomes blood", "Sores, darkness, hail, and frogs"], "different": ["Egypt, or the whole world", "In Revelation, the frogs are only a picture for evil spirits"], "explanation": "Revelation uses many pictures from the Hebrew Bible. It does not name the source here, but the list is very similar.", "sourceIds": ["web-revelation-16-1-21", "jps-exodus-7"] },
     { "from": "plague-exodus", "to": "plague-quran", "cause": "transmission", "confidence": "strong", "same": ["Moses, Pharaoh, blood, frogs, and locusts"], "different": ["The Qur'an has a shorter list and does not tell of the death of the sons here"], "explanation": "The Qur'an speaks about the same event. It uses the plagues as signs that call people to believe.", "sourceIds": ["quran-7", "jps-exodus-7"] }
   ],
   "agree": "Nature is in the hand of a god. When people do great wrong, the world itself becomes sick.",
@@ -292,6 +336,10 @@
     { "id": "part-krishna", "traditionId": "hinduism", "title": "Vasudeva crosses the Yamuna", "date": [-100, 900, "sculpture from c. 1st century CE, and Puranas"],
       "retelling": "Krishna is born in prison, and King Kamsa wants to kill him. His father Vasudeva carries the baby out at night. The river Yamuna is high because of the rain. It lets them go across. Vasudeva leaves the child with a family of cowherds and goes back.",
       "elements": ["+ The river, for the divine child", "~ The water lets them pass", "+ To save a child", "+ King Kamsa"], "status": "draft", "sourceIds": ["wiki-vasudeva", "wiki-krishna"] },
+    { "id": "part-paul", "traditionId": "christianity", "title": "The sea as a baptism", "date": [53, 55, "1 Corinthians, c. 54 CE"],
+      "retelling": "Paul reminds Christians in Corinth of the way out of Egypt. All the people went under the cloud and through the sea. For Paul, this was their baptism. But most of them still did wrong and died in the desert. The story is thus also a warning.",
+      "passages": [["were all baptized into Moses in the cloud and in the sea", "1 Corinthians 10:2", "web-1-corinthians-10-1-6"]],
+      "elements": ["? ", "? ", "~ An image of baptism", "- "], "sourceIds": ["web-1-corinthians-10-1-6"] },
     { "id": "part-quran", "traditionId": "islam", "title": "Musa strikes the sea", "date": [610, 632, "Qur'an 26, 7th century CE"],
       "retelling": "The two groups see each other, and the people of Musa are afraid. He says: my Lord is with me. God tells him to strike the sea with his staff. The sea opens, and each part is like a large mountain. God saves Musa and all who are with him, and the others drown.",
       "passages": [["Smite the sea with thy staff. And it parted, and each part was as a mountain vast.", "Qur'an 26:63", "quran-26"]],
@@ -299,6 +347,7 @@
   ],
   "links": [
     { "from": "part-westcar", "to": "part-exodus", "cause": "unknown", "confidence": "speculative", "same": ["Egypt, a man of power, water on one side, dry ground"], "different": ["A game of a bored king", "The rescue of a people from slavery"], "explanation": "The Egyptian story is older, and both take place at the court of Egypt or near it. A few details are the same, but the meaning is very different.", "sourceIds": ["petrie-1", "jps-exodus-14"] },
+    { "from": "part-exodus", "to": "part-paul", "cause": "transmission", "confidence": "strong", "same": ["Moses, the cloud, and the sea"], "different": ["For Paul, the way through the sea is an image of baptism"], "explanation": "Paul was a Jew and knew the story. He names Moses and explains the event for a Christian community.", "sourceIds": ["web-1-corinthians-10-1-6", "jps-exodus-14"] },
     { "from": "part-exodus", "to": "part-quran", "cause": "transmission", "confidence": "strong", "same": ["Moses, the staff, the sea, and the army"], "different": ["In Exodus, a wind works for a whole night", "In the Qur'an, he strikes the sea"], "explanation": "The Qur'an tells the same event. For Jews it is the center of Passover. Many Muslims fast on the day of Ashura to remember it.", "sourceIds": ["quran-26", "jps-exodus-14", "wiki-red-sea"] }
   ],
   "agree": "Water is a border between danger and safety. A power that is stronger than nature opens the way.",
