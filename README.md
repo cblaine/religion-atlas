@@ -25,7 +25,7 @@ There is no build step, and there is nothing to install.
 | `data/index.json` | Traditions, families, dates, and short entries |
 | `data/links.json` | Connections, with cause, confidence, and sources |
 | `data/themes/` | The first seven themes, in the long format |
-| `data/theme-sets/` | The other 51 themes, in the short format. Each file has several themes and their links. |
+| `data/theme-sets/` | The other 54 themes, in the short format. Each file has several themes and their links. |
 | `data/bible.json` | Bible passages in the order of the books, with their themes |
 | `data/source-sets.json` | Short lists of sources. `js/sources.js` makes the full records. |
 | `js/expand.js` | Changes the short format into the long format when the site loads |
@@ -76,3 +76,5 @@ These checks cannot confirm that a claim is true.
 **Caution:** Do not publish the folder `research/cache`. It contains full texts from other sites, and some have copyright. The file `.gitignore` keeps it out of a Git repository.
 
 The site needs only `index.html`, `css/`, `js/`, `data/`, `images/`, and `vendor/`. Any static host can serve them.
+
+The workflow `.github/workflows/pages.yml` publishes these files on GitHub Pages after each push to `main`. In the repository settings, under "Pages", the source must be "GitHub Actions".

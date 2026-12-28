@@ -62,6 +62,14 @@ You asked for a pass to start filling the "Not researched" places.
 - **No good source.** I found too little for the births of Laozi and Guru Nanak, so I did not write them.
 - **Earlier gaps.** Four creation versions had no answer about people or about the split of heaven and earth. They have it now.
 
+## Sixth request: GitHub
+
+You asked for a Git repository and a GitHub page, and you made the repository public.
+
+- **Only the site files** go to the GitHub page. The documents and the tools stay visible in the repository.
+- **The downloaded texts** in `research/` are not in the repository, because some have copyright.
+- **No license.** The repository has no license for your own work. This is your decision.
+
 ## Content
 
 - **Status for each section.** The origin accounts can be source-checked while the rest of a tradition page is a draft. The page shows a label for each part.
@@ -104,7 +112,6 @@ You asked for a pass to start filling the "Not researched" places.
 
 ## Not done
 
-- No publication. You did not ask for it. The project is a local Git repository since 2026-12-27, at your request.
 - No expert and no member of a tradition reviewed the content.
 - I tested only in Chrome. Firefox and Safari are not tested.
 - I did not test with a real screen reader.
