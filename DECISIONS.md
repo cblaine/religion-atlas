@@ -70,13 +70,24 @@ You asked for a Git repository and a GitHub page, and you made the repository pu
 - **The downloaded texts** in `research/` are not in the repository, because some have copyright.
 - **No license.** The repository has no license for your own work. This is your decision.
 
+## Seventh request: more "Not researched" places
+
+You asked for more answers in the themes.
+
+- **Result.** 166 more places have an answer: 148 new versions and 18 notes. Of 1,037 places, 467 are still "Not researched" (633 before).
+- **Sources.** I added 111 sources: 108 Wikipedia articles and 3 suras of the Qur'an. I compared the main details of the new texts with these sources, and I removed claims that I could not find.
+- **Dates.** Many dates of the new versions come from general knowledge. The page shows "Date not checked" for them.
+- **Loose matches.** Some versions are near to the theme, but not the same. Examples are the Eight Immortals (they cross the sea) and Kirta (one visit to a shrine). The sign "~" in the table and the notes show this.
+- **Links.** I added only four links. In each case, the later text uses the older text directly. The other new versions have no link, because I did not research a connection.
+- **Remaining places.** Most are special stories, such as the wise judge or the plagues. I did not write "absent" without a source.
+
 ## Content
 
 - **Status for each section.** The origin accounts can be source-checked while the rest of a tradition page is a draft. The page shows a label for each part.
 - **Dates from general knowledge.** Many story dates did not come from an opened source. The page shows "Date not checked".
 - **Connections without a source** always have the level "speculative" and the status "draft".
 - **Paraphrase for texts with copyright.** The Popol Vuh translation of 1950 is not quoted. The page links to it.
-- **Quotations.** A program compared all 238 quotations with the downloaded sources, word by word.
+- **Quotations.** A program compared all 256 quotations with the downloaded sources, word by word.
 - **Old translations.** Most quotations come from old public-domain translations. Some of their words are not modern.
 - **"Not researched" stays visible.** I did not fill these cells from memory.
 - **Two sources** are in the list, but no entry uses them. They have no "opened" date.
@@ -84,7 +95,7 @@ You asked for a Git repository and a GitHub page, and you made the repository pu
 
 ## Data format: differences from the specification
 
-- All theme files load at the start. The river needs their dates and markers. All data files together are about 640 KB without compression.
+- All theme files load at the start. The river needs their dates and markers. All data files together are about 880 KB without compression.
 - The new themes use a short format. The README explains it.
 - The text of each short entry is in `index.json`, because one small file for each entry has no advantage.
 - Element states are short strings, such as `"present | Mount Nisir"`.

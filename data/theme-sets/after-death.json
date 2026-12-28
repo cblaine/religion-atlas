@@ -24,6 +24,9 @@
       "retelling": "The Romans kill Jesus on a cross, and a friend puts him in a grave. After the Sabbath, three women go there with oil. The stone is not in its place. A young man in white says that he is not here, and that he rose. They run away in fear. Paul writes that Jesus appeared to Peter, to the twelve, and to more than five hundred people.",
       "passages": [["He has risen. He is not here.", "Mark 16:6", "web-mark-16-1-8"], ["But now Christ has been raised from the dead. He became the first fruits of those who are asleep.", "1 Corinthians 15:20", "web-1-corinthians-15-1-28"]],
       "elements": ["+ Jesus of Nazareth, a historical person", "+ The Roman cross", "+ His mother, women, and students", "+ Once, and forever", "+ Forgiveness, and life for all"], "sourceIds": ["web-mark-16-1-8", "web-1-corinthians-15-1-28", "wiki-resurrection"] },
+    { "id": "return-kama", "traditionId": "hinduism", "title": "The god of love burns", "date": [-400, 1000, "epics and Puranas"],
+      "retelling": "Kamadeva, the god of love, shoots an arrow of flowers at Shiva, who meditates. Shiva opens his third eye, and the fire burns Kama to ash. His wife Rati loses him. Later he is born again on the earth as Pradyumna, the son of Krishna. One of his names means “he who has no body”.",
+      "elements": ["+ Kamadeva, the god of love", "+ The fire from Shiva's third eye", "+ His wife Rati", "+ He is born again as Pradyumna", "~ Love cannot be destroyed"], "sourceIds": ["wiki-kamadeva"] },
     { "id": "return-quetzalcoatl", "traditionId": "mesoamerican", "title": "Quetzalcoatl, the morning star", "date": [900, 1577, "written in the 16th century CE. The tradition is older."],
       "retelling": "In one tradition, the priest-king Quetzalcoatl is shamed by an enemy who makes him drunk. He goes to the sea in the east and burns himself. His heart goes up to the sky and becomes the morning star. Stories that he would return as a white man are mostly from the time after the Spanish conquest.",
       "elements": ["+ A god or a priest-king", "+ He burns himself", "? ", "~ As the planet Venus", "+ The path of the star"], "sourceIds": ["wiki-quetzalcoatl"] }
@@ -58,6 +61,20 @@
       "retelling": "The only son of Kisa Gotami dies. She carries him from house to house and asks for medicine. The Buddha asks for a handful of mustard seed, from a house where nobody has lost a person. All have mustard seed, but in each house somebody died. She understands. She buries her son and becomes a nun.",
       "passages": [["The mustard-seed must be taken from a house where no one has lost a child, husband, parent, or friend.", "Buddha, the Gospel (a modern collection)", "mustard-seed"]],
       "elements": ["+ An only son", "+ His mother", "- He stays dead, and she finds peace"], "sourceIds": ["mustard-seed", "wiki-kisa-gotami"] },
+    { "id": "raise-inanna", "traditionId": "mesopotamian", "title": "The water of life for Inanna", "date": [-2000, -1700, "Sumerian poem, c. 1900-1600 BCE"],
+      "retelling": "The goddess Inanna dies in the underworld. Her servant asks the gods for help, and only Enki helps. From the dirt below his fingernails he makes two small beings. They feel pity for the queen of the dead, who is in pain, and she offers them a gift. They ask for the body of Inanna. They sprinkle it with the food and water of life, and she stands up.",
+      "elements": ["+ The goddess Inanna", "+ Her servant, and Enki", "+ The food and water of life"], "sourceIds": ["wiki-inanna"] },
+    { "id": "raise-djedi", "traditionId": "egyptian", "title": "The magician Djedi", "date": [-1700, -1500, "Westcar Papyrus, c. 17th-16th century BCE"],
+      "retelling": "King Khufu hears about a very old man who can put a cut head back on a body. He invites Djedi to the palace. Djedi shows his art with a goose, another bird, and a bull. Their heads are cut off, and he joins them again. This is a story for pleasure, and only animals come back.",
+      "elements": ["~ A goose, a bird, and a bull", "+ King Khufu", "+ Magic joins head and body"], "sourceIds": ["wiki-westcar"] },
+    { "id": "raise-quran", "traditionId": "islam", "title": "A hundred years, and four birds", "date": [610, 632, "Qur'an 2, 7th century CE"],
+      "retelling": "A man sees a ruined town and asks how God can give it life again. God lets him die for a hundred years and wakes him. He thinks that only a day passed. In the next verse, Abraham asks to see how God gives life to the dead. He must put parts of four birds on different hills and call them. They come to him.",
+      "passages": [["Allah made him die a hundred years, then brought him back to life.", "Qur'an 2:259", "quran-2"]],
+      "elements": ["+ A man, his donkey, and four birds", "+ The man, and Abraham", "+ God joins the bones and calls them back"], "sourceIds": ["quran-2"] },
+    { "id": "raise-goats", "traditionId": "norse", "title": "The goats of Thor", "date": [900, 1241, "Prose Edda, 13th century CE"],
+      "retelling": "Thor stays with a farmer for a night. He kills the two goats that pull his wagon, and all eat them. In the morning he holds his hammer over the skins, and the goats stand up again. But one goat is lame, because the son of the farmer broke a bone.",
+      "passages": [["hallowed the goat-hides; straightway the he-goats rose up", "Prose Edda, Gylfaginning", "prose-edda-brodeur"]],
+      "elements": ["~ Two goats", "- Nobody asks. Thor does it himself.", "+ The hammer brings them back"], "sourceIds": ["prose-edda-brodeur"] },
     { "id": "raise-lazarus", "traditionId": "christianity", "title": "Lazarus", "date": [90, 110, "John 11, end of the 1st century CE"],
       "retelling": "Lazarus is sick, and his sisters Martha and Mary call Jesus. He comes when Lazarus is already four days in the grave. Martha says: if you had been here, he would live. Jesus says that he is the resurrection and the life. He weeps. Then he calls with a loud voice, and Lazarus comes out in his burial clothes.",
       "passages": [["Jesus wept.", "John 11:35", "web-john-11-1-44"], ["Lazarus, come out!", "John 11:43", "web-john-11-1-44"]],
@@ -69,7 +86,7 @@
     { "from": "raise-asclepius", "to": "raise-lazarus", "cause": "independent", "confidence": "speculative", "same": ["A healer and son of a god brings back the dead"], "different": ["Zeus punishes the healer", "In John, God sends the healer"], "explanation": "Early Christians and their critics already compared Jesus with Asclepius. The comparison was famous, but it does not show the origin of the story.", "sourceIds": ["wiki-asclepius", "apollodorus-3"], "status": "draft" }
   ],
   "agree": "Love does not accept death without a fight. Often it is a woman who does not go away.",
-  "disagree": "In the Bible, God can give life back. In Greece, the order of the world does not permit it. In India, Savitri wins with her mind. The Buddha gives no miracle, but insight.",
+  "disagree": "In the Bible, God can give life back. In Greece, the order of the world does not permit it. In India, Savitri wins with her mind. The Buddha gives no miracle, but insight. In the Egyptian and Norse stories, only animals come back.",
   "reflection": ["Which helps more: hope for a miracle, or the knowledge that all people mourn?"]
 },
 {
@@ -119,8 +136,8 @@
       "passages": [["they bind it with chains and cast it into prison", "The Secret Book of John", "gnosis-apocryphon-john"]],
       "elements": ["~ The rulers of this world, who are not just", "-", "+ Knowledge, not only deeds", "+ A new prison, or freedom", "+ After each death"], "sourceIds": ["gnosis-apocryphon-john"] }
   ],
-  "coverage": { "jainism": "absent", "taoism": "partial" },
-  "coverageNotes": { "jainism": "Jains say that no judge is necessary. Karma works by itself, as an apple falls when you let it go.", "taoism": "In a popular Taoist text, spirits record bad deeds and make the life of a person shorter. This judgment comes before death." },
+  "coverage": { "jainism": "absent", "taoism": "partial", "mesopotamian": "absent", "mesoamerican": "absent" },
+  "coverageNotes": { "mesopotamian": "In the Sumerian underworld, all souls have the same sad life, and deeds do not change it. Some later texts give the sun god the work of a judge there.", "mesoamerican": "For the Aztecs, the form of death decides the place after death. For example, soldiers who die in battle go with the sun.", "jainism": "Jains say that no judge is necessary. Karma works by itself, as an apple falls when you let it go.", "taoism": "In a popular Taoist text, spirits record bad deeds and make the life of a person shorter. This judgment comes before death." },
   "links": [
     { "from": "judge-chinvat", "to": "judge-quran", "cause": "unknown", "confidence": "disputed", "same": ["Scales, and in later Islam a thin bridge over the fire"], "different": ["In Iran, the soul crosses soon after death", "In the Qur'an, all wait for the last day"], "explanation": "The two religions lived together for centuries.", "arguments": ["For Iranian influence: the bridge as thin as a hair or a knife is very similar in both.", "Against simple copying: the Qur'an names scales but not this bridge, and scales are also known in Egypt and in Jewish texts."], "sourceIds": ["wiki-chinvat", "quran-101", "wiki-weighing-souls"], "status": "draft" },
     { "from": "judge-osiris", "to": "judge-quran", "cause": "unknown", "confidence": "speculative", "same": ["A scale weighs the life of a person"], "different": ["A light heart is good in Egypt", "In the Qur'an, heavy scales are good"], "explanation": "Scales of judgment also appear in Greek and Christian texts. The meaning of heavy and light even changed places. We did not find a study of the path from Egypt to the Qur'an.", "sourceIds": ["wiki-weighing-souls", "budge-book-dead", "quran-101"], "status": "draft" },

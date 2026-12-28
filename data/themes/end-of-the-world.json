@@ -121,8 +121,8 @@
       "sourceIds": ["wiki-five-suns"], "status": "source-checked"
     }
   ],
-  "coverage": { "mesopotamian": "not-researched", "canaanite": "not-researched", "sikhism": "not-researched", "confucianism": "not-researched" },
-  "coverageNotes": {},
+  "coverage": { "mesopotamian": "not-researched", "canaanite": "not-researched", "sikhism": "not-researched", "confucianism": "partial" },
+  "coverageNotes": { "confucianism": "The Book of Rites describes a Great Unity, a time when all people shared and cared for each other. This is a picture of a good world, but the text does not put it after an end of the world." },
   "agree": "The end is seldom only destruction. Life becomes worse, families and morals break down, and then a renewal follows. In many traditions a figure comes to restore what is good.",
   "disagree": "The main difference is the shape of time. For Zoroastrians, Jews, Christians, and Muslims, history goes to one final goal. For Hindus, Buddhists, Jains, Stoics, and Aztecs, worlds or ages come one after the other. There is another difference: in the Zoroastrian text, all people become pure at the end. The Qur'an and Revelation describe a judgment with different results for good and evil people.",
   "reflection": ["Is time a line or a circle for you?", "Should the final justice punish evil people, or change them?"],

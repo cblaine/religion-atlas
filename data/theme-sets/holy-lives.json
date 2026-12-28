@@ -1,6 +1,6 @@
 [
 {
-  "id": "miraculous-birth", "type": "story", "name": "The miraculous birth", "status": "source-checked",
+  "id": "miraculous-birth", "coverage": { "canaanite": "partial", "confucianism": "partial" }, "coverageNotes": { "canaanite": "In texts from Ugarit, Danel and King Kirta have no son, and the god El promises them children. The birth itself is normal.", "confucianism": "In a legend, a qilin, a holy animal, came before the birth of Confucius. We did not research the full story of his birth." }, "type": "story", "name": "The miraculous birth", "status": "source-checked",
   "summary": "The birth of a holy person or a hero is not ordinary. A dream, light, gold, or a word of God is part of it.",
   "elements": ["Mother", "How it starts", "Sign", "Who the child is"],
   "versions": [
@@ -53,7 +53,7 @@
 },
 {
   "id": "temptation-of-the-holy-one", "type": "story", "name": "The holy one is tested", "status": "source-checked",
-  "summary": "Before a great work starts, an evil power offers wealth, power, or fear. The holy person says no.",
+  "summary": "Before a great work starts, someone offers wealth, power, or fear. Usually, the holy person says no.",
   "elements": ["Who is tested", "Who tests", "Offer or threat", "Answer"],
   "versions": [
     { "id": "tempt-buddha", "traditionId": "buddhism", "title": "Mara at the Bodhi tree", "date": [-200, 500, "early verses, and full stories in later texts"],
@@ -64,6 +64,21 @@
       "retelling": "The evil spirit sends a demon to kill Zarathustra, but he says his prayer and holds large stones. Then Angra Mainyu offers a deal. Leave the good religion, and you will rule the nations. Zarathustra refuses, also if it costs his life. His weapon is the holy word.",
       "passages": [["No! never will I renounce the good Religion of the worshippers of Mazda", "Vendidad 19.7", "vendidad-19"]],
       "elements": ["+ Zarathustra", "+ Angra Mainyu", "+ Power over nations", "+ The holy word"], "sourceIds": ["vendidad-19"] },
+    { "id": "tempt-menaka", "traditionId": "hinduism", "title": "Menaka and the sage", "date": [-400, 400, "epics"],
+      "retelling": "The sage Vishvamitra meditates with such power that the god Indra is afraid. Indra sends Menaka, the most beautiful dancer of heaven. The sage falls in love and forgets his meditation. They get a daughter, Shakuntala. In most stories of this theme, the holy person stays strong. Here he does not.",
+      "elements": ["+ The sage Vishvamitra", "+ Indra, with the dancer Menaka", "+ Beauty and love", "- He does not stay strong"], "sourceIds": ["wiki-menaka"] },
+    { "id": "tempt-lu", "traditionId": "taoism", "title": "The ten tests of Lü Dongbin", "date": [900, 1400, "stories about a man of the Tang dynasty"],
+      "retelling": "Lü Dongbin falls asleep while his millet cooks. In a dream he lives a whole life with success, riches, and then ruin. He wakes, and the millet is not ready. He understands and wants to follow the Way. The immortal Zhongli Quan tests him ten times. Then he teaches him, and Lü Dongbin becomes immortal.",
+      "elements": ["+ Lü Dongbin, one of the Eight Immortals", "+ His teacher Zhongli Quan", "+ Ten tests", "+ He passes all of them"], "sourceIds": ["wiki-lu-dongbin"] },
+    { "id": "tempt-jamarat", "traditionId": "islam", "title": "Stones against the devil", "date": [632, 2026, "part of the hajj until today"],
+      "retelling": "Muslim tradition says that the devil came to Abraham when he wanted to obey God. The angel Jibril told him to throw stones, and the devil went away. This happened three times. Today, pilgrims near Mecca throw small stones at three walls. The test of one man became an act for all.",
+      "elements": ["+ Abraham", "+ The devil", "+ Do not obey God", "+ He throws stones"], "sourceIds": ["wiki-stoning-devil"] },
+    { "id": "tempt-parshva", "traditionId": "jainism", "title": "Rain on Parshvanatha", "date": [-300, 1000, "Jain texts about an earlier teacher"],
+      "retelling": "Parshvanatha, the twenty-third teacher, stands in deep meditation. An old enemy from earlier lives sends heavy rain, and the water rises up to his neck. The snake god Dharanendra puts his many heads over him like a roof. Parshvanatha feels no hate for the enemy and no pride about the help.",
+      "elements": ["+ Parshvanatha", "+ An enemy from earlier lives", "+ A storm that can kill him", "+ He stays calm"], "sourceIds": ["wiki-parshvanatha"] },
+    { "id": "tempt-heracles", "traditionId": "greek", "title": "Heracles at the crossroads", "date": [-420, -360, "Prodicus, in a text of Xenophon"],
+      "retelling": "The young Heracles sits at a place where two roads meet. Two women come to him. Vice promises a pleasant and easy life. Virtue promises a hard life, but with honor. He must choose his road. This is a lesson of a teacher and not an old myth. Later writers and painters loved it.",
+      "elements": ["+ The young Heracles", "+ A woman with the name Vice", "+ An easy life", "~ He must choose"], "sourceIds": ["wiki-heracles-crossroads"] },
     { "id": "tempt-jesus", "traditionId": "christianity", "title": "Jesus in the desert", "date": [70, 100, "Matthew 4, late 1st century CE"],
       "retelling": "After his baptism, Jesus fasts for forty days in the desert. The devil says: make bread from these stones. Throw yourself from the temple, because angels will hold you. Pray to me, and I will give you all kingdoms. Each time Jesus answers with a sentence from the book of Deuteronomy. The devil leaves, and angels serve him.",
       "passages": [["Man shall not live by bread alone, but by every word that proceeds out of the mouth of God.", "Matthew 4:4", "web-matthew-4-1-11"]],
@@ -74,11 +89,11 @@
     { "from": "tempt-buddha", "to": "tempt-jesus", "cause": "independent", "confidence": "speculative", "same": ["A lonely place, hunger or effort, three attacks", "A new teacher starts his work after it"], "different": ["Mara is the power of desire and death", "The devil is an enemy of God"], "explanation": "Some writers proposed Buddhist influence on the gospels. We did not find evidence for it in the sources that we read.", "sourceIds": ["carus-mara", "web-matthew-4-1-11"] }
   ],
   "agree": "A teacher must first defeat the enemy inside or outside. The largest danger is not pain, but an attractive offer.",
-  "disagree": "Jesus and Zarathustra obey God against his enemy. The Buddha does not call a god. He understands desire, and then it has no power. For Buddhists, Mara can also be a picture of our own mind.",
+  "disagree": "Jesus and Zarathustra obey God against his enemy. The Buddha does not call a god. He understands desire, and then it has no power. For Buddhists, Mara can also be a picture of our own mind. The sage Vishvamitra does not stay strong. For Lü Dongbin, the one who tests him is his teacher.",
   "reflection": ["Which of the offers would be hard for you to refuse?"]
 },
 {
-  "id": "wonders-of-water-and-food", "type": "story", "name": "Walk on water, feed the crowd", "status": "source-checked",
+  "id": "wonders-of-water-and-food", "coverage": { "confucianism": "absent" }, "coverageNotes": { "confucianism": "The Analects (7.20) say that Confucius did not speak about extraordinary things and spiritual beings." }, "type": "story", "name": "Walk on water, feed the crowd", "status": "source-checked",
   "summary": "A holy person walks on water, or a little food is enough for many people.",
   "elements": ["Walks on water", "Food for many", "Purpose"],
   "versions": [
@@ -93,6 +108,18 @@
     { "id": "wonder-dionysus", "traditionId": "greek", "title": "The wine of Dionysus", "date": [-400, 200, "classical to Roman period"],
       "retelling": "Dionysus is the god of wine. Greek writers tell that empty jars stood in a closed temple overnight, and that they were full of wine in the morning. In a play of Euripides, his followers hit the ground, and water, wine, and milk come out.",
       "elements": ["-", "~ Wine from empty jars", "+ The god shows that he is near"], "sourceIds": ["wiki-cana", "wiki-dionysus"] },
+    { "id": "wonder-akshaya", "traditionId": "hinduism", "title": "The pot that is never empty", "date": [-400, 400, "Mahabharata"],
+      "retelling": "The five Pandava brothers live in the forest, and many guests come to them. The sun god gives them a pot. Each day it gives food for all until Draupadi, their wife, eats. One day a holy man comes with many students after her meal. Krishna finds one small grain in the pot and eats it. Then all the guests are full.",
+      "elements": ["- No", "+ Food for all guests each day", "+ To help faithful people in need"], "sourceIds": ["wiki-akshaya-patra"] },
+    { "id": "wonder-muhammad", "traditionId": "islam", "title": "Water and food for the soldiers", "date": [700, 900, "hadith collections"],
+      "retelling": "In the hadith, Muhammad gives food and water in a wonderful way several times. At Tabuk, water comes out for thousands of thirsty soldiers. At Hudaybiyyah, a dry well fills with water again. The oldest reports about his life had almost no miracles. Hundreds of them came later.",
+      "elements": ["- No", "+ Food and water for many people", "+ To help his people in need"], "sourceIds": ["wiki-miracles-muhammad"] },
+    { "id": "wonder-saehrimnir", "traditionId": "norse", "title": "The meat of Valhalla", "date": [900, 1241, "Eddas, written in the 13th century CE"],
+      "retelling": "Each evening, the dead heroes in Valhalla eat the meat of the animal Saehrimnir. A cook prepares it in a great pot. The next day the animal is whole again. So there is always enough food for all, until the last battle. This is not a wonder of a holy person. It is a part of the world of the gods.",
+      "elements": ["- No", "+ Meat for all heroes each day", "- To make them ready for war"], "sourceIds": ["wiki-saehrimnir"] },
+    { "id": "wonder-eight", "traditionId": "taoism", "title": "The Eight Immortals cross the sea", "date": [1300, 1600, "stories of the Yuan and Ming dynasties"],
+      "retelling": "The Eight Immortals come to the sea. They could go over it on their clouds. But one of them has a better idea: each one must use a different power. So each immortal goes over the water with a special thing. A Chinese saying comes from this story. It is about people who all show what they can do.",
+      "elements": ["~ They cross the sea with special things", "- No", "~ To show their different powers"], "sourceIds": ["wiki-eight-immortals"] },
     { "id": "wonder-jesus", "traditionId": "christianity", "title": "Bread, fish, wine, and the lake", "date": [65, 110, "gospels, second half of the 1st century CE"],
       "retelling": "A large crowd follows Jesus to an empty place. He has five loaves and two fish. He gives thanks, and five thousand men, with women and children, eat. Twelve baskets are left. That night, he walks on the lake to the boat of his students. Peter tries it too, and he sinks when he is afraid. At a wedding in Cana, he changes water into wine.",
       "passages": [["They all ate, and were filled. They took up twelve baskets full of that which remained left over from the broken pieces.", "Matthew 14:20", "web-matthew-14-13-33"]],
@@ -104,7 +131,7 @@
     { "from": "wonder-dionysus", "to": "wonder-jesus", "cause": "transmission", "confidence": "disputed", "same": ["A wonder with wine"], "different": ["Jesus changes water at a Jewish wedding"], "explanation": "People around Galilee could know the cult of Dionysus.", "arguments": ["For a relation: some scholars think that John knew the plays about Dionysus and answered them.", "Against it: others point to the Jewish background of John. In the prophets, wine is a sign of the time of God."], "sourceIds": ["wiki-cana", "wiki-dionysus", "web-john-2-1-11"] }
   ],
   "agree": "Water and hunger are old dangers. A holy person has power over them, and a gift becomes more when people share it.",
-  "disagree": "For Christians, the signs show who Jesus is. For Buddhists, such powers are possible, but they are not the goal. Dionysus gives wine to show his own power.",
+  "disagree": "For Christians, the signs show who Jesus is. For Buddhists, such powers are possible, but they are not the goal. Dionysus gives wine to show his own power. The pot of the Pandavas helps poor hosts. The meat in Valhalla feeds soldiers for the last battle.",
   "reflection": ["Is the miracle that bread appears, or that people share it?"]
 },
 {
@@ -152,6 +179,13 @@
     { "id": "shep-krishna", "traditionId": "hinduism", "title": "Krishna, the cowherd", "date": [100, 1000, "Puranas, first millennium CE"],
       "retelling": "Krishna grows up with people who keep cows. He plays the flute, and all come to him. When a terrible rain falls, he lifts the hill Govardhana. People and cows are safe below it. One of his names is Govinda, the friend of cows.",
       "elements": ["+ Krishna", "+ Cows, and all who love him", "+ He protects and plays"], "sourceIds": ["wiki-krishna"] },
+    { "id": "shep-thomas", "traditionId": "gnosticism", "title": "The largest sheep", "date": [60, 250, "Gospel of Thomas 107"],
+      "retelling": "In the Gospel of Thomas, a shepherd has a hundred sheep. The largest one goes away. He leaves the ninety-nine and looks for it until he finds it. In Luke, the lost sheep is a sinner who comes back. Here it is the largest one, and he loves it more than the others.",
+      "passages": [["I care for you more than the ninety-nine.", "Gospel of Thomas 107", "gnosis-thomas"]],
+      "elements": ["+ The kingdom is like a shepherd", "+ A hundred sheep", "+ He looks for the largest one"], "sourceIds": ["gnosis-thomas"] },
+    { "id": "shep-ahuna", "traditionId": "zoroastrianism", "title": "A pastor for the poor", "date": [-1200, -600, "Ahuna Vairya, Old Avestan"],
+      "retelling": "The Ahuna Vairya is the most holy prayer of the Zoroastrians. It is short, very old, and difficult to translate. In its last line, power belongs to the Lord, and he is given as a pastor for the poor. So here, too, a shepherd is a picture for one who protects the weak.",
+      "elements": ["~ The Lord, or a leader whom he gives", "+ The poor", "~ He protects them"], "note": "Translations of this prayer are very different.", "sourceIds": ["wiki-ahuna-vairya"] },
     { "id": "shep-jesus", "traditionId": "christianity", "title": "I am the good shepherd", "date": [90, 110, "John 10, end of the 1st century CE"],
       "retelling": "Jesus says that he is the good shepherd. He knows his sheep, and they know his voice. A man who works only for money runs away from the wolf. The good shepherd gives his life for the sheep. He also has other sheep that do not belong to this group.",
       "passages": [["I am the good shepherd. The good shepherd lays down his life for the sheep.", "John 10:11", "web-john-10-1-18"]],

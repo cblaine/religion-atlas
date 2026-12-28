@@ -99,7 +99,25 @@
     "thesmophoria": "Thesmophoria", "bigu": "Bigu (grain avoidance)", "aztec-religion": "Aztec religion",
     "eleusis": "Eleusinian Mysteries", "abydos": "Abydos, Egypt", "chak-chak": "Chak Chak, Yazd", "shikharji": "Shikharji", "golden-temple": "Golden Temple", "pilgrimage": "Pilgrimage", "sacred-cenote": "Sacred Cenote",
     "blot": "Blót", "yasna": "Yasna", "ancestor-china": "Ancestor veneration in China", "sandhya": "Sandhyavandanam", "samayika": "Samayika", "amrit-sanchar": "Amrit Sanskar",
-    "hatshepsut": "Hatshepsut", "karna": "Karna", "mahavira": "Mahavira", "sheol": "Sheol", "sikh-fasting": "Prohibitions in Sikhism"
+    "hatshepsut": "Hatshepsut", "karna": "Karna", "mahavira": "Mahavira", "sheol": "Sheol", "sikh-fasting": "Prohibitions in Sikhism",
+    "agganna": "Aggañña Sutta", "akshaya-patra": "Akshaya Patra", "apocalypse-paul": "Coptic Apocalypse of Paul", "asura-buddhism": "Asura (Buddhism)", "aun": "Aun", "bahubali": "Bahubali",
+    "barashnum": "Barashnûm", "bhima": "Bhima", "book-heavenly-cow": "Book of the Heavenly Cow", "chalchiuhtlicue": "Chalchiuhtlicue", "chariot-allegory": "Chariot Allegory", "charvaka": "Charvaka",
+    "confucius-temple": "Temple of Confucius", "contendings": "The Contendings of Horus and Seth", "datong": "Great Unity", "delphic-maxims": "Delphic maxims", "domalde": "Dómaldi", "eight-immortals": "Eight Immortals",
+    "epicureanism": "Epicureanism", "eteocles": "Eteocles", "fereydun": "Fereydun", "filial": "The Twenty-four Filial Exemplars", "fire-temple": "Fire temple", "gah": "Gāh",
+    "ganymede": "Ganymede (mythology)", "gospel-philip": "Gospel of Philip", "greek-pyramids": "Greek pyramids", "guan-ju": "Guan ju", "gurdwara": "Gurdwara", "guru-nanak": "Guru Nanak",
+    "harut": "Harut and Marut", "heracles-crossroads": "Hercules at the crossroads", "hero-twins": "Maya Hero Twins", "horus": "Horus", "hou-ji": "Hou Ji", "huginn": "Huginn and Muninn",
+    "humbaba": "Humbaba", "hvare": "Hvare-khshaeta", "iconostasis": "Iconostasis", "jain-temple": "Jain temple", "jayadratha": "Jayadratha", "jingzuo": "Jing zuo",
+    "kamadeva": "Kamadeva", "kirta": "Legend of Keret", "kunala": "Kunala", "kurukshetra": "Kurukshetra War", "lalo": "Bhai Lalo", "layla": "Layla and Majnun",
+    "lu-dongbin": "Lü Dongbin", "luqman": "Luqman", "mandate": "Mandate of Heaven", "marzeah": "Marzēaḥ", "menaka": "Menaka", "minos": "Minos",
+    "miracles-muhammad": "Miracles of Muhammad", "moloch": "Moloch", "moon-rabbit": "Moon rabbit", "mythical-languages": "Mythical origins of language", "nafs": "Nafs", "nahusha": "Nahusha",
+    "nezahualcoyotl": "Nezahualcoyotl (tlatoani)", "noah-islam": "Noah in Islam", "oedipus": "Oedipus", "offering-formula": "Ancient Egyptian offering formula", "panchatantra": "Panchatantra", "parshvanatha": "Pārśvanātha",
+    "prithi-chand": "Prithi Chand", "ptolemy-gnostic": "Ptolemy (gnostic)", "pyramid-texts": "Pyramid Texts", "quinametzin": "Quinametzin", "ratana-sutta": "Ratana Sutta", "ratatoskr": "Ratatoskr",
+    "rostam": "Rostam", "saehrimnir": "Sæhrímnir", "samudra": "Samudra Manthana", "sappho": "Sappho", "shapash": "Shapshu", "shun": "Emperor Shun",
+    "silvanus": "Teachings of Silvanus", "sinuhe": "Story of Sinuhe", "six-ages": "Six Ages of the World", "siyavash": "Siyâvash", "sol-norse": "Sól (Germanic mythology)", "stoning-devil": "Stoning of the Devil",
+    "stupa": "Stupa", "tamoanchan": "Tamoanchan", "tang-shang": "Tang of Shang", "templo-mayor": "Templo Mayor", "tezcatlipoca": "Tezcatlipoca", "theoxenia": "Xenia (Greek)",
+    "thor": "Thor", "three-ages": "Three Ages of Buddhism", "tirthankara": "Tirthankara", "tlaloc": "Tlāloc", "tlaltecuhtli": "Tlaltecuhtli", "tlazolteotl": "Tlazōlteōtl",
+    "tonatiuh": "Tōnatiuh", "trayastrimsa": "Trāyastriṃśa", "turin-list": "Turin King List", "uppsala": "Temple at Uppsala", "vendidad": "Vendidad", "vessantara": "Vessantara Jataka",
+    "vucub": "Vucub Caquix", "westcar": "Westcar Papyrus", "wudang": "Wudang Mountains", "xian": "Xian (Taoism)", "yang-zhu": "Yang Zhu", "zurvanism": "Zurvanism"
   },
   "hebrewBible": [
     "Genesis 2-3", "Genesis 4", "Genesis 5", "Genesis 6", "Genesis 18-19", "Genesis 22", "Genesis 39", "Genesis 41", "Exodus 2-3", "Exodus 7", "Exodus 14", "Exodus 20-21",
@@ -109,5 +127,5 @@
   "newTestament": [
     "Matthew 1:18-25", "Matthew 2:1-18", "Matthew 4:1-11", "Matthew 5:3-48", "Matthew 6:1-18", "Matthew 14:13-33", "Matthew 17:1-9", "Mark 1:4-11", "Mark 16:1-8", "Luke 1:26-38", "Luke 10:17-20", "Luke 15:11-32", "John 2:1-11", "John 10:1-18", "John 11:1-44", "Acts 1:1-11", "1 Corinthians 11:23-26", "1 Corinthians 15:1-28", "Revelation 12:1-9", "Revelation 20:11-15", "Revelation 22:1-5", "James 5:12", "Hebrews 13:10-14"
   ],
-  "quran": { "2": "The Cow", "5": "The Table Spread", "7": "The Heights", "12": "Joseph", "15": "Al-Hijr", "17": "The Night Journey", "19": "Mary", "20": "Ta Ha", "22": "The Pilgrimage", "26": "The Poets", "28": "The Story", "37": "Those Who Set the Ranks", "38": "Sad", "51": "The Winnowing Winds", "101": "The Calamity" }
+  "quran": { "2": "The Cow", "5": "The Table Spread", "7": "The Heights", "12": "Joseph", "15": "Al-Hijr", "17": "The Night Journey", "19": "Mary", "20": "Ta Ha", "22": "The Pilgrimage", "26": "The Poets", "27": "The Ant", "28": "The Story", "30": "The Romans", "31": "Luqman", "37": "Those Who Set the Ranks", "38": "Sad", "51": "The Winnowing Winds", "101": "The Calamity" }
 }

@@ -59,6 +59,14 @@
       "sourceIds": ["unesco-borobudur", "wiki-borobudur"], "status": "source-checked"
     },
     {
+      "id": "pyr-greek", "traditionId": "greek", "title": "The small pyramids of Argolis",
+      "date": { "earliest": -400, "latest": 200, "basis": "historical", "label": "The date is debated. Pausanias describes such buildings in the 2nd century CE." },
+      "retelling": "Greece also had a few small buildings in the form of a pyramid. The best known one stands at Hellinikon near Argos. The traveler Pausanias saw two similar buildings that are lost today. He writes that they were graves for soldiers. Modern researchers suggest other uses for the building at Hellinikon.",
+      "passages": [],
+      "elements": { "shape": "partial | Small, like a pyramid", "purpose": "uncertain | A grave, or another use", "summit": "uncertain", "tomb": "partial | For soldiers, not for a king", "mountain": "absent" },
+      "sourceIds": ["wiki-greek-pyramids"], "status": "source-checked"
+    },
+    {
       "id": "pyr-angkor", "traditionId": "hinduism", "title": "Angkor Wat, a temple mountain",
       "date": { "earliest": 1113, "latest": 1150, "basis": "historical", "label": "12th century CE" },
       "retelling": "Angkor Wat in Cambodia was first a Hindu temple and later became Buddhist. Its levels rise to five towers. The towers represent the five peaks of Mount Meru, the home of the gods. The walls and the moat represent the mountains and the ocean around it. Here the sacred mountain idea is clear.",
@@ -67,7 +75,7 @@
       "sourceIds": ["wiki-angkor-wat", "unesco-angkor"], "status": "source-checked"
     }
   ],
-  "coverage": { "canaanite": "not-researched", "zoroastrianism": "not-researched", "christianity": "not-researched", "islam": "not-researched", "jainism": "not-researched", "sikhism": "not-researched", "confucianism": "not-researched", "taoism": "not-researched", "greek": "not-researched", "norse": "not-researched" },
+  "coverage": { "canaanite": "not-researched", "zoroastrianism": "not-researched", "christianity": "not-researched", "islam": "not-researched", "jainism": "not-researched", "sikhism": "not-researched", "confucianism": "not-researched", "taoism": "not-researched", "norse": "not-researched" },
   "coverageNotes": {},
   "path": [
     { "date": "27th century BCE", "text": "Egypt builds the step pyramid of Djoser as a tomb.", "confidence": "strong", "versionId": "pyr-egypt", "sourceIds": ["wiki-djoser"] },

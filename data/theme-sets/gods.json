@@ -16,6 +16,12 @@
       "retelling": "In Genesis, there is only one God. He sees the violence of people, and he is sorry that he made them. He sends the flood, but he also warns Noah and saves him. No second god is necessary. The conflict is inside God: between justice and care.",
       "passages": [["for the earth is filled with violence through them; and, behold, I will destroy them with the earth.", "Genesis 6:13", "genesis-6-9-jps1917"]],
       "elements": ["+ God, because of human violence", "- The same God", "+ A warning and the plan of an ark", "+ A promise: no second flood"], "sourceIds": ["genesis-6-9-jps1917", "wiki-genesis-flood"] },
+    { "id": "help-ra", "traditionId": "egyptian", "title": "The red beer", "date": [-1350, -1100, "Book of the Heavenly Cow, New Kingdom"],
+      "retelling": "People make plans against the old sun god Ra. He sends the goddess Hathor, and she kills many of them. Then Ra feels pity for the others. At night he colors much beer red and lets it cover the fields. The goddess thinks that it is blood. She drinks it, becomes drunk, and forgets the people. So the rest of them live.",
+      "elements": ["+ The angry goddess Hathor", "~ Ra, who also sent her", "+ Beer with the color of blood", "+ Some people stay alive"], "sourceIds": ["wiki-book-heavenly-cow"] },
+    { "id": "help-shiva", "traditionId": "hinduism", "title": "The blue throat of Shiva", "date": [-400, 1000, "epics and Puranas"],
+      "retelling": "The gods and the asuras turn a mountain in the ocean of milk to get the drink of immortality. But first a poison comes out, and it can destroy all worlds. Shiva drinks it to protect them. The poison makes his throat blue. So one of his names is Nilakantha, “the blue-throated one”.",
+      "elements": ["~ A poison from the ocean, not an angry god", "+ Shiva", "+ He drinks the poison", "+ The three worlds are safe"], "sourceIds": ["wiki-samudra"] },
     { "id": "help-sophia", "traditionId": "gnosticism", "title": "Sophia against Yaldabaoth", "date": [120, 185, "2nd century CE"],
       "retelling": "In Gnostic stories, the god who made this world is not the highest God. He is Yaldabaoth, an ignorant and jealous ruler. He wants people to worship only him. When they do not, he sends a flood. His mother Sophia, whose name means Wisdom, works against him. Her light saves Noah. Again and again, helpers from above come to wake the light that is in people.",
       "passages": [["But Sophia opposed him in this point also, and Noah and his family were saved in the ark", "Irenaeus, Against Heresies 1.30.10", "irenaeus-1-30"]],
@@ -55,6 +61,9 @@
       "retelling": "The Qur'an asks people to think. The heavens and the earth were one piece, and God parted them. He made every living thing from water. He put firm hills in the earth and made the sky a safe roof. The verse is a sign of the power of one God, not a story about a family of gods.",
       "passages": [["the heavens and the earth were of one piece, then We parted them", "Qur'an 21:30", "quran-21-pickthall"]],
       "elements": ["+ One piece", "+ God", "? The verse does not explain it", "+ Living things from water"], "sourceIds": ["quran-21-pickthall"] },
+    { "id": "apart-tlaltecuhtli", "traditionId": "mesoamerican", "title": "The earth monster in two parts", "date": [1300, 1577, "Aztec tradition, written in the 16th century CE"],
+      "retelling": "Before our world, there is only the sea, and a hungry monster swims in it: Tlaltecuhtli. The gods Quetzalcoatl and Tezcatlipoca become two great snakes. They hold the monster from both sides and tear it into two parts. One part becomes the sky, and the other part becomes the earth. Trees, flowers, and springs grow from her body.",
+      "elements": ["+ A sea with one monster", "+ Quetzalcoatl and Tezcatlipoca", "+ They tear the body into two parts", "+ Plants, springs, and human life"], "sourceIds": ["wiki-tlaltecuhtli"] },
     { "id": "apart-maori", "traditionId": "maori", "title": "Rangi and Papa", "date": [1300, 1850, "oral tradition, written in the 19th century CE"],
       "retelling": "Rangi, the sky father, and Papa, the earth mother, hold each other closely. Their sons live in the dark between them. One son wants to kill the parents. Tāne says that it is better to push them apart. The brothers try and fail. Then Tāne lies on his back and pushes with his legs. With cries of grief, the parents separate, and light comes in.",
       "elements": ["+ A close embrace", "+ Tāne, their son", "+ He pushes with his legs", "+ Light and room to move"], "note": "There are many versions. In the Taranaki region, the sea god Tangaroa separates them.", "sourceIds": ["wiki-rangi-papa"] }
@@ -70,7 +79,7 @@
   "reflection": ["Must something break before something new can live?"]
 },
 {
-  "id": "gods-divide-the-world", "checkedDates": [], "type": "story", "name": "The gods divide the world", "status": "source-checked",
+  "id": "gods-divide-the-world", "coverage": { "canaanite": "partial", "egyptian": "partial" }, "coverageNotes": { "canaanite": "In the Baal Cycle, the gods Baal, Yam, and Mot rule the storm, the sea, and the dead. But they fight for power, and they do not divide the world by a lot or an agreement.", "egyptian": "In the Contendings of Horus and Seth, a council of gods decides who gets the throne of Osiris. The story is about one throne, not about three parts of the world." }, "checkedDates": [], "type": "story", "name": "The gods divide the world", "status": "source-checked",
   "summary": "The highest powers do not rule everything together. Each one receives a part of the world.",
   "elements": ["Who divides", "The parts", "Method", "Conflict after it"],
   "versions": [
@@ -82,6 +91,9 @@
       "retelling": "Zeus orders Poseidon to leave the war at Troy. Poseidon is angry. He says that three brothers divided the world with lots. He received the sea, Hades the dark land of the dead, and Zeus the sky. The earth and Olympus belong to all three. Thus Zeus must stay in his own part. But in the end, Poseidon obeys.",
       "passages": [["Heaven and earth were divided into three parts, and each of us was to have an equal share.", "Iliad 15", "iliad-butler"]],
       "elements": ["+ Three brothers", "+ Sky, sea, and underworld", "+ Lots", "+ Poseidon does not want to obey"], "sourceIds": ["iliad-butler"] },
+    { "id": "divide-fereydun", "traditionId": "zoroastrianism", "title": "The three sons of Fereydun", "date": [977, 1010, "Shahnameh. The figure is much older."],
+      "retelling": "The Iranian king Fereydun rules the whole world. When he is old, he divides it among his three sons. Salm gets the west, Tur gets the lands of Central Asia, and Iraj, the youngest, gets Iran, the best part. The older brothers are jealous and kill Iraj. This murder starts long wars between Iran and Turan.",
+      "elements": ["~ A king, not gods", "+ The west, Central Asia, and Iran", "+ The father decides", "+ Two brothers kill the third"], "sourceIds": ["wiki-fereydun"] },
     { "id": "divide-deuteronomy", "traditionId": "judaism", "title": "The Most High and the nations", "date": [-900, -400, "Deuteronomy 32, first millennium BCE"],
       "retelling": "A song in Deuteronomy says that the Most High gave each nation its land. The people of Israel are the part of the LORD. The usual Hebrew text says that God set the borders by the number of the children of Israel. But an older copy from the Dead Sea says “sons of God”. Then each nation has its own heavenly being.",
       "passages": [["He set the borders of the peoples according to the number of the children of Israel", "Deuteronomy 32:8", "jps-deuteronomy-32-8-9"]],

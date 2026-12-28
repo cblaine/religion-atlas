@@ -1,6 +1,6 @@
 [
 {
-  "id": "divine-council", "type": "story", "name": "The council of the gods", "status": "source-checked",
+  "id": "divine-council", "coverage": { "zoroastrianism": "partial" }, "coverageNotes": { "zoroastrianism": "Ahura Mazda has six or seven great holy beings at his side, the Amesha Spentas. They help him, but we found no story in which they vote or decide against him." }, "type": "story", "name": "The council of the gods", "status": "source-checked",
   "summary": "The highest god does not decide alone. An assembly of divine beings meets, speaks, and judges.",
   "elements": ["Who leads", "Who sits in the council", "What it decides"],
   "versions": [
@@ -17,6 +17,15 @@
       "retelling": "God stands in the divine council and judges. He asks the other gods: how long will you help the wicked? Protect the poor and the child without a father. They do not understand. Then God says: you are gods, but you will die like men. In the book of Job, the sons of God also come before God, and the Accuser is with them.",
       "passages": [["God standeth in the congregation of God; in the midst of the judges He judgeth", "Psalm 82:1", "jps-psalms-82"]],
       "elements": ["+ God", "+ Gods, or judges, or angels", "+ The gods lose their place"], "note": "The meaning of the word elohim in this psalm is disputed. This Jewish translation of 1917 uses \"judges\".", "sourceIds": ["jps-psalms-82", "wiki-psalm-82", "jps-job-1-3"] },
+    { "id": "council-ennead", "traditionId": "egyptian", "title": "The court of the nine gods", "date": [-1160, -1100, "Chester Beatty Papyrus I, 20th Dynasty"],
+      "retelling": "After the death of Osiris, his son Horus and his brother Seth both want the throne. They go before the nine great gods, and the sun god leads the court. Each god gives an opinion, and they do not agree. Then Horus and Seth fight in several contests, and Horus wins each time. At the end, Horus becomes king.",
+      "elements": ["+ The sun god", "+ The Ennead, nine great gods", "+ Who will be king of Egypt"], "sourceIds": ["wiki-contendings"] },
+    { "id": "council-thirty-three", "traditionId": "buddhism", "title": "The thirty-three gods", "date": [-300, 500, "Buddhist texts"],
+      "retelling": "On top of Mount Sumeru lies the heaven of the thirty-three gods. Their king is Shakra, who has much in common with the Hindu god Indra. He listens to the Buddha and asks him questions. So this council has a teacher above it, and its gods also die at some time.",
+      "elements": ["+ Shakra", "+ Thirty-three gods", "? "], "sourceIds": ["wiki-trayastrimsa"] },
+    { "id": "council-popol-vuh", "traditionId": "mesoamerican", "title": "The makers talk in the dark", "date": [1554, 1558, "Popol Vuh, 16th century CE"],
+      "retelling": "At the start there is only the sky and the quiet sea. The makers Tepeu and Gucumatz meet in the dark. They talk, they think, and they agree. Then they say one word, and the earth rises. Later the gods discuss each new attempt to make people.",
+      "elements": ["~ Two makers together", "+ Gods of sky and sea", "+ To make the earth and people"], "sourceIds": ["popol-vuh-1-1"] },
     { "id": "council-norse", "traditionId": "norse", "title": "The council at the tree", "date": [900, 1270, "Eddas, written in the 13th century CE"],
       "retelling": "The Norse gods ride each day to the ash tree Yggdrasil. There they hold their court. In the poem Voluspa, the gods go to their seats and hold council about the names of night and day, about the dwarfs, and about broken promises. Human society had the same type of assembly.",
       "passages": [["Then sought the gods | their assembly-seats", "Voluspo 6", "voluspa-bellows"]],
@@ -88,7 +97,7 @@
   "reflection": ["What is chaos for you, and what keeps it back?"]
 },
 {
-  "id": "fallen-star", "type": "story", "name": "The one who falls from heaven", "status": "source-checked",
+  "id": "fallen-star", "coverage": { "norse": "partial" }, "coverageNotes": { "norse": "Loki lives with the gods and becomes their enemy. The gods bind him below a snake with poison until the end of the world. But he does not fall from the sky." }, "type": "story", "name": "The one who falls from heaven", "status": "source-checked",
   "summary": "A proud being wants the highest place. He falls from the sky.",
   "elements": ["Who falls", "What he wants", "Who stops him", "After the fall"],
   "versions": [
@@ -106,6 +115,15 @@
       "retelling": "The followers of Jesus tell him that demons obey them. He says that he saw Satan fall from heaven like lightning. Later Christian teachers connected this sentence with the star in Isaiah. The Latin Bible calls the star lucifer, the light-bringer. In this way, a word for the planet Venus became a name of the devil.",
       "passages": [["I saw Satan having fallen like lightning from heaven.", "Luke 10:18", "web-luke-10-17-20"]],
       "elements": ["+ Satan", "~ Pride, in later tradition", "+ God", "+ He fights against people"], "sourceIds": ["web-luke-10-17-20", "wiki-lucifer"] },
+    { "id": "fall-asuras", "traditionId": "buddhism", "title": "The drunk asuras", "date": [-300, 500, "Pali commentaries and other texts"],
+      "retelling": "Long ago, the asuras live on top of Mount Sumeru with the other gods. When Shakra becomes the king there, the asuras drink too much. Shakra throws them down to the foot of the mountain. When they see that they lost their home, they want to go back. So they fight against the gods again and again.",
+      "elements": ["+ The asuras", "~ Their old home", "+ Shakra", "+ They fight again and again"], "sourceIds": ["wiki-asura-buddhism"] },
+    { "id": "fall-nahusha", "traditionId": "hinduism", "title": "Nahusha, a king in heaven", "date": [-400, 400, "Mahabharata"],
+      "retelling": "Indra is not in heaven, so the gods make the human king Nahusha their ruler. He becomes proud and wants the wife of Indra. He even makes seven holy men carry him to her. The sage Agastya is angry and curses him. Nahusha falls from the sky and becomes a snake. Much later, he talks with Yudhishthira and becomes free.",
+      "elements": ["~ A human king in heaven", "+ The throne and the wife of Indra", "+ The curse of a sage", "+ A snake, until he is free"], "sourceIds": ["wiki-nahusha"] },
+    { "id": "fall-yaldabaoth", "traditionId": "gnosticism", "title": "The ruler in Tartaros", "date": [200, 350, "The Reality of the Rulers, 3rd century CE"],
+      "retelling": "The blind chief ruler says that he is the only god. Zoe, the daughter of Wisdom, answers that he is wrong. An angel of fire comes from her breath, binds him, and throws him down below the deep. His son Sabaoth sees this and is sorry for his father's deeds. He turns to Wisdom, and she gives him the seventh heaven.",
+      "elements": ["+ The chief ruler of this world", "+ To be the only god", "+ An angel of fire", "+ His son changes his mind"], "sourceIds": ["gnosis-archons"] },
     { "id": "fall-iblis", "traditionId": "islam", "title": "Iblis does not bow", "date": [610, 632, "Qur'an 7, 7th century CE"],
       "retelling": "God makes Adam from clay and commands all angels to bow. Iblis refuses: I am better than he is, because you made me from fire. God sends him down, because he has no right to be proud there. Iblis asks for time until the last day, and God gives it. He promises to lead people away from God.",
       "passages": [["I am better than him. Thou createdst me of fire while him Thou didst create of mud.", "Qur'an 7:12", "quran-7"]],
@@ -135,6 +153,18 @@
       "retelling": "The psalm praises God, who wears light like a coat. He makes the springs, the grass, the wine, and the bread. At night, the young lions look for food. When the sun rises, they lie down, and people go to work. All creatures wait for God. When he takes their breath, they die.",
       "passages": [["How manifold are Thy works, O LORD! In wisdom hast Thou made them all", "Psalm 104:24", "jps-psalms-104"]],
       "elements": ["+ God", "+ The lions look for food", "+ Animals, plants, and people", "- God made it"], "sourceIds": ["jps-psalms-104", "wiki-psalm-104"] },
+    { "id": "hymn-hvare", "traditionId": "zoroastrianism", "title": "The sun with fast horses", "date": [-600, -200, "Khorshed Yasht, Avesta"],
+      "retelling": "The sixth Yasht of the Avesta is a short hymn of seven verses for the sun, Hvare-khshaeta. The sun is immortal and full of glory, and it has fast horses. Later, Mithra became more important as the god of the sun. The sun is holy, but Ahura Mazda is higher.",
+      "elements": ["+ Hvare-khshaeta, the sun", "? ", "? ", "~ A holy being below Ahura Mazda"], "sourceIds": ["wiki-hvare"] },
+    { "id": "hymn-shapshu", "traditionId": "canaanite", "title": "Shapshu, lamp of the gods", "date": [-1400, -1200, "Ugarit, c. 14th-13th century BCE"],
+      "retelling": "In Ugarit, the sun is a goddess with the title “lamp of the gods”. Each night she goes through the land of the dead. So she can help Anat to find the body of Baal and to carry it. At the end, she stops the fight between Baal and Mot with a warning.",
+      "elements": ["+ The goddess Shapshu", "+ She goes through the land of the dead", "? ", "+ Yes, a goddess"], "note": "This is her part in a story. We did not find a long hymn to her.", "sourceIds": ["wiki-shapash"] },
+    { "id": "hymn-sol", "traditionId": "norse", "title": "Sol and the wolf", "date": [900, 1241, "Eddas, written in the 13th century CE"],
+      "retelling": "In Norse stories, the sun is a goddess, Sol. She drives a wagon with two horses across the sky, because a wolf runs behind her. At the end of the world, the wolf gets her. But first she has a daughter, who is as beautiful as she is. The daughter follows the same road in the new world.",
+      "elements": ["+ The goddess Sol", "~ A wolf follows her", "? ", "+ Yes, a goddess"], "note": "This is a story and not a hymn.", "sourceIds": ["wiki-sol-norse"] },
+    { "id": "hymn-tonatiuh", "traditionId": "mesoamerican", "title": "Tonatiuh, the fifth sun", "date": [1300, 1521, "Aztec period, until 1521 CE"],
+      "retelling": "For the Aztecs, the sun of our age is Tonatiuh. Four other suns came before him, and each one ended. The gods gave their lives so that he could move. The Aztecs believed that he needs human blood to go on. So thanks for the sun was here also a heavy duty.",
+      "elements": ["+ Tonatiuh", "? ", "+ All life needs him", "+ Yes, a god who needs food"], "sourceIds": ["wiki-tonatiuh"] },
     { "id": "hymn-gayatri", "traditionId": "hinduism", "title": "The Gayatri", "date": [-1500, -1000, "Rigveda 3.62.10, second millennium BCE"],
       "retelling": "One short verse of the Rigveda is spoken each day by millions of Hindus. It asks for the light of Savitar, the god who gives motion and life, like the sun. The person asks that this light will move their thoughts. Here the light outside becomes a light inside.",
       "passages": [["May we attain that excellent glory of Savitar the God: So May he stimulate our prayers.", "Rig Veda 3.62.10", "rigveda-3-62"]],
@@ -145,7 +175,7 @@
     { "from": "hymn-psalm104", "to": "hymn-gayatri", "cause": "independent", "confidence": "probable", "same": ["Praise for light and its source"], "different": ["A long view of nature", "One prayer for the mind"], "explanation": "Each culture that lives with the sun can find these words. No contact is necessary.", "sourceIds": ["jps-psalms-104", "rigveda-3-62"] }
   ],
   "agree": "Life depends on light. Thanks is the correct answer to the morning.",
-  "disagree": "For Akhenaten, the sun is god. For the psalm, the sun is a creature. For Mesopotamia, the sun is a judge. The Gayatri asks for light in the mind.",
+  "disagree": "For Akhenaten, the sun is god. For the psalm, the sun is a creature. For Mesopotamia, the sun is a judge. The Gayatri asks for light in the mind. The Aztecs believed that the sun also needs something from people.",
   "reflection": ["What do you say, or think, when the day starts?"]
 }
 ]
