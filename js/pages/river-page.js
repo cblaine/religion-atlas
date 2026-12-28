@@ -1,6 +1,6 @@
 // The home page: filters, the river, the side panel, the legend, and the list view.
 import { h, fill, hashFor, link, narrow, year } from '../util.js';
-import { db, detail, ends, linksOf, CAUSE, CONFIDENCE } from '../data.js';
+import { db, detail, ends, linksOf, startText, CAUSE, CONFIDENCE } from '../data.js';
 import { status, swatch, traditionLink, saveButton, linkRow, linkBody, linkTitle, causeTag, confidenceTag, lineSample, gate } from '../ui.js';
 import { createRiver } from '../river.js';
 import * as store from '../store.js';
@@ -73,7 +73,7 @@ export function riverPage(view, params) {
 
     drawControls(theme, small, total);
     drawPanel(theme, chosen, chosenLink);
-    drawLegend(theme || chosen);
+    drawLegend(theme || chosen, theme);
     drawList(visible);
 
     if (narrow()) { river?.destroy(); river = null; stage.classList.add('nophone'); return; }
@@ -134,7 +134,7 @@ export function riverPage(view, params) {
       .catch(() => summary.replaceChildren(h('p', { class: 'error' }, 'The summary did not load. Open the full page to try again.')));
     return [
       h('h2', {}, swatch(t), t.name),
-      h('p', { class: 'muted' }, t.region, '. Start: ', t.start.label, '. ', t.end ? `End: ${t.end.label}. ` : 'Living tradition. ', t.revival && `${t.revival.label}, from ${year(t.revival.from)}. `, t.mixedFrom && `${t.mixedFrom.label}.`),
+      h('p', { class: 'muted' }, t.region, '. Start: ', t.start.label, '. ', startText(t), ' ', t.end ? `End: ${t.end.label}. ` : 'Living tradition. ', t.revival && `${t.revival.label}, from ${year(t.revival.from)}. `, t.mixedFrom && `${t.mixedFrom.label}.`),
       summary,
       h('p', { class: 'row' }, link(hashFor('tradition', t.id), 'Open the full page', 'btn primary'),
         t.tier === 1 && h('button', { class: 'btn nophone', onclick: () => toggleBranches(t.id) }, filters.expanded.has(t.id) ? 'Hide branches' : 'Show branches')),
@@ -154,13 +154,18 @@ export function riverPage(view, params) {
     ];
   }
 
-  function drawLegend(withParallel) {
+  function drawLegend(withParallel, withTheme) {
     const conf = (c) => h('span', { class: 'key' }, lineSample({ group: 'lineage', confidence: c }), CONFIDENCE[c].name);
     fill(legend,
       h('div', { class: 'nophone' }, h('strong', {}, 'Streams'),
         h('span', { class: 'key' }, h('i', { class: 'w w1' }), 'local'), h('span', { class: 'key' }, h('i', { class: 'w w2' }), 'regional'), h('span', { class: 'key' }, h('i', { class: 'w w3' }), 'many regions'),
-        h('span', { class: 'key' }, h('i', { class: 'w wsoft' }), 'uncertain or gradual start'), h('span', { class: 'key' }, h('i', { class: 'w wdash' }), 'revival or mixed form'),
+        h('span', { class: 'key' }, h('i', { class: 'w wdash' }), 'revival or mixed form'),
         h('small', {}, 'Width shows the geographic reach, not the number of followers.')),
+      h('div', { class: 'nophone' }, h('strong', {}, 'How sure is the start?'),
+        h('span', { class: 'key' }, h('i', { class: 'w wmaybe' }), 'not certain: it started somewhere in the striped part'),
+        h('span', { class: 'key' }, h('i', { class: 'w wsoft' }), 'gradual: it grew step by step'),
+        h('span', { class: 'key' }, h('b', { class: 'wroots' }, '? ···'), 'older roots without a known date'),
+        withTheme && h('span', { class: 'key' }, h('b', { class: 'wrange' }, '├●┤'), 'possible time of a story')),
       h('div', {}, h('strong', {}, 'Evidence'), Object.keys(CONFIDENCE).map(conf)),
       withParallel && h('div', {}, h('strong', {}, 'Cause of similarity'), Object.values(CAUSE).map((c) => h('span', { class: 'key' }, h('b', { style: `color:${c.color}` }, c.icon), h('i', { class: 'w w1', style: `background:${c.color}` }), c.name))),
       h('div', { class: 'nophone' }, h('small', {}, 'Drag to move in time. Use Ctrl and the mouse wheel, or a pinch, to zoom. Events appear when you zoom in. With the keyboard: Tab, Enter, and B for branches.')));
@@ -172,7 +177,7 @@ export function riverPage(view, params) {
     const table = h('ol', { class: 'timeline' }, sorted.map((t) => {
       const from = db.links.filter((l) => l.group === 'lineage' && l.to === t.id);
       return h('li', {}, h('span', { class: 'when' }, t.start.label), traditionLink(t),
-        h('span', { class: 'muted' }, t.region, t.end ? `. Ended: ${t.end.label}` : ''),
+        h('span', { class: 'muted' }, t.region, t.end ? `. Ended: ${t.end.label}` : ''), startText(t) && h('small', { class: 'muted certain' }, startText(t)),
         from.length > 0 && h('ul', { class: 'plain' }, from.map((l) => h('li', {}, 'From ', link(hashFor('link', l.id), ends(l)[0].name), ' ', causeTag(l), ' ', confidenceTag(l)))));
     }));
     const old = list.querySelector('details');

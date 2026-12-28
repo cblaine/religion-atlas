@@ -1,5 +1,5 @@
 // Draws the timeline river. This file knows about layout and marks, not about pages.
-import { FAMILY_COLOR, CAUSE, CONFIDENCE, db, ends, detail } from './data.js';
+import { FAMILY_COLOR, CAUSE, CONFIDENCE, db, ends, detail, startKind, startText, olderRoots } from './data.js';
 import { year, mid } from './util.js';
 
 const d3 = window.d3;
@@ -13,12 +13,13 @@ const WIDTHS = { 1: [0, 8, 14, 22], 2: [0, 5, 8, 12] };
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
 const ramp = (y, a, b) => (b <= a ? (y >= a ? 1 : 0) : clamp((y - a) / (b - a), 0, 1));
 
-// Width of a stream in a given year: reach, soft start, and soft end.
+// Width of a stream in a given year: reach, gradual start, and gradual end.
+// An uncertain start keeps its full width, because a thin line looks like a small religion. It has stripes instead.
 export function widthAt(t, y) {
   const w = WIDTHS[t.tier];
   let v = w[t.reach[0].level];
   for (let i = 1; i < t.reach.length; i++) v += (w[t.reach[i].level] - w[t.reach[i - 1].level]) * ramp(y, t.reach[i].from, t.reach[i].from + 120);
-  v *= 0.18 + 0.82 * ramp(y, t.start.earliest, t.start.latest);
+  if (startKind(t) === 'gradual') v *= 0.18 + 0.82 * ramp(y, t.start.earliest, t.start.latest);
   if (t.end) v *= 1 - 0.94 * ramp(y, t.end.earliest, t.end.latest);
   return v;
 }
@@ -28,8 +29,10 @@ const first = (e) => e.detail < 2;
 
 const lastYear =(t) => (t.mixedFrom ? t.mixedFrom.from : t.end ? t.end.latest : END);
 
-function samples(t) {
-  const [a, b] = [Math.max(START, t.start.earliest), lastYear(t)];
+// The year in which the solid part of a stream starts.
+const firstYear = (t) => Math.max(START, startKind(t) === 'uncertain' ? t.start.latest : t.start.earliest);
+
+function samples(t, a, b) {
   const ys = new Set([a, b, t.start.latest, t.end?.earliest]);
   for (const r of t.reach) { ys.add(r.from); ys.add(r.from + 120); }
   for (let y = Math.ceil(a / 40) * 40; y < b; y += 40) ys.add(y);
@@ -45,8 +48,13 @@ export function createRiver(host, { onSelect, onLink, onVersion, onExpand }) {
   defs.append('marker').attr('id', 'arrow').attr('viewBox', '0 0 8 8').attr('refX', 7).attr('refY', 4).attr('markerWidth', 7).attr('markerHeight', 7)
     .attr('markerUnits', 'userSpaceOnUse').attr('orient', 'auto-start-reverse').append('path').attr('d', 'M0 0L8 4L0 8Z').attr('fill', 'context-stroke');
   const clip = defs.append('clipPath').attr('id', 'plot').append('rect');
+  const stripes = defs.append('g').selectAll('pattern').data(db.index.families).join('pattern').attr('id', (f) => `s-${f.id}`)
+    .attr('width', 7).attr('height', 7).attr('patternUnits', 'userSpaceOnUse').attr('patternTransform', 'rotate(45)');
+  stripes.append('rect').attr('width', 7).attr('height', 7).attr('fill', (f) => FAMILY_COLOR[f.id]).attr('opacity', 0.14);
+  stripes.append('rect').attr('width', 2.6).attr('height', 7).attr('fill', (f) => FAMILY_COLOR[f.id]);
   const gradients = defs.append('g');
   const back = svg.append('g');
+  const gRoots = svg.append('g').attr('class', 'roots').attr('aria-hidden', 'true'); // Outside the plot, because roots can be older than the scale.
   const plot = svg.append('g').attr('clip-path', 'url(#plot)');
   const gGrid = plot.append('g'), gLin = plot.append('g'), gStreams = plot.append('g'), gPar = plot.append('g');
   const gNames = plot.append('g').attr('class', 'names').attr('aria-hidden', 'true'); // Above the lines, so that the names stay readable.
@@ -152,6 +160,7 @@ export function createRiver(host, { onSelect, onLink, onVersion, onExpand }) {
       const n = enter.append('g').attr('class', 'stream').attr('tabindex', 0).attr('role', 'button').attr('data-key', (d) => `t:${d.t.id}`);
       n.append('rect').attr('class', 'hit').attr('fill', 'transparent');
       n.append('path').attr('class', 'dash');
+      n.append('path').attr('class', 'maybe');
       n.append('path').attr('class', 'body');
       n.append('g').attr('class', 'branches');
       n.append('g').attr('class', 'events');
@@ -165,14 +174,24 @@ export function createRiver(host, { onSelect, onLink, onVersion, onExpand }) {
       return n;
     });
     g.classed('faint', false).classed('dim', (d) => dim(d.t.id)).classed('selected', (d) => d.t.id === state.selected)
-      .attr('aria-label', (d) => `${d.t.name}. ${d.t.start.label}. ${d.t.region}.`).attr('aria-pressed', (d) => String(d.t.id === state.selected));
+      .attr('aria-label', (d) => `${d.t.name}. ${d.t.start.label}. ${startText(d.t)} ${d.t.region}.`).attr('aria-pressed', (d) => String(d.t.id === state.selected));
+    // Dots and a question mark: older roots without a date. Their length has no scale.
+    const roots = list.filter((d) => olderRoots(d.t) && x(Math.max(START, d.t.start.earliest)) >= BAND && x(Math.max(START, d.t.start.earliest)) < W - RIGHT);
+    gRoots.selectAll('g').data(roots, (d) => d.t.id).join((en) => {
+      const r = en.append('g');
+      [6, 13, 20].forEach((dx, i) => r.append('circle').attr('cx', -dx).attr('r', 2.6 - i * 0.5));
+      r.append('text').attr('x', -31).attr('y', 5).attr('text-anchor', 'middle').text('?');
+      return r;
+    }).classed('dim', (d) => dim(d.t.id)).attr('transform', (d) => `translate(${x(Math.max(START, d.t.start.earliest))},${d.y})`).attr('fill', (d) => FAMILY_COLOR[d.t.family]);
     const names = gNames.selectAll('text').data(list, (d) => d.t.id).join('text')
       .attr('class', (d) => `name${d.t.tier === 2 ? ' small' : ''}${dim(d.t.id) ? ' dim' : ''}${d.t.id === state.selected ? ' selected' : ''}`).text((d) => d.t.name).nodes();
     g.each(function (d, i) {
       const n = d3.select(this), t = d.t;
       const xs = Math.max(BAND, x(Math.max(START, t.start.earliest))), xe = Math.min(W - RIGHT, x(END));
       n.select('.hit').attr('x', xs - 4).attr('width', Math.max(12, xe - xs + 8)).attr('y', d.top).attr('height', t.tier === 1 ? 42 : 28);
-      n.select('.body').attr('d', path(samples(t).map((y) => ({ y, w: widthAt(t, y), c: d.y })))).attr('fill', `url(#g-${t.id})`);
+      const shape = (a, b) => path(samples(t, a, b).map((y) => ({ y, w: widthAt(t, y), c: d.y })));
+      n.select('.body').attr('d', shape(firstYear(t), lastYear(t))).attr('fill', `url(#g-${t.id})`);
+      n.select('.maybe').attr('d', startKind(t) === 'uncertain' ? shape(Math.max(START, t.start.earliest), t.start.latest) : null).attr('fill', `url(#s-${t.family})`).attr('stroke', FAMILY_COLOR[t.family]);
       const from = t.mixedFrom?.from ?? t.revival?.from;
       n.select('.dash').attr('d', from ? `M${x(from)},${d.y}L${x(END)},${d.y}` : null).attr('stroke', FAMILY_COLOR[t.family]).attr('stroke-width', from && t.mixedFrom ? 6 : 4);
       const label = d3.select(names[i]);
@@ -266,15 +285,23 @@ export function createRiver(host, { onSelect, onLink, onVersion, onExpand }) {
     const versions = theme ? theme.versions : [...db.versions.values()].filter((v) => used.has(v.id));
     const m = gMarks.selectAll('g.version').data(versions.filter((v) => rows.has(v.traditionId)), (v) => v.id).join((enter) => {
       const n = enter.append('g').attr('class', 'version').attr('tabindex', 0).attr('role', 'button').attr('data-key', (v) => `v:${v.id}`);
+      n.append('path').attr('class', 'range-halo');
+      n.append('path').attr('class', 'range');
       n.append('circle').attr('r', 14).attr('fill', 'transparent');
       n.append('circle').attr('class', 'dot').attr('r', 6.5);
       n.on('click', (e, v) => { e.stopPropagation(); if (first(e)) onVersion(v); })
         .on('keydown', (e, v) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onVersion(v); } })
-        .on('pointerenter focus', (e, v) => showTip(e, v.title, [db.traditions.get(v.traditionId).name, v.date.label, 'Select to read the story.']))
+        .on('pointerenter focus', (e, v) => showTip(e, v.title, [db.traditions.get(v.traditionId).name, v.date.label, v.date.latest > v.date.earliest && `Possible time: ${year(v.date.earliest)} to ${year(v.date.latest)}`, !v.dateChecked && 'Date not checked', 'Select to read the story.'].filter(Boolean)))
         .on('pointerleave blur', hideTip);
       return n;
     });
     m.attr('transform', (v) => { const p = pos(v); return `translate(${p.x},${p.y})`; }).attr('aria-label', (v) => `${v.title}, ${db.traditions.get(v.traditionId).name}`);
+    // The bar shows all years in which the story can have its origin. The dot is only the middle.
+    m.classed('wide-range', !!theme).selectAll('.range, .range-halo').attr('d', function () {
+      const v = d3.select(this.parentNode).datum(), c = pos(v).x;
+      const a = x(clamp(v.date.earliest, START, END)) - c, b = x(clamp(v.date.latest, START, END)) - c;
+      return b - a < 16 ? null : `M${a},-5V5M${a},0H${b}M${b},-5V5`;
+    });
     m.select('.dot').attr('fill', (v) => FAMILY_COLOR[db.traditions.get(v.traditionId).family]);
   }
 
@@ -285,7 +312,7 @@ export function createRiver(host, { onSelect, onLink, onVersion, onExpand }) {
   }
 
   function streamTip(e, t) {
-    showTip(e, t.name, [t.start.label, t.region, t.end ? `Ended: ${t.end.label}` : 'Living tradition', t.tier === 1 ? 'Select for details. Double-click for branches.' : 'Select for a short entry.']);
+    showTip(e, t.name, [t.start.label, startText(t), t.region, t.end ? `Ended: ${t.end.label}` : 'Living tradition', t.tier === 1 ? 'Select for details. Double-click for branches.' : 'Select for a short entry.']);
   }
   function linkTip(e, l) {
     const [a, b] = ends(l);
@@ -294,7 +321,7 @@ export function createRiver(host, { onSelect, onLink, onVersion, onExpand }) {
   function showTip(e, title, lines) {
     tip.attr('hidden', null).html('');
     tip.append('strong').text(title);
-    for (const l of lines) tip.append('span').text(l);
+    for (const l of lines.filter(Boolean)) tip.append('span').text(l);
     const box = root.node().getBoundingClientRect();
     const r = e.type === 'focus' ? e.target.getBoundingClientRect() : { left: e.clientX, bottom: e.clientY, width: 0 };
     const node = tip.node();

@@ -1,6 +1,6 @@
 // The full page of one tradition.
 import { h, hashFor, link, year } from '../util.js';
-import { db, detail, load, linksOf, versionsOf, CAUSE } from '../data.js';
+import { db, detail, load, linksOf, versionsOf, startText, CAUSE } from '../data.js';
 import { status, swatch, cite, sourceList, gate, figure, linkRow, saveButton, noteBox } from '../ui.js';
 
 const bullets = (items) => h('ul', {}, items.map((i) => h('li', {}, i)));
@@ -20,7 +20,7 @@ export async function traditionPage(view, id) {
     h('p', { class: 'row' }, saveButton(`tradition:${id}`), status(d ? d.status : t.dateStatus)),
     h('dl', { class: 'facts' },
       h('div', {}, h('dt', {}, 'Region'), h('dd', {}, t.region)),
-      h('div', {}, h('dt', {}, 'Start'), h('dd', {}, t.start.label)),
+      h('div', {}, h('dt', {}, 'Start'), h('dd', {}, t.start.label), startText(t) && h('dd', { class: 'muted small' }, startText(t))),
       h('div', {}, h('dt', {}, t.end ? 'End' : 'Today'), h('dd', {}, t.end ? t.end.label : 'Living tradition', t.revival && ` · ${t.revival.label} from ${year(t.revival.from)}`, t.mixedFrom && ` · ${t.mixedFrom.label}`)),
       h('div', {}, h('dt', {}, 'Related names'), h('dd', {}, t.otherNames.join(', ')))),
 

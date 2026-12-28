@@ -28,6 +28,8 @@
     { "id": "african", "name": "Africa and its diaspora" },
     { "id": "oceanian", "name": "Oceania" }
   ],
+  "gradualStarts": ["judaism", "christianity", "islam", "hinduism", "jainism", "sikhism", "confucianism", "taoism", "modern-pagan", "druze", "bahai", "rastafari", "manichaeism", "shinto", "vodou", "candomble", "santeria"],
+  "olderRoots": ["greek", "norse", "mesopotamian", "mesoamerican", "slavic", "finnish", "yazidism", "chinese-folk", "korean-shamanism", "tengrism", "inca", "lakota", "haudenosaunee", "navajo", "akan", "yoruba", "aboriginal-australian", "maori", "hawaiian"],
   "deepEvents": [
     { "year": -9600, "label": "Göbekli Tepe", "text": "Hunter-gatherers raise carved stone pillars in Anatolia, between 9600 and 8200 BCE. The site was probably used for rituals, perhaps for the dead.", "sourceIds": ["unesco-gobekli"], "status": "source-checked" }
   ],

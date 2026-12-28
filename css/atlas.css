@@ -89,6 +89,10 @@ textarea { width: 100%; font-family: var(--serif); font-size: 17px; }
 .deep text { font: 12.5px var(--sans); fill: var(--soft); } .deep circle { fill: var(--soft); }
 .stream, .lin, .par, .version, .event { cursor: pointer; }
 .stream { transition: opacity .15s; }
+.stream .maybe { stroke-width: 1.4; stroke-dasharray: 4 3; } .stream.selected .maybe { stroke: var(--ink); }
+.roots text { font: 700 16px var(--sans); } .roots .dim { opacity: .28; }
+.version .range { fill: none; stroke: var(--ink); stroke-width: 1.8; } .version .range-halo { fill: none; stroke: var(--leaf); stroke-width: 5; opacity: .8; }
+.version:not(.wide-range):not(:hover):not(:focus) .range, .version:not(.wide-range):not(:hover):not(:focus) .range-halo { display: none; }
 .name { font: 700 15px var(--sans); fill: var(--ink); paint-order: stroke; stroke: var(--leaf); stroke-width: 4px; stroke-linejoin: round; pointer-events: none; }
 .name.small { font-size: 13px; font-weight: 400; }
 .name.dim, .name.faint { opacity: .5; }
@@ -126,7 +130,7 @@ textarea { width: 100%; font-family: var(--serif); font-size: 17px; }
 .legend strong { color: var(--ink); }
 .key { display: inline-flex; align-items: center; gap: 6px; }
 .w { display: inline-block; width: 34px; height: 5px; background: var(--soft); border-radius: 3px; } .w2 { height: 9px; } .w3 { height: 14px; }
-.wsoft { height: 9px; background: linear-gradient(90deg, color-mix(in srgb, var(--soft) 12%, transparent), var(--soft)); } .wdash { height: 0; background: none; border-top: 4px dashed var(--soft); border-radius: 0; }
+.wsoft { height: 9px; background: linear-gradient(90deg, color-mix(in srgb, var(--soft) 12%, transparent), var(--soft)); } .wmaybe { height: 11px; border: 1px dashed var(--soft); border-radius: 0; background: repeating-linear-gradient(135deg, var(--soft) 0 2px, transparent 2px 6px); } .wroots, .wrange { letter-spacing: 1px; color: var(--soft); } .wrange { letter-spacing: -2px; margin-right: 3px; color: var(--ink); } .timeline .certain { display: block; } .wdash { height: 0; background: none; border-top: 4px dashed var(--soft); border-radius: 0; }
 .welcome { margin: 16px 20px 0; padding: 14px 20px; background: var(--leaf); border: 1px solid var(--line); border-left: 5px solid var(--red); }
 .welcome h2 { margin: 0; } .welcome p { max-width: 75ch; margin: 6px 0 12px; }
 .aslist, .nophone + section { margin: 0 20px 40px; } .aslist summary { cursor: pointer; font-family: var(--sans); }

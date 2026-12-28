@@ -119,6 +119,16 @@ You asked for anything that helps people understand and compare the religions, a
 - **Colors.** The dark mode has its own nine family colors. Adjacent lanes pass the color-vision test and the contrast test.
 - **Print.** A printed page always uses the light colors.
 
+## Eleventh request: uncertain early dates
+
+A reader wanted the river to show the uncertainty of early dates better.
+
+- **Uncertain start.** A striped part shows the full range of possible dates. Before, the stream was only thin there, and it looked like a small religion.
+- **Gradual start.** The stream still grows from thin to wide, but only if the steps are known.
+- **Older roots.** Three dots and a question mark stand before the stream. Their length has no scale.
+- **Stories.** If you select a theme, a bar shows the possible time of each story.
+- **Review this.** I selected the traditions for `gradualStarts` and `olderRoots` in `data/index.json` from the date labels of the atlas. All others are "uncertain". The ranges did not change.
+
 ## Content
 
 - **Status for each section.** The origin accounts can be source-checked while the rest of a tradition page is a draft. The page shows a label for each part.

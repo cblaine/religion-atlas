@@ -29,6 +29,7 @@ const linkIds = ids(links, 'links'), familyIds = ids(index.families, 'families')
 const versions = themes.flatMap((t) => t.versions), versionIds = ids(versions, 'versions');
 const questionIds = ids(questions, 'questions');
 ids(beliefs, 'beliefs'); ids(paths, 'paths');
+for (const k of ['gradualStarts', 'olderRoots']) for (const t of index[k]) need(traditionIds.has(t), k, `unknown tradition "${t}"`);
 const tier1 = index.traditions.filter((t) => t.tier === 1);
 const opened = new Set(sources.filter((s) => s.checkedOn).map((s) => s.id));
 

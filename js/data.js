@@ -2,6 +2,7 @@
 import { expandSources, SOURCE_LISTS } from './sources.js';
 import { expandTheme } from './expand.js';
 import { applyAdditions } from './additions.js';
+import { year } from './util.js';
 
 const files = new Map();
 
@@ -50,7 +51,20 @@ export function ends(l) {
   return [t(l.from), t(l.to)];
 }
 
-export const linksOf = (traditionId) => db.links.filter((l) => ends(l).some((t) => t.id === traditionId));
+// How well do we know the start? "gradual": known steps. "uncertain": one start, somewhere in the range. "exact": one year.
+export function startKind(t) {
+  if (t.start.earliest === t.start.latest) return 'exact';
+  return db.index.gradualStarts.includes(t.id) ? 'gradual' : 'uncertain';
+}
+export const olderRoots = (t) => db.index.olderRoots.includes(t.id);
+export function startText(t) {
+  const { earliest: a, latest: b } = t.start;
+  const kind = startKind(t);
+  const range = `${year(a)} and ${year(b)}`;
+  return [kind === 'gradual' && `Grew step by step between about ${range}.`, kind === 'uncertain' && `The start is not certain. It is probably between ${range}.`,
+    olderRoots(t) && 'It has older roots without a known date.'].filter(Boolean).join(' ');
+}
+export const linksOf =(traditionId) => db.links.filter((l) => ends(l).some((t) => t.id === traditionId));
 export const versionsOf = (traditionId) => [...db.versions.values()].filter((v) => v.traditionId === traditionId);
 
 // Splits "present | note" into its two parts.
