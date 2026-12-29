@@ -1,4 +1,4 @@
-// Joins the gap-pass results (data/additions.json) with the theme records, before they are expanded.
+// Joins the gap-pass results (data/additions.json, data/additions-2.json) with the theme records, before they are expanded.
 // The application and the tools use this file, so that both see the same data.
 // README.md explains the format.
 
@@ -9,7 +9,7 @@ export function applyAdditions(themes, additions) {
   const byId = new Map(themes.map((t) => [t.id, t]));
   const theme = (id) => {
     const t = byId.get(id);
-    if (!t) throw new Error(`additions.json names an unknown theme: "${id}"`);
+    if (!t) throw new Error(`An additions file names an unknown theme: "${id}"`);
     if (!t.gapsDone) Object.assign(t, { coverage: { ...t.coverage }, coverageNotes: { ...t.coverageNotes }, coverageSources: { ...t.coverageSources }, gapsDone: true });
     return t;
   };

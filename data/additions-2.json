@@ -1,0 +1,138 @@
+{
+  "greek": {
+    "notes": {
+      "rivers-of-paradise": ["partial", "The famous rivers of the Greeks are in the world of the dead: Styx, Acheron, Cocytus, Phlegethon, and Lethe. They are borders of death, not streams from a garden.", ["wiki-styx"]]
+    },
+    "searched": ["driving-out-spirits"]
+  },
+  "norse": {
+    "notes": {
+      "fire-that-does-not-burn": ["partial", "In the poem Grímnismál, a king puts the hidden Odin between two fires for eight nights. The fire burns his cloak. Then Odin says his name, and the king dies.", ["grimnismal"]],
+      "wise-child": ["partial", "The god Heimdall, with the name Rígr, teaches runes to a boy and calls him his son. The boy learns from a god. He does not teach the old men.", ["wiki-heimdall"]],
+      "born-a-second-time": ["partial", "In the poem Völuspá, the gods burn a woman, Gullveig, three times. Three times she is born again. She has no ritual, and she does not choose it.", ["wiki-freyja", "voluspa-bellows"]]
+    },
+    "searched": ["kingdoms-rise-and-fall", "debts-forgiven", "lament-for-the-city", "driving-out-spirits"]
+  },
+  "egyptian": {
+    "notes": {
+      "born-a-second-time": ["partial", "Osiris has the power to make people “to be born again”. This new birth is for the dead. We did not find a ritual of new birth for the living in our sources.", ["budge-book-dead"]]
+    },
+    "searched": ["deadly-letter", "fire-that-does-not-burn", "prison-doors-open", "shining-face", "wrestling-with-a-god"]
+  },
+  "mesopotamian": {
+    "versions": [
+      { "theme": "child-after-long-waiting", "id": "child-etana", "title": "Etana and the plant of birth", "date": [-2300, -650, "Akkadian texts, from the 3rd millennium BCE"],
+        "retelling": "King Etana has no child, and he wants one very much. He saves an eagle that is near death. The eagle takes him up into the sky, because the plant of birth is there. Then his son Balih is born and becomes king after him.",
+        "elements": ["+ King Etana", "~ He saves an eagle, and the eagle helps him", "+ The plant of birth from heaven", "+ Balih, the next king of Kish"], "sourceIds": ["wiki-etana"] }
+    ],
+    "notes": {
+      "fire-that-does-not-burn": ["partial", "The laws of Hammurabi use water, not fire. A person accused of a spell must jump into the holy river. If the river saves the person, the person is innocent.", ["hammurabi-johns"]],
+      "prison-doors-open": ["partial", "Ishtar is a prisoner in the world of the dead. The gods get her out, and she goes back through each gate. It is a way out of death, not out of a prison for faith.", ["ishtar-descent"]],
+      "one-body-many-parts": ["partial", "Marduk cuts the sea goddess Tiamat in two parts. One part becomes heaven, and the other becomes earth. The body is material for the world. It is not a picture of a people.", ["wiki-enuma"]]
+    },
+    "searched": ["wise-child", "born-a-second-time"]
+  },
+  "canaanite": {
+    "versions": [
+      { "theme": "dreams-from-god", "id": "dream-el", "title": "El dreams that Baal lives", "date": [-1500, -1180, "clay tablets from Ugarit"],
+        "retelling": "The god Baal is dead, and nothing grows. Then El, the father of the gods, has a dream. It tells him that Baal is alive, and soon Baal comes back. In another text from Ugarit, El comes to King Kirta in his sleep. He tells him how to find a wife and get a son.",
+        "elements": ["+ The god El, and also King Kirta", "+ Baal lives", "- Nobody must explain it", "+ In both stories, the dream is true"], "sourceIds": ["wiki-baal-cycle", "wiki-kirta"] }
+    ],
+    "notes": {
+      "lament-for-the-city": ["partial", "The last king of Ugarit wrote a letter about ships of the enemy: “my cities(?) were burned”. Soon the city fell. It is a call for help, not a song about the anger of a god.", ["wiki-ugarit"]],
+      "contest-of-powers": ["partial", "Baal fights the sea god Yam and wins the power of a king. Gods fight for power here. No prophet or priest gives a sign to the people.", ["wiki-baal-cycle"]]
+    },
+    "searched": ["kingdoms-rise-and-fall", "debts-forgiven", "deadly-letter", "fire-that-does-not-burn", "prison-doors-open", "shining-face", "driving-out-spirits", "ladder-to-heaven", "wrestling-with-a-god", "wisdom-beside-god", "wise-child", "one-body-many-parts", "born-a-second-time"]
+  },
+  "christianity": { "searched": ["deadly-letter"] },
+  "gnosticism": {
+    "versions": [
+      { "theme": "driving-out-spirits", "id": "spirits-valentinus", "title": "The heart is like an inn", "date": [140, 160, "a letter of Valentinus, 2nd century CE"],
+        "retelling": "The teacher Valentinus writes that the human soul is like an inn. Many evil spirits live in it. When the Father looks at it, the soul becomes holy and full of light. A person with such a heart is happy and will see God.",
+        "elements": ["~ Each human soul, not one sick person", "+ Many evil spirits", "~ The Father looks at the soul", "+ Only God, who is good"], "sourceIds": ["wiki-valentinianism"] },
+      { "theme": "born-a-second-time", "id": "rebirth-philip", "title": "Birth in the Gospel of Philip", "date": [150, 300, "2nd or 3rd century CE"],
+        "retelling": "The Gospel of Philip speaks about holy rites: baptism, oil, a meal, and the bridal chamber. It says that people are “born again through the Holy Spirit”. Scholars do not know exactly what the bridal chamber was. Perhaps it was a rite, and perhaps it was a picture.",
+        "elements": ["+ Members of the group", "+ Baptism, oil, and the bridal chamber", "+ Water and oil", "+ The unity that was lost comes back"], "sourceIds": ["wiki-gospel-philip"] }
+    ],
+    "notes": {
+      "treaty-with-god": ["partial", "In a Gnostic report, the covenant with Abraham does not come from the highest God. The lower creator Ialdabaoth makes it, so that people will serve him.", ["irenaeus-1-30"]],
+      "deadly-letter": ["partial", "In the Hymn of the Pearl, a king sends a sealed letter to his son in Egypt. This letter does not kill. It wakes the son from a deep sleep, and he remembers who he is.", ["gnosis-pearl"]],
+      "prison-doors-open": ["partial", "The Apocryphon of John says that the soul is in chains in a prison. It becomes free when it stops forgetting and gets knowledge. The prison is a picture of life in this world.", ["gnosis-apocryphon-john"]],
+      "ladder-to-heaven": ["partial", "In the Gnostic Apocalypse of Paul, Paul goes up through ten heavens. Gates open for him, and an official stops souls. The text has gates, but no ladder.", ["wiki-apocalypse-paul"]],
+      "child-after-long-waiting": ["partial", "One Gnostic report names Elizabeth, who had no children, and Mary. It says that Wisdom caused both births through the lower creator, who did not know this.", ["irenaeus-1-30"]],
+      "one-body-many-parts": ["partial", "The Apocryphon of John has a long list of powers. Each one makes one part of Adam: an eye, an ear, a tooth. The list does not teach people to work together.", ["gnosis-apocryphon-john"]]
+    },
+    "searched": ["kingdoms-rise-and-fall", "king-as-son-of-god", "debts-forgiven", "lament-for-the-city", "dreams-from-god", "contest-of-powers", "fire-that-does-not-burn", "wrestling-with-a-god", "god-of-the-storm", "rivers-of-paradise", "wise-child"]
+  },
+  "islam": {
+    "notes": {
+      "prison-doors-open": ["partial", "In sura 12, Joseph is in prison without guilt. No earthquake opens the door. He stays there for some years, until the king has a dream that Joseph can explain.", ["quran-12"]],
+      "healing-snake": ["partial", "In sura 7, the staff of Moses becomes a snake in front of Pharaoh. It is a sign of the power of God. It does not heal.", ["quran-7"]]
+    },
+    "searched": ["wisdom-beside-god"]
+  },
+  "zoroastrianism": {
+    "notes": {
+      "healing-snake": ["absent", "In the Book of Arda Viraf, snakes punish liars after death. The snake is on the side of evil here. We did not find a snake that heals.", ["wiki-arda-viraf"]],
+      "child-after-long-waiting": ["partial", "The first two people, Mashya and Mashyoi, live together for fifty years without desire. Then they have twins. They do not pray for a child, and no guest promises one.", ["bundahis-15"]],
+      "wrestling-with-a-god": ["partial", "In the Persian Book of Kings, Rostam wrestles with a strong young man. He does not know that this is his son Sohrab. The unknown opponent is a man, not a god.", ["wiki-rostam-sohrab"]]
+    },
+    "searched": ["debts-forgiven", "lament-for-the-city", "deadly-letter", "wise-child", "one-body-many-parts"]
+  },
+  "hinduism": { "searched": ["treaty-with-god", "debts-forgiven"] },
+  "jainism": {
+    "notes": {
+      "treaty-with-god": ["partial", "Monks and nuns take five great vows, and other Jains take small vows. A vow binds the person. It is not a contract with a god who gives something back.", ["wiki-jainism"]],
+      "contest-of-powers": ["partial", "The brothers Bharata and Bahubali decide a war with three contests: with the eyes, in the water, and with wrestling. Nobody must die. It is not a contest between two religions.", ["wiki-bahubali"]],
+      "wrestling-with-a-god": ["partial", "Bahubali wrestles with his brother Bharata and wins. The opponent is his brother, and he knows him.", ["wiki-bahubali"]],
+      "god-of-the-storm": ["partial", "An enemy sends rain without end against Parshvanatha, who meditates. The snake god Dharanendra covers him with his hoods. The storm is an attack, and no storm god is worshipped.", ["wiki-parshvanatha"]],
+      "rivers-of-paradise": ["partial", "Jains also honor Mount Kailash. Four rivers start near it: the Indus, the Sutlej, the Brahmaputra, and the Ghaghara. Our source does not give this a special Jain meaning.", ["wiki-kailash"]]
+    },
+    "searched": ["kingdoms-rise-and-fall", "king-as-son-of-god", "debts-forgiven", "lament-for-the-city", "deadly-letter", "fire-that-does-not-burn", "shining-face", "driving-out-spirits", "ladder-to-heaven", "child-after-long-waiting", "wisdom-beside-god", "wise-child", "born-a-second-time"]
+  },
+  "buddhism": {
+    "versions": [
+      { "theme": "fire-that-does-not-burn", "id": "fire-rabbit", "title": "The rabbit in the fire", "date": [-300, 400, "Jataka tales"],
+        "retelling": "An old man asks some animals for food. The rabbit can only find grass, so it jumps into the fire to give its own body. But the fire does not burn it. The old man is really the god Shakra. He draws the picture of the rabbit on the moon, so that everybody can see it.",
+        "elements": ["+ A rabbit", "~ It goes into the fire by its own choice", "~ The god Shakra made the test. The text does not say who stops the fire.", "+ Its picture is on the moon"], "sourceIds": ["wiki-moon-rabbit"] },
+      { "theme": "prison-doors-open", "id": "prison-mulian", "title": "Mulian breaks the walls of hell", "date": [700, 1000, "Chinese stories, about the 9th century CE"],
+        "retelling": "The monk Mulian looks for his mother in hell. The Buddha gives him a rod, and with it he breaks the walls of the prison. The prisoners of hell go free to a better birth. But his mother is not yet free. He must first give a great meal to the monks.",
+        "elements": ["~ The dead in hell", "+ A rod from the Buddha", "? ", "+ Compassion is stronger than hell"], "sourceIds": ["wiki-mulian"] }
+    ],
+    "searched": ["kingdoms-rise-and-fall", "debts-forgiven", "lament-for-the-city", "child-after-long-waiting", "wrestling-with-a-god", "god-of-the-storm", "one-body-many-parts"]
+  },
+  "sikhism": {
+    "notes": {
+      "shining-face": ["partial", "The last lines of the Japji say about those who think of the Name: “Their faces are radiant in the Court of the Lord”. The light is a sign of honor before God, not a light that frightens people.", ["sggs-8"]],
+      "healing-snake": ["partial", "In one birth story, a cobra gives shade to the sleeping child Nanak. The snake protects him, but it does not heal.", ["wiki-guru-nanak"]]
+    },
+    "searched": ["kingdoms-rise-and-fall", "treaty-with-god", "debts-forgiven", "deadly-letter", "dreams-from-god", "child-after-long-waiting", "wrestling-with-a-god", "god-of-the-storm", "wisdom-beside-god", "rivers-of-paradise", "one-body-many-parts"]
+  },
+  "confucianism": {
+    "notes": {
+      "treaty-with-god": ["partial", "Heaven gives its mandate to a ruler only while he is just. If he is not just, Heaven takes it back. This is a condition, but nobody signs or swears a contract with Heaven.", ["wiki-mandate"]],
+      "fire-that-does-not-burn": ["partial", "His father and his brother want to kill the good Shun. They take away the ladder and burn the building under him. Shun lives and stays kind to them. We did not find a god who protects him in our source.", ["wiki-shun"]],
+      "prison-doors-open": ["partial", "Gongye Chang was in prison, but Confucius said that he was innocent. He gave him his daughter as a wife. No wonder opens the door.", ["wiki-gongye-chang"]],
+      "god-of-the-storm": ["partial", "The Analects say that the face of Confucius changed at a sudden clap of thunder. The text shows respect, but it names no god of thunder.", ["analects-legge"]]
+    },
+    "searched": ["debts-forgiven", "lament-for-the-city", "deadly-letter", "contest-of-powers", "shining-face", "healing-snake", "ladder-to-heaven", "wrestling-with-a-god", "wisdom-beside-god", "rivers-of-paradise", "wise-child", "one-body-many-parts", "born-a-second-time"]
+  },
+  "taoism": {
+    "notes": {
+      "prison-doors-open": ["partial", "In a Chinese novel, the Buddha puts the Monkey King under a mountain. After five hundred years he can leave, and he must protect a monk on a journey.", ["wiki-sun-wukong"]],
+      "shining-face": ["partial", "Some Taoist texts about meditation speak of “the emitting of a bright radiance”. It comes at a high stage of practice, together with special powers.", ["wiki-zuowang"]]
+    },
+    "searched": ["kingdoms-rise-and-fall", "king-as-son-of-god", "debts-forgiven", "lament-for-the-city", "deadly-letter", "contest-of-powers", "child-after-long-waiting", "wrestling-with-a-god", "wisdom-beside-god"]
+  },
+  "mesoamerican": {
+    "notes": {
+      "dreams-from-god": ["partial", "In one story, the god Ometeotl comes to Chimalman in a dream. Later she has a son, Quetzalcoatl. The dream does not need an interpreter.", ["wiki-quetzalcoatl"]],
+      "driving-out-spirits": ["partial", "In Yucatán in the 16th century, a ritual often started when the Maya sent away evil spirits. This made the place clean. Our source does not tell about one sick person.", ["wiki-maya-religion"]],
+      "child-after-long-waiting": ["partial", "In a Mexican legend, an emperor and his wife are sad because they have no children. Then a daughter is born, and a volcano has her name. The legend tells about no prayer and no promise.", ["wiki-popocatepetl-legend"]],
+      "wisdom-beside-god": ["partial", "Quetzalcoatl was a god of knowledge and the patron of priests. He is a male god, and he is himself a creator. He is not a companion beside another god.", ["wiki-aztec-religion", "wiki-quetzalcoatl"]],
+      "one-body-many-parts": ["partial", "The Aztecs told that the world was made from the body of Tlaltecuhtli, the “earth monster”. She needs food from sacrifices. The body is the earth, not a picture of a people.", ["wiki-tlaltecuhtli"]],
+      "born-a-second-time": ["partial", "Quetzalcoatl brings the bones of earlier people from the world of the dead. He gives them new life with his own blood. This is about all people, not about a ritual for one person.", ["wiki-quetzalcoatl"]]
+    },
+    "searched": ["treaty-with-god", "debts-forgiven", "deadly-letter", "prison-doors-open", "shining-face", "ladder-to-heaven", "wrestling-with-a-god", "wise-child"]
+  }
+}

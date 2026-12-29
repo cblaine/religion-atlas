@@ -129,6 +129,21 @@ A reader wanted the river to show the uncertainty of early dates better.
 - **Stories.** If you select a theme, a bar shows the possible time of each story.
 - **Review this.** I selected the traditions for `gradualStarts` and `olderRoots` in `data/index.json` from the date labels of the atlas. All others are "uncertain". The ranges did not change.
 
+## Twelfth request: the ram of Daniel, and more overlaps with the Bible
+
+You asked for the ram in Daniel 8, and for other Bible passages that overlap with other cultures. I went through the books from Genesis to Revelation.
+
+- **22 new themes.** They are in `kingdoms.json`, `signs.json`, and `nearness.json`. There are 96 themes now.
+- **The Bible page** has 163 passages (86 before) and four new books: 2 Samuel, Ezra, Jeremiah, and Lamentations. 22 passages have only a short text, because one or two parallels do not make a theme.
+- **The horns.** In Daniel 8, the two horns belong to Persia, and Alexander is the goat. In the Syriac legend and possibly in the Qur'an, they belong to Alexander. The Learn page and the kingdoms theme show this change.
+- **The link from Daniel to the Qur'an** has the level "disputed". It goes through the Syriac legend. It is about sura 18, but the version for Islam in this theme is mainly about sura 30. A theme can have only one version for each tradition.
+- **The date of Daniel.** The text gives the view of most historians (2nd century BCE) and the view of many believers (6th century BCE).
+- **The gaps.** The 22 themes have an answer for all 17 full traditions. 106 of these answers say only that a search found nothing. This is weak evidence.
+- **Not used.** I found no good evidence for these ideas, so they are not in the atlas: a Gilgamesh parallel for the cord in Ecclesiastes 4:12, and a city taken after seven days in the story of Kirta.
+- **Sources.** Most new sources are Wikipedia articles. Most new dates have the label "Date not checked".
+- **Where I would look first for errors:** links with the level "probable", and themes with many different kinds of texts, such as "The ladder between earth and heaven".
+- **Older facts files.** 48 of their patterns do not match the downloaded texts. I did not examine these in this request.
+
 ## Content
 
 - **Status for each section.** The origin accounts can be source-checked while the rest of a tradition page is a draft. The page shows a label for each part.

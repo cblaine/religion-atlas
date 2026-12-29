@@ -2,37 +2,58 @@
   "books": [
     { "book": "Genesis", "part": "Hebrew Bible", "stories": [
       { "ref": "1", "name": "God creates heaven and earth", "themes": ["creation", "heaven-and-earth-apart"] },
+      { "ref": "2:1-3", "name": "The seventh day", "text": "The Akkadian word šapattu was a name for the day of the full moon. Some scholars connect it with the word Sabbath, and others doubt this.", "sourceIds": ["wiki-sabbath"] },
       { "ref": "2:7", "name": "The first man from dust", "themes": ["people-from-clay"] },
       { "ref": "2-3", "name": "The garden of Eden", "themes": ["first-garden", "tree-of-life"] },
+      { "ref": "2:10-14", "name": "One river becomes four", "themes": ["rivers-of-paradise"] },
       { "ref": "4", "name": "Cain and Abel", "themes": ["rival-brothers"] },
       { "ref": "5", "name": "The long lives from Adam to Noah, and Enoch", "themes": ["long-lived-ancestors", "ascent-to-heaven"] },
       { "ref": "6:1-4", "name": "The sons of God and the Nephilim", "themes": ["sons-of-god-and-giants"] },
       { "ref": "6-9", "name": "Noah and the flood", "themes": ["great-flood", "god-who-helps"] },
       { "ref": "11:1-9", "name": "The tower of Babel", "themes": ["confusion-of-languages", "pyramids"] },
-      { "ref": "18", "name": "Abraham and the three visitors", "themes": ["strangers-at-the-door"] },
+      { "ref": "14:18-20", "name": "Melchizedek and God Most High", "text": "The priest Melchizedek blesses Abram in the name of El Elyon, “God Most High”. A treaty from Sefire in Syria also names El and Elyon. It is not clear if these are one god or two. A Phoenician story knows Elyon as the father of Heaven and Earth.", "sourceIds": ["wiki-el-elyon"] },
+      { "ref": "15", "name": "God makes a covenant with Abram", "themes": ["treaty-with-god"] },
+      { "ref": "16", "name": "Sarai gives Hagar to her husband", "text": "Law 146 of Hammurabi has a similar case. A priestess gives her servant to her husband, and the servant has children. If the servant then makes herself equal to the wife, the wife may not sell her, but she can treat her as a slave.", "sourceIds": ["jps-genesis-16", "hammurabi-johns"] },
+      { "ref": "17", "name": "Circumcision, the sign of the covenant", "text": "Egypt knew circumcision before the Bible was written. A picture in a tomb of the Sixth Dynasty, about 2345 to 2181 BCE, shows it. In Genesis it has a new meaning: it is the sign of a covenant with God.", "sourceIds": ["wiki-circumcision"] },
+      { "ref": "18", "name": "Abraham and the three visitors", "themes": ["strangers-at-the-door", "child-after-long-waiting"] },
       { "ref": "19", "name": "Sodom, and the wife of Lot", "themes": ["strangers-at-the-door", "do-not-look-back"] },
+      { "ref": "21", "name": "Isaac is born to old parents", "themes": ["child-after-long-waiting"] },
       { "ref": "22", "name": "The binding of Isaac", "themes": ["sacrifice-of-a-child"] },
+      { "ref": "28", "name": "The ladder of Jacob", "themes": ["ladder-to-heaven", "dreams-from-god"] },
+      { "ref": "32", "name": "Jacob wrestles until the morning", "themes": ["wrestling-with-a-god"] },
+      { "ref": "37", "name": "The dreams of Joseph", "themes": ["dreams-from-god"] },
       { "ref": "39", "name": "Joseph and the wife of Potiphar", "themes": ["false-accusation"] },
-      { "ref": "41", "name": "The dreams of Pharaoh", "themes": ["seven-years-of-hunger"] }
+      { "ref": "41", "name": "The dreams of Pharaoh", "themes": ["seven-years-of-hunger", "dreams-from-god"] }
     ] },
     { "book": "Exodus", "part": "Hebrew Bible", "stories": [
       { "ref": "2", "name": "Moses in the basket", "themes": ["child-in-danger"] },
+      { "ref": "7:8-13", "name": "Aaron and the magicians of Egypt", "themes": ["contest-of-powers"] },
       { "ref": "7-12", "name": "The ten plagues, and Passover", "themes": ["plagues", "sacrifice-and-meal"] },
       { "ref": "14", "name": "The sea opens", "themes": ["waters-part"] },
+      { "ref": "16-17", "name": "Manna, and water from the rock", "themes": ["wonders-of-water-and-food"] },
       { "ref": "19", "name": "God on Mount Sinai", "themes": ["holy-mountain"] },
-      { "ref": "20-23", "name": "The Ten Commandments and the laws of the covenant", "themes": ["law-from-a-god", "control-of-desire"] }
+      { "ref": "20-23", "name": "The Ten Commandments and the laws of the covenant", "themes": ["law-from-a-god", "control-of-desire"] },
+      { "ref": "24", "name": "The blood of the covenant", "themes": ["treaty-with-god"] },
+      { "ref": "25-40", "name": "The holy tent and the ark", "themes": ["temple-inner-room"], "text": "Egyptian priests carried a god in a small boat on long poles. One scholar thinks that this boat was a model for the ark. Scholars still discuss the origin of the ark.", "sourceIds": ["wiki-ark-covenant"] },
+      { "ref": "32", "name": "The golden calf", "themes": ["images-of-the-divine"] },
+      { "ref": "34:29-35", "name": "The face of Moses shines", "themes": ["shining-face"] }
     ] },
     { "book": "Leviticus", "part": "Hebrew Bible", "stories": [
       { "ref": "15", "name": "Washing and purity", "themes": ["ritual-washing"] },
       { "ref": "16", "name": "The Day of Atonement", "themes": ["scapegoat", "fasting"] },
-      { "ref": "19", "name": "Love your neighbor, and no revenge", "themes": ["golden-rule", "peace-not-revenge", "care-for-the-poor"] }
+      { "ref": "19", "name": "Love your neighbor, and no revenge", "themes": ["golden-rule", "peace-not-revenge", "care-for-the-poor"] },
+      { "ref": "25", "name": "The year of jubilee", "themes": ["debts-forgiven"] }
     ] },
     { "book": "Numbers", "part": "Hebrew Bible", "stories": [
-      { "ref": "22-24", "name": "Balaam and his donkey", "themes": ["animal-that-speaks"] }
+      { "ref": "5:11-31", "name": "The test with bitter water", "text": "A wife whose husband suspects her drinks bitter water before God. In the laws of Hammurabi (132), a wife whom people accuse must jump into the holy river. In both, there is no human witness, and a divine power decides.", "sourceIds": ["jps-numbers-5", "hammurabi-johns"] },
+      { "ref": "21:4-9", "name": "The bronze snake", "themes": ["healing-snake"] },
+      { "ref": "22-24", "name": "Balaam and his donkey", "themes": ["animal-that-speaks"], "text": "A text on a wall at Deir Alla in Jordan, from about 825 BCE, also names Balaam, son of Beor. It calls him a “seer of the gods”. His story there is different.", "sourceIds": ["wiki-deir-alla"] }
     ] },
     { "book": "Deuteronomy", "part": "Hebrew Bible", "stories": [
-      { "ref": "15", "name": "Open your hand to the poor", "themes": ["care-for-the-poor"] },
+      { "ref": "15", "name": "The year of release, and an open hand", "themes": ["debts-forgiven", "care-for-the-poor"] },
       { "ref": "16", "name": "Three journeys each year", "themes": ["pilgrimage"] },
+      { "ref": "25:5-10", "name": "A man marries the widow of his brother", "text": "If a man dies without a child, his brother marries the widow. Other peoples had a similar custom. For example, an Armenian writer tells about it among the Huns of the Caucasus.", "sourceIds": ["wiki-levirate"] },
+      { "ref": "28", "name": "Blessings and curses", "themes": ["treaty-with-god"] },
       { "ref": "32:8-9", "name": "The Most High divides the nations", "themes": ["gods-divide-the-world", "divine-council"] }
     ] },
     { "book": "Joshua", "part": "Hebrew Bible", "stories": [
@@ -40,22 +61,38 @@
       { "ref": "10", "name": "The sun stands still", "themes": ["sun-stands-still"] }
     ] },
     { "book": "Judges", "part": "Hebrew Bible", "stories": [
+      { "ref": "4-5", "name": "Deborah, prophet and judge", "themes": ["women-who-lead"] },
       { "ref": "11", "name": "The daughter of Jephthah", "themes": ["sacrifice-of-a-child"] },
       { "ref": "13-16", "name": "Samson and Delilah", "themes": ["strong-hero"] },
       { "ref": "19", "name": "The guest at Gibeah", "themes": ["strangers-at-the-door"], "text": "This story of violence against a guest is very similar to Genesis 19.", "sourceIds": ["wiki-sodom"] }
     ] },
     { "book": "1 Samuel", "part": "Hebrew Bible", "stories": [
+      { "ref": "1", "name": "Hannah prays for a son", "themes": ["child-after-long-waiting"] },
+      { "ref": "3", "name": "God calls the boy Samuel", "themes": ["call-of-the-prophet", "wise-child"] },
+      { "ref": "16:14-23", "name": "David plays the harp for Saul", "themes": ["driving-out-spirits"] },
       { "ref": "17", "name": "David and Goliath", "themes": ["giant-slain"] },
       { "ref": "28", "name": "The woman of Endor calls the dead Samuel", "themes": ["underworld"], "text": "In the Odyssey, Odysseus also calls the dead to ask about the future." }
+    ] },
+    { "book": "2 Samuel", "part": "Hebrew Bible", "stories": [
+      { "ref": "7", "name": "God promises to be a father to the king", "themes": ["king-as-son-of-god"] },
+      { "ref": "11", "name": "Uriah carries the letter of his death", "themes": ["deadly-letter"] }
     ] },
     { "book": "1 Kings", "part": "Hebrew Bible", "stories": [
       { "ref": "3", "name": "The judgment of Solomon", "themes": ["wise-judge"] },
       { "ref": "6-8", "name": "The temple of Solomon", "themes": ["temple-inner-room", "prayer-and-direction"] },
-      { "ref": "17", "name": "Elijah, the widow, and her son", "themes": ["wonders-of-water-and-food", "raising-the-dead"] }
+      { "ref": "17", "name": "Elijah, the widow, and her son", "themes": ["wonders-of-water-and-food", "raising-the-dead"] },
+      { "ref": "18", "name": "Elijah and the prophets of Baal", "themes": ["contest-of-powers", "god-of-the-storm"] },
+      { "ref": "22", "name": "Micaiah sees the council of heaven", "themes": ["divine-council"] }
     ] },
     { "book": "2 Kings", "part": "Hebrew Bible", "stories": [
       { "ref": "2", "name": "Elijah goes up to heaven", "themes": ["ascent-to-heaven", "waters-part"] },
-      { "ref": "4", "name": "Elisha: oil, bread, and a boy who lives again", "themes": ["raising-the-dead", "wonders-of-water-and-food"] }
+      { "ref": "3", "name": "The war with King Mesha of Moab", "text": "Mesha left his own stone, from the 9th century BCE. It says that the god Chemosh was angry with Moab, and Israel ruled it. Then Chemosh helped Mesha to become free. The Bible explains the defeats of Israel in the same way, but with the anger of its own God.", "sourceIds": ["wiki-mesha", "jps-ii-kings-3"] },
+      { "ref": "4", "name": "Elisha: oil, bread, and a boy who lives again", "themes": ["raising-the-dead", "wonders-of-water-and-food"] },
+      { "ref": "5", "name": "Naaman washes in the Jordan", "themes": ["ritual-washing"] },
+      { "ref": "18-19", "name": "The king of Assyria before Jerusalem", "text": "King Sennacherib tells the same war in his own annals. He writes that he closed King Hezekiah in Jerusalem “like a caged bird” and received a large tribute. He does not say that he took the city. The Bible says that an angel of the Lord killed his soldiers in the night.", "sourceIds": ["wiki-sennacherib-annals", "wiki-sennacherib", "jps-ii-kings-19"] }
+    ] },
+    { "book": "Ezra", "part": "Hebrew Bible", "stories": [
+      { "ref": "1", "name": "King Cyrus lets the exiles go home", "text": "On a clay cylinder, Cyrus says that he gave back holy places and let people go home. Many readers saw support for Ezra 1 here. Others disagree, because the text names only places in Mesopotamia and does not name the Jews.", "sourceIds": ["jps-ezra-1", "wiki-cyrus-cylinder"] }
     ] },
     { "book": "Esther", "part": "Hebrew Bible", "stories": [
       { "ref": "1-10", "name": "Esther saves her people", "text": "Some scholars compare the names Esther and Mordecai with the gods Ishtar and Marduk. Others point to real Persian officials with the name Marduka. The atlas has no theme for this story.", "sourceIds": ["wiki-purim"] }
@@ -66,15 +103,18 @@
       { "ref": "40-41", "name": "Leviathan", "themes": ["dragon-of-the-sea"] }
     ] },
     { "book": "Psalms", "part": "Hebrew Bible", "stories": [
+      { "ref": "2", "name": "“Thou art My son”: the king and God", "themes": ["king-as-son-of-god"] },
       { "ref": "23", "name": "The Lord is my shepherd", "themes": ["good-shepherd"] },
+      { "ref": "29", "name": "The voice of the Lord in the storm", "themes": ["god-of-the-storm"] },
       { "ref": "48", "name": "Zion and the mountain of the north", "themes": ["holy-mountain"] },
       { "ref": "74", "name": "God breaks the heads of Leviathan", "themes": ["dragon-of-the-sea"] },
       { "ref": "82", "name": "God judges the gods", "themes": ["divine-council"] },
       { "ref": "104", "name": "A hymn to the maker of light", "themes": ["hymn-to-the-sun"] }
     ] },
     { "book": "Proverbs", "part": "Hebrew Bible", "stories": [
-      { "ref": "22:17-23:11", "name": "The words of the wise", "themes": ["wisdom-sayings"] },
-      { "ref": "3:18", "name": "Wisdom is a tree of life", "themes": ["tree-of-life"] }
+      { "ref": "3:18", "name": "Wisdom is a tree of life", "themes": ["tree-of-life"] },
+      { "ref": "8", "name": "Wisdom was with God at the beginning", "themes": ["wisdom-beside-god"] },
+      { "ref": "22:17-23:11", "name": "The words of the wise", "themes": ["wisdom-sayings"] }
     ] },
     { "book": "Ecclesiastes", "part": "Hebrew Bible", "stories": [
       { "ref": "9", "name": "Eat your bread with joy", "themes": ["enjoy-your-days"] }
@@ -84,61 +124,106 @@
     ] },
     { "book": "Isaiah", "part": "Hebrew Bible", "stories": [
       { "ref": "2", "name": "Swords into plowshares", "themes": ["peace-not-revenge", "holy-mountain"] },
+      { "ref": "6", "name": "Isaiah sees God on a throne", "themes": ["call-of-the-prophet"] },
+      { "ref": "11", "name": "A branch from Jesse, and the wolf with the lamb", "themes": ["the-one-who-will-come"] },
       { "ref": "14", "name": "The fall of the day-star", "themes": ["fallen-star"] },
       { "ref": "27", "name": "The end of Leviathan", "themes": ["dragon-of-the-sea"] },
+      { "ref": "34:14", "name": "The night creature Lilith", "text": "The Hebrew word lilit occurs in a list of animals and spirits in an empty land. Akkadian texts know spirits with the similar names lilû and lilītu. Some scholars think that the verse means a night bird.", "sourceIds": ["jps-isaiah-34", "wiki-lilith"] },
+      { "ref": "45", "name": "Cyrus, whose hand God holds", "text": "Isaiah calls the Persian king the “anointed” of the Lord. In the Cyrus Cylinder, the god Marduk of Babylon chooses the same king. Each people says that its own god sent him.", "sourceIds": ["jps-isaiah-45", "wiki-cyrus-cylinder"] },
       { "ref": "58", "name": "The true fast", "themes": ["fasting", "care-for-the-poor"] }
     ] },
+    { "book": "Jeremiah", "part": "Hebrew Bible", "stories": [
+      { "ref": "1", "name": "God calls the young Jeremiah", "themes": ["call-of-the-prophet"] },
+      { "ref": "7 and 44", "name": "Cakes for the Queen of Heaven", "text": "Families in Judah give cakes and drink to the Queen of Heaven, and the prophet is against it. She was possibly Astarte or Ishtar. In Sumer, Inanna already had the title “Queen of Heaven”.", "sourceIds": ["wiki-queen-heaven", "jps-jeremiah-44"] }
+    ] },
+    { "book": "Lamentations", "part": "Hebrew Bible", "stories": [
+      { "ref": "1-5", "name": "The city sits alone", "themes": ["lament-for-the-city"] }
+    ] },
     { "book": "Ezekiel", "part": "Hebrew Bible", "stories": [
-      { "ref": "8:14", "name": "Women weep for Tammuz", "themes": ["death-and-return"] }
+      { "ref": "8:14", "name": "Women weep for Tammuz", "themes": ["death-and-return"] },
+      { "ref": "14:14", "name": "Noah, Daniel, and Job", "text": "Ezekiel names three good men of old times. Some scholars think that this Daniel is not the prophet at the court of Babylon. He is possibly Danel, a good man in the story of Aqhat from Ugarit.", "sourceIds": ["wiki-danel", "jps-ezekiel-14"] },
+      { "ref": "38-39", "name": "Gog from the land of Magog", "text": "In Revelation 20, Gog and Magog are two peoples who fight at the end. In the Qur'an, Dhu al-Qarnayn builds a wall against them. In the Syriac legend, Alexander builds a gate.", "sourceIds": ["wiki-gog", "wiki-syriac-alexander", "quran-18"] },
+      { "ref": "47", "name": "A river comes out of the temple", "themes": ["rivers-of-paradise"] }
     ] },
     { "book": "Daniel", "part": "Hebrew Bible", "stories": [
-      { "ref": "2", "name": "The statue of four metals", "themes": ["ages-of-metal"] },
+      { "ref": "2", "name": "The statue of four metals", "themes": ["ages-of-metal", "kingdoms-rise-and-fall", "dreams-from-god"] },
+      { "ref": "3", "name": "Three men in the furnace", "themes": ["fire-that-does-not-burn"] },
+      { "ref": "4", "name": "The king who lives like an animal", "text": "A text from Qumran, the Prayer of Nabonidus, is similar. There, King Nabonidus of Babylon is sick for seven years. God heals him, and a Jew comes to him. Most scholars think that the story in Daniel used this tradition. The other direction is also possible.", "sourceIds": ["wiki-nabonidus-prayer", "jps-daniel-4"] },
       { "ref": "5", "name": "The writing on the wall", "themes": ["judgment-of-the-soul"] },
+      { "ref": "7", "name": "Four beasts from the sea", "themes": ["kingdoms-rise-and-fall"] },
+      { "ref": "8", "name": "The ram and the goat", "themes": ["kingdoms-rise-and-fall"], "text": "The ram with two horns is Media and Persia, and the goat is Greece. In a later Syriac legend, Alexander himself has two horns. The page “Shared figures” in Learn tells more.", "sourceIds": ["jps-daniel-8", "wiki-daniel-8", "wiki-syriac-alexander"] },
       { "ref": "12", "name": "The dead wake up", "themes": ["end-of-the-world", "judgment-of-the-soul"] }
     ] },
     { "book": "Jonah", "part": "Hebrew Bible", "stories": [
       { "ref": "1-4", "name": "Jonah and the great fish", "themes": ["swallowed-by-a-fish"] }
     ] },
     { "book": "Matthew", "part": "New Testament", "stories": [
-      { "ref": "1:18-25", "name": "The birth of Jesus", "themes": ["miraculous-birth"] },
-      { "ref": "2", "name": "Herod and the flight to Egypt", "themes": ["child-in-danger"] },
+      { "ref": "1:18-25", "name": "The birth of Jesus", "themes": ["miraculous-birth", "dreams-from-god"] },
+      { "ref": "2:1-12", "name": "The star and the wise men", "text": "Ancient people often connected the birth of an important man with a sign in the sky. The Magi were probably astrologers from the east. Some Christians look for a real star or planet. Some scholars see a holy story and not a report.", "sourceIds": ["wiki-star-bethlehem"] },
+      { "ref": "2:13-23", "name": "Herod and the flight to Egypt", "themes": ["child-in-danger"] },
       { "ref": "4:1-11", "name": "The temptation in the desert", "themes": ["temptation-of-the-holy-one"] },
       { "ref": "5-7", "name": "The Sermon on the Mount", "themes": ["golden-rule", "peace-not-revenge", "control-of-desire", "truth-and-honesty"] },
       { "ref": "6:9-13", "name": "The Lord's Prayer", "themes": ["prayer-and-direction"] },
       { "ref": "14:13-33", "name": "Bread for five thousand, and the walk on the lake", "themes": ["wonders-of-water-and-food"] },
+      { "ref": "15:14", "name": "The blind lead the blind", "text": "The same picture is in the Katha Upanishad, in a speech of the Buddha (Canki Sutta), and in the Roman poet Horace. A picture from daily life can start in many places.", "sourceIds": ["web-matthew-15-10-14", "wiki-blind-blind"] },
+      { "ref": "17:1-9", "name": "The face of Jesus shines like the sun", "themes": ["shining-face"] },
+      { "ref": "18:21-35", "name": "The servant who did not forgive a debt", "themes": ["debts-forgiven"] },
       { "ref": "24-25", "name": "The last days, and the judgment of the nations", "themes": ["end-of-the-world", "care-for-the-poor"] }
     ] },
     { "book": "Mark", "part": "New Testament", "stories": [
       { "ref": "1:4-11", "name": "The baptism of Jesus", "themes": ["ritual-washing"] },
+      { "ref": "4:35-41", "name": "Jesus calms the storm", "themes": ["god-of-the-storm"] },
+      { "ref": "5:1-20", "name": "The man with many spirits", "themes": ["driving-out-spirits"] },
       { "ref": "16", "name": "The empty grave", "themes": ["death-and-return"] }
     ] },
     { "book": "Luke", "part": "New Testament", "stories": [
+      { "ref": "1:5-25", "name": "Elizabeth and Zechariah", "themes": ["child-after-long-waiting"] },
       { "ref": "1:26-38", "name": "The angel comes to Mary", "themes": ["miraculous-birth"] },
+      { "ref": "2:25-35", "name": "Old Simeon sees the child", "text": "In the life of the Buddha, the old wise man Asita also sees a newborn child and says how great he will be. Early Western scholars compared the two stories. This does not prove that one used the other.", "sourceIds": ["wiki-asita"] },
+      { "ref": "2:41-52", "name": "The boy Jesus in the temple", "themes": ["wise-child"] },
       { "ref": "10:18", "name": "Satan falls like lightning", "themes": ["fallen-star"] },
-      { "ref": "15:11-32", "name": "The lost son", "themes": ["lost-son"] }
+      { "ref": "15:11-32", "name": "The lost son", "themes": ["lost-son"] },
+      { "ref": "16:19-31", "name": "The rich man and Lazarus", "themes": ["underworld"], "text": "In an Egyptian tale, Setne and his son Si-Osire visit the land of the dead. A rich man suffers there, and a poor man has honor. Some scholars think that the parable comes from this tale through Jewish stories. Others are less sure.", "sourceIds": ["web-luke-16-19-31", "wiki-setne-stories", "wiki-rich-lazarus"] },
+      { "ref": "22:14-20", "name": "The cup of the new covenant", "themes": ["treaty-with-god", "sacrifice-and-meal"] }
     ] },
     { "book": "John", "part": "New Testament", "stories": [
-      { "ref": "1:1-18", "name": "In the beginning was the Word", "themes": ["creation"] },
+      { "ref": "1:1-18", "name": "In the beginning was the Word", "themes": ["creation", "wisdom-beside-god"] },
+      { "ref": "1:51", "name": "Angels go up and down on the Son of Man", "themes": ["ladder-to-heaven"] },
       { "ref": "2:1-11", "name": "Water becomes wine", "themes": ["wonders-of-water-and-food"] },
+      { "ref": "3:1-15", "name": "Nicodemus, new birth, and the snake of Moses", "themes": ["born-a-second-time", "healing-snake"] },
+      { "ref": "8:1-11", "name": "The woman whom men want to stone", "themes": ["wise-judge"] },
       { "ref": "10:1-18", "name": "The good shepherd", "themes": ["good-shepherd"] },
       { "ref": "11", "name": "Lazarus", "themes": ["raising-the-dead"] }
     ] },
     { "book": "Acts", "part": "New Testament", "stories": [
       { "ref": "1:1-11", "name": "Jesus goes up to heaven", "themes": ["ascent-to-heaven"] },
       { "ref": "2", "name": "Pentecost", "themes": ["confusion-of-languages"] },
-      { "ref": "14:8-18", "name": "People think that Paul and Barnabas are gods", "themes": ["strangers-at-the-door"], "text": "The people of Lystra call them Zeus and Hermes. These are the same two gods as in the story of Baucis and Philemon, and the area is near." }
+      { "ref": "8:9-24", "name": "Simon the magician", "themes": ["contest-of-powers"] },
+      { "ref": "9", "name": "Paul on the road to Damascus", "themes": ["call-of-the-prophet"] },
+      { "ref": "12 and 16", "name": "Prison doors open for Peter and Paul", "themes": ["prison-doors-open"] },
+      { "ref": "14:8-18", "name": "People think that Paul and Barnabas are gods", "themes": ["strangers-at-the-door"], "text": "The people of Lystra call them Zeus and Hermes. These are the same two gods as in the story of Baucis and Philemon, and the area is near." },
+      { "ref": "17:28", "name": "Paul quotes Greek poets in Athens", "text": "“For we are also his offspring” comes from the Greek poet Aratus. He wrote it about Zeus, and Paul uses it for God. People often connect the words “in him we live, move, and have our being” with the Greek wise man Epimenides.", "sourceIds": ["wiki-aratus", "wiki-epimenides"] }
     ] },
     { "book": "Letters", "part": "New Testament", "stories": [
+      { "ref": "1 Corinthians 1", "name": "Christ, the wisdom of God", "themes": ["wisdom-beside-god"] },
       { "ref": "1 Corinthians 11", "name": "The Lord's Supper", "themes": ["sacrifice-and-meal"] },
+      { "ref": "1 Corinthians 12", "name": "One body with many parts", "themes": ["one-body-many-parts"] },
       { "ref": "1 Corinthians 15", "name": "Christ rose from the dead", "themes": ["death-and-return"] },
+      { "ref": "1 Corinthians 15:33", "name": "A line from a Greek comedy", "text": "The sentence about bad company and good morals is from the play Thaïs by the Greek poet Menander. Perhaps he took it from Euripides.", "sourceIds": ["wiki-menander"] },
+      { "ref": "2 Corinthians 12", "name": "A man in the third heaven", "themes": ["levels-of-heaven"] },
+      { "ref": "Titus 1:12", "name": "“Cretans are always liars”", "text": "The letter quotes a “prophet” from Crete. Old writers said that this was Epimenides, a wise man who slept for 57 years in a cave.", "sourceIds": ["wiki-epimenides"] },
       { "ref": "Hebrews 13", "name": "Outside the gate", "themes": ["scapegoat"] },
       { "ref": "James 5:12", "name": "Yes is yes", "themes": ["truth-and-honesty"] },
-      { "ref": "1 Peter 3:18-20", "name": "Christ preaches to the spirits in prison", "themes": ["underworld"] }
+      { "ref": "1 Peter 3:18-20", "name": "Christ preaches to the spirits in prison", "themes": ["underworld"] },
+      { "ref": "2 Peter 2:4", "name": "The angels in Tartarus", "themes": ["underworld", "sons-of-god-and-giants"], "text": "The Greek text uses a word from the name Tartarus. In Greek stories, Tartarus is the deep prison of the Titans. The letter uses it for angels who sinned.", "sourceIds": ["wiki-tartarus"] },
+      { "ref": "2 Peter 3", "name": "The world will burn", "themes": ["end-of-the-world"] }
     ] },
     { "book": "Revelation", "part": "New Testament", "stories": [
       { "ref": "12", "name": "Michael and the dragon", "themes": ["dragon-of-the-sea", "fallen-star"] },
+      { "ref": "13", "name": "The beast from the sea", "themes": ["kingdoms-rise-and-fall"] },
+      { "ref": "18", "name": "The fall of Babylon", "themes": ["lament-for-the-city"] },
       { "ref": "20", "name": "The books are opened", "themes": ["judgment-of-the-soul"] },
-      { "ref": "21-22", "name": "The new city and the tree of life", "themes": ["end-of-the-world", "tree-of-life"] }
+      { "ref": "21-22", "name": "The new city, its river, and the tree of life", "themes": ["end-of-the-world", "tree-of-life", "rivers-of-paradise"] }
     ] }
   ]
 }

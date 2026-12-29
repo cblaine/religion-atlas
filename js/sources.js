@@ -1,4 +1,4 @@
-// Makes full source records from the short lists in data/source-sets.json and data/source-sets-2.json.
+// Makes full source records from the short lists in the files data/source-sets*.json.
 // The application and the tools use this file, so that both see the same records.
 
 const JPS = 'english%7CThe%20Holy%20Scriptures:%20A%20New%20Translation%20(JPS%201917)';
@@ -7,7 +7,7 @@ const WEB_CODES = { Matthew: 'MAT', Mark: 'MRK', Luke: 'LUK', John: 'JHN', Acts:
   Romans: 'ROM', '1 John': '1JN', '1 Peter': '1PE', '2 Peter': '2PE', Galatians: 'GAL', '2 Corinthians': '2CO', '1 Timothy': '1TI', Philippians: 'PHP' };
 
 // Each list has the day on which its sources were opened. "lists" are these files, in order.
-export const SOURCE_LISTS = ['source-sets.json', 'source-sets-2.json'];
+export const SOURCE_LISTS = ['source-sets.json', 'source-sets-2.json', 'source-sets-3.json'];
 export const expandSources = (sources, lists) => [...sources, ...lists.flatMap(expandList)];
 
 function expandList(sets) {

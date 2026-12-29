@@ -26,13 +26,13 @@ There is no build step, and there is nothing to install.
 | `data/index.json` | Traditions, families, dates, and short entries |
 | `data/links.json` | Connections, with cause, confidence, and sources |
 | `data/themes/` | The first seven themes, in the long format |
-| `data/theme-sets/` | The other 67 themes, in the short format. Each file has several themes and their links. |
-| `data/additions.json` | More versions and notes for the themes, in the order of the traditions. `js/additions.js` joins them with the themes. |
+| `data/theme-sets/` | The other 89 themes, in the short format. Each file has several themes and their links. |
+| `data/additions.json`, `additions-2.json` | More versions and notes for the themes, in the order of the traditions. The second file is for the 22 themes of the twelfth request. `js/additions.js` joins them with the themes. |
 | `data/learn/` | The section "Learn": claims, words, figures, teachers, feasts, and theories |
 | `data/daily.json` | Nine questions about daily life, with an answer for each full tradition |
 | `data/pairs.json` | Written comparisons of two religions |
 | `data/bible.json` | Bible passages in the order of the books, with their themes |
-| `data/source-sets.json`, `source-sets-2.json` | Short lists of sources. Put new sources in the second file. `js/sources.js` makes the full records. |
+| `data/source-sets.json`, `source-sets-2.json`, `source-sets-3.json` | Short lists of sources. Put new sources in the third file. `js/sources.js` makes the full records. |
 | `js/expand.js` | Changes the short format into the long format when the site loads |
 | `data/traditions/` | The 17 full traditions. The optional field `figures` lists the gods and main figures. |
 | `data/questions.json`, `beliefs.json`, `paths.json` | Large questions, belief map, and guided paths |
@@ -64,9 +64,9 @@ These checks cannot confirm that a claim is true.
 - A version or a link has the status of its theme, if it has no `status` of its own.
 - `checkedDates` lists the versions with a date that a source confirms. The others show "Date not checked".
 
-## The additions file
+## The additions files
 
-`data/additions.json` has one record for each tradition, with three parts:
+Each additions file has one record for each tradition, with these optional parts:
 
 - `versions` is a list of versions in the short format. The field `theme` names the theme.
 - `notes` contains `"theme": ["state", "note", ["source id"]]`.

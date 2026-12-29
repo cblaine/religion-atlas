@@ -25,13 +25,13 @@ export const db = {
 
 export async function loadCore() {
   if (db.index) return db;
-  const [index, links, sources, additions, ...sets] = await Promise.all(['index.json', 'links.json', 'sources.json', 'additions.json', ...SOURCE_LISTS].map(load));
+  const [index, links, sources, additions, additions2, ...sets] = await Promise.all(['index.json', 'links.json', 'sources.json', 'additions.json', 'additions-2.json', ...SOURCE_LISTS].map(load));
   const [single, grouped] = await Promise.all([index.themes.map((id) => `themes/${id}.json`), index.themeSets.map((id) => `theme-sets/${id}.json`)].map((list) => Promise.all(list.map(load))));
   for (const f of index.families) db.families.set(f.id, f);
   for (const t of index.traditions) db.traditions.set(t.id, t);
   for (const s of expandSources(sources, sets)) db.sources.set(s.id, s);
   const tier1 = index.traditions.filter((t) => t.tier === 1).map((t) => t.id);
-  const themes = new Map(applyAdditions([...single, ...grouped.flat()], additions).map((t) => [t.id, expandTheme(t, db.sources, tier1)]));
+  const themes = new Map(applyAdditions(applyAdditions([...single, ...grouped.flat()], additions), additions2).map((t) => [t.id, expandTheme(t, db.sources, tier1)]));
   // The groups in the index control the order of the themes.
   for (const th of index.themeGroups.flatMap((g) => g.themes.map((id) => themes.get(id)))) {
     db.themes.set(th.id, th);

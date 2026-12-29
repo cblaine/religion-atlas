@@ -75,7 +75,29 @@ const WORDS = {
   'law-from-a-god': '\\blaws?\\b',
   'peace-not-revenge': 'forgiv|reveng|non-?violence|peace',
   'truth-and-honesty': '\\b(truth|lies?|lying|honest\\w*|oath)\\b',
-  'control-of-desire': 'desire|moderation|self-control|greed'
+  'control-of-desire': 'desire|moderation|self-control|greed',
+  'kingdoms-rise-and-fall': '(prophe\\w+|predict\\w*|foret\\w+|vision)[^.]{0,80}(king|empire|kingdom|dynast|ruler)',
+  'king-as-son-of-god': '(king|emperor|ruler|pharaoh)s?[^.]{0,50}(divine|son of (a )?god|descend\\w+ (from|of) (the )?(god|sun))',
+  'treaty-with-god': 'covenant|treaty|\\bvows?\\b|swear|\\boaths?\\b',
+  'debts-forgiven': '\\bdebts?\\b|usury|lend(ing|er)|(free\\w*|releas\\w*) (the |his |their )?slaves',
+  'lament-for-the-city': '(destr\\w+|fall|sack\\w*) of (the )?(city|temple|capital|Troy|Ur)|\\blament',
+  'deadly-letter': '\\bletter\\b[^.]{0,80}(kill|death|execut)',
+  'dreams-from-god': '\\bdream(s|t|ed)?\\b',
+  'contest-of-powers': '\\b(contest|debate|duel|competition)\\b|magician|sorcerer',
+  'fire-that-does-not-burn': '(unharmed|unhurt|unburnt|not (be )?burn\\w*)|ordeal|through (the )?fire',
+  'prison-doors-open': 'imprison|\\bprison\\b|shackle|\\bchains\\b',
+  'shining-face': '\\bhalo\\b|radian|shone|nimbus|aureole',
+  'healing-snake': '\\b(snake|serpent|naga|cobra)s?\\b',
+  'driving-out-spirits': 'exorc|evil spirit|possess(ed|ion) by',
+  'ladder-to-heaven': '\\b(ladder|stairway|staircase|bridge)\\b',
+  'child-after-long-waiting': 'childless|barren|no (children|son|heir)|(pray\\w*|wish\\w*) for a (son|child)',
+  'wrestling-with-a-god': 'wrestl',
+  'god-of-the-storm': '\\b(thunder|storm|lightning|rain god|god of rain)',
+  'wisdom-beside-god': '(goddess|personif\\w+|god|deity) of (\\w+,? )?(and )?(wisdom|knowledge|learning)',
+  'rivers-of-paradise': '(four|sacred|holy) rivers?|rivers? of (paradise|heaven|life)',
+  'wise-child': '(child|boy|girl|infant|aged? (of )?(five|six|seven|eight|ten|twelve))[^.]{0,60}(wis\\w+|learn\\w*|teach\\w*|genius|knowledge)',
+  'one-body-many-parts': '(one|single|cosmic|same) (body|man|person)|limbs?|parts? of (the|a) body',
+  'born-a-second-time': 'initiat|reborn|second birth|new life|rite of passage'
 };
 
 const data = await readAll();
